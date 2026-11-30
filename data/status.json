@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29T14:03:10.339797+08:00",
- "duration_sec": 210.7,
+ "updated_at": "2026-11-30T14:43:18.974689+08:00",
+ "duration_sec": 192.7,
  "sections": [
   {
    "key": "omscs",
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 597,
+   "items": 576,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 988,
+   "items": 993,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -164,9 +164,9 @@
     },
     {
      "name": "columns.chicken-house.net",
-     "ok": false,
-     "count": 0,
-     "note": "沒抓到資料（可能被擋或今天沒新內容）"
+     "ok": true,
+     "count": 10,
+     "note": ""
     },
     {
      "name": "cnblogs.com",
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 73,
+   "items": 72,
    "sources": [
     {
      "name": "匯率 USD/TWD",
@@ -215,7 +215,7 @@
     {
      "name": "哈利的投資研究筆記庫",
      "ok": true,
-     "count": 5,
+     "count": 3,
      "note": ""
     }
    ]

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T14:43:18.974689+08:00",
- "duration_sec": 192.7,
+ "updated_at": "2026-12-01T22:46:10.802951+08:00",
+ "duration_sec": 126.7,
  "sections": [
   {
    "key": "omscs",
@@ -40,9 +40,9 @@
     },
     {
      "name": "OMSCS 官方公告",
-     "ok": false,
-     "count": 0,
-     "note": "沒抓到資料（可能被擋或今天沒新內容）"
+     "ok": true,
+     "count": 10,
+     "note": ""
     },
     {
      "name": "Medium #omscs",
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 576,
+   "items": 565,
    "sources": [
     {
      "name": "Google News",
@@ -79,7 +79,7 @@
     {
      "name": "Google News",
      "ok": true,
-     "count": 12,
+     "count": 10,
      "note": ""
     },
     {
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 993,
+   "items": 992,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -215,7 +215,7 @@
     {
      "name": "哈利的投資研究筆記庫",
      "ok": true,
-     "count": 3,
+     "count": 4,
      "note": ""
     }
    ]

@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-01T22:46:10.802951+08:00",
- "duration_sec": 126.7,
+ "updated_at": "2026-12-03T04:30:14.249834+08:00",
+ "duration_sec": 106.7,
  "sections": [
   {
    "key": "omscs",
    "label": "OMSCS 情報",
    "ok": true,
-   "items": 187,
+   "items": 186,
    "sources": [
     {
      "name": "Reddit r/OMSCS",
@@ -29,13 +29,13 @@
     {
      "name": "Google News",
      "ok": true,
-     "count": 11,
+     "count": 12,
      "note": ""
     },
     {
      "name": "Google News",
      "ok": true,
-     "count": 5,
+     "count": 4,
      "note": ""
     },
     {
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 565,
+   "items": 552,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 992,
+   "items": 994,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 72,
+   "items": 74,
    "sources": [
     {
      "name": "匯率 USD/TWD",
@@ -215,7 +215,7 @@
     {
      "name": "哈利的投資研究筆記庫",
      "ok": true,
-     "count": 4,
+     "count": 5,
      "note": ""
     }
    ]

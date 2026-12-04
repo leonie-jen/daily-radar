@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T04:29:07.829957+08:00",
+ "updated_at": "2026-12-04T08:04:12.351257+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -51,6 +51,42 @@
   }
  ],
  "items": [
+  {
+   "title": "Georgia Tech Publishes Classroom AI Playbook Built from 67 Faculty Articles",
+   "url": "https://omscs.gatech.edu/external-news/georgia-tech-publishes-classroom-ai-playbook-built-67-faculty-articles",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "8ff65bbf8e66",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-04T08:04:12.351257+08:00"
+  },
+  {
+   "title": "The Mathematics of AI Safety",
+   "url": "https://omscs.gatech.edu/external-news/mathematics-ai-safety",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "b34c61547b3e",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-04T08:04:12.351257+08:00"
+  },
+  {
+   "title": "Georgia Tech’s NSF AI Institutes Enter New Era With $38.4 Million in Renewed Support",
+   "url": "https://omscs.gatech.edu/external-news/georgia-techs-nsf-ai-institutes-enter-new-era-384-million-renewed-support",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "7e7b38aeece1",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-04T08:04:12.351257+08:00"
+  },
   {
    "title": "Deleted AI Chats May Leave Clues Behind",
    "url": "https://omscs.gatech.edu/external-news/deleted-ai-chats-may-leave-clues-behind",
@@ -2373,21 +2409,6 @@
    "first_seen": "2026-10-20T11:48:04.037704+08:00"
   },
   {
-   "title": "Interest at ECE8843, but no longer available",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1x9iqpw/interest_at_ece8843_but_no_longer_available/",
-   "published": "2026-10-19T00:24:43+00:00",
-   "excerpt": "I would like to learn more about security vulnerability of computer architecture. But it seems that the course ECE 8843 is no longer provided since 2022. Will it come back in future? submitted by /u/kjhhgt76 [link] [留言]",
-   "author": "/u/kjhhgt76",
-   "source": "Reddit r/OMSCS",
-   "id": "cfcdb319fe7b",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-19T11:37:35.452153+08:00"
-  },
-  {
    "title": "OMSCS: The Revolution Will Be Digitized - Communications of the ACM",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WV090QjhDRGRFeVB5ZmEtdmh0Z1h5V1VYM3F1NF9QQ2IzU0Z6QnhFU0dMa0wwbmdoa0hrUkZVZlJ4N1JwQllwV0g2aw?oc=5",
    "published": "2020-08-01T07:00:00+00:00",
@@ -2507,13 +2528,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
-   "published": "2024-08-25T07:00:00+00:00",
-   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
+   "published": "2025-02-28T08:00:00+00:00",
+   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
    "author": null,
    "source": "Google News",
-   "id": "0236a502b4bf",
+   "id": "11f8714f6e18",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -2522,13 +2543,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
+   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
+   "published": "2024-08-25T07:00:00+00:00",
+   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "11f8714f6e18",
+   "id": "0236a502b4bf",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

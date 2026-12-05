@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T08:04:55.378611+08:00",
+ "updated_at": "2026-12-05T14:28:04.668392+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -16,7 +16,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 10,
+   "count": 12,
    "note": ""
   },
   {
@@ -58,6 +58,30 @@
  ],
  "items": [
   {
+   "title": "ASU President Crow discusses enrollment drops, tuition increases, Trump administration - The State Press",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdUdzSTVyT3g0RDhidFBmVlpLcmNndk1IZkxmdW9vMGlETzJrVzJzc0JCWV9uX1JLZ2ZpWU9hT1JxNVRlQk8xNi1OUTdTOHNrX1VUMEpoZkpIX1c3MVZydl9NbU5PQTAxdkVWQkNEdERkT04tbzM2UEdZTTBLc3dhaEpn?oc=5",
+   "published": "2026-12-04T04:46:00+00:00",
+   "excerpt": "ASU President Crow discusses enrollment drops, tuition increases, Trump administration The State Press",
+   "author": null,
+   "source": "Google News",
+   "id": "7205669b9b82",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-05T14:28:04.668392+08:00"
+  },
+  {
+   "title": "US judge blocks Trump policy restricting foreign student work options - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3gzZDJKWWpaVi16QV82QTNET1J3NS1ZN0NWUXlPSDY4VjloVEJuMGxaYnMtVDhJOFBOeU9lMDBfU1V0RHFFbUtKMUxnRkFfZXo4eG9RaUhEc0xiZVpPTHBvNWtObXdmSk9hSnBWQ2RkQTlTRDRlblJNbjVxaUZSQkVpeUdXMHNCNExWaHpmN0VEVHluQ1I2SDAwRm9aVXlkVHA5QjR6YUlSUm9PWmhYTVNPS2VTc2JEYVNVaF8yUQ?oc=5",
+   "published": "2026-11-17T08:00:00+00:00",
+   "excerpt": "US judge blocks Trump policy restricting foreign student work options Reuters",
+   "author": null,
+   "source": "Google News",
+   "id": "9e6d56978a77",
+   "policy_signal": true,
+   "relevance": null,
+   "first_seen": "2026-12-05T14:28:04.668392+08:00"
+  },
+  {
    "title": "Duration of Status Rule Injunction, OPT Fee Comment Period Ended - International Legal and Business Services Group",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR05tOEpXQjBVUXZtSllwOWVVUkR1U1lIZTVXajQ0eVFZNHN4aXMxSnFXYmlfbnB4MG5EZlRlUGt2aWY3WXVIcmZNZk5WVGRjc2plZzdkQnNvZVRxcDJWemtueG4xSnc3MzZrSjk2dU0xQnpiRHV1czFINklQZ3JzRXVOZ2V5SDAzakZFN2Qtb0ZEZzQ1cnR5OXA0cENvSjFFUXE2R0Q4SQ?oc=5",
    "published": "2026-11-12T08:00:00+00:00",
@@ -67,6 +91,8 @@
    "id": "af429932b98f",
    "policy_signal": true,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -79,6 +105,8 @@
    "id": "65d4ad5d9a9c",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -91,6 +119,8 @@
    "id": "af6eea7a1d5e",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -103,6 +133,8 @@
    "id": "022eec098fc5",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -115,6 +147,8 @@
    "id": "37ae557795ca",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -127,6 +161,8 @@
    "id": "74501dec06d4",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -139,6 +175,8 @@
    "id": "77d90a56a745",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -151,6 +189,8 @@
    "id": "cd47a3d1b9a8",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -163,6 +203,8 @@
    "id": "e4de925eb181",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
@@ -175,21 +217,9 @@
    "id": "69fe5a02b3c4",
    "policy_signal": false,
    "relevance": null,
-   "first_seen": "2026-12-04T08:04:55.378611+08:00"
-  },
-  {
-   "title": "NU announces it will not approve experiential learning CPT requests from international students - The Daily Northwestern",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS0hnbmJsSnVkZFlhdk1FLVZvcE8ySEloSVZBcUdOSlVmZnZLSUxjRnVFdkY3YzFNZTF2dnFfcEtlWXc2cVRDMFlmM3MwY09wZGU2enZHcG9ZbnE5TFd6X1EyaVJ3UEFQdGhoYlJZNHVubUtiYzR1b1RqR21UODd2RWY4cGtXQ3A0LWNJYXk5X2R5dnNrczNuVTFuWkFvRlBKNjZmVDN5eUlZdWdVUHVyMUFxbFF3YThzZzVlaEJsZS1iMUkzOXJjUWVzX0tNa3o3REJaWjdHQnE1TzZSM29yTGtUckE1eUlQU1NjNDJVRHQ5ckUzYi00MnU5SjZYUFlraTJPRlNDcTg?oc=5",
-   "published": "2026-08-31T07:00:00+00:00",
-   "excerpt": "NU announces it will not approve experiential learning CPT requests from international students The Daily Northwestern",
-   "author": null,
-   "source": "Google News",
-   "id": "cc0190251936",
-   "policy_signal": false,
-   "relevance": null,
    "summary": null,
    "tags": null,
-   "first_seen": "2026-12-03T04:30:02.057596+08:00"
+   "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
    "title": "GU Delays Update to Off-Campus Work Rules for International Students - The Hoya",
@@ -200,6 +230,20 @@
    "source": "Google News",
    "id": "f5d18cc2b8de",
    "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-03T04:30:02.057596+08:00"
+  },
+  {
+   "title": "NU announces it will not approve experiential learning CPT requests from international students - The Daily Northwestern",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS0hnbmJsSnVkZFlhdk1FLVZvcE8ySEloSVZBcUdOSlVmZnZLSUxjRnVFdkY3YzFNZTF2dnFfcEtlWXc2cVRDMFlmM3MwY09wZGU2enZHcG9ZbnE5TFd6X1EyaVJ3UEFQdGhoYlJZNHVubUtiYzR1b1RqR21UODd2RWY4cGtXQ3A0LWNJYXk5X2R5dnNrczNuVTFuWkFvRlBKNjZmVDN5eUlZdWdVUHVyMUFxbFF3YThzZzVlaEJsZS1iMUkzOXJjUWVzX0tNa3o3REJaWjdHQnE1TzZSM29yTGtUckE1eUlQU1NjNDJVRHQ5ckUzYi00MnU5SjZYUFlraTJPRlNDcTg?oc=5",
+   "published": "2026-08-31T07:00:00+00:00",
+   "excerpt": "NU announces it will not approve experiential learning CPT requests from international students The Daily Northwestern",
+   "author": null,
+   "source": "Google News",
+   "id": "cc0190251936",
+   "policy_signal": false,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -494,20 +538,6 @@
    "first_seen": "2026-11-27T15:09:03.616714+08:00"
   },
   {
-   "title": "‘Catch and Revoke’ Program Takes Off: State Department AI-Driven Visa Crackdown - Immigration Blog",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW5IQ19udTFfaEZjclJTOU5vN3lwVkVvWjA5TEVwaGs1OW1pY2NvZ3NJc1VibnBtaEpiYjhGeHVOaDU1dFpSYmI5X2xyWmc4aGNwVU56OFZnc0duSFI5ZVdSWkZlRHlZYldIVXRvVnpSWTdmS180Y25UZmh2a3QyeTlESHNiV1FiRml1anAyY3ZPMGVENnBxZkszZDk2RnBBSlR6ZW9seWJmdjFWamRBb08tUkR4dkRPdG1DOVhIRm8?oc=5",
-   "published": "2025-04-03T07:00:00+00:00",
-   "excerpt": "‘Catch and Revoke’ Program Takes Off: State Department AI-Driven Visa Crackdown Immigration Blog",
-   "author": null,
-   "source": "Google News",
-   "id": "81bfe8109e51",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-27T15:09:03.616714+08:00"
-  },
-  {
    "title": "Attorneys & CPAs - Chugh, LLP - Attorneys & CPAs",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWUV3dlB3aFhqVUtJRW9wenN0WV9HRURjSTBSNE8zVk53Z2dfSUVpLWMtWGp0VEhGZlVZc3BjTWNKZEZnVFlCcVBxRDRzeUFnaG8xUkF0N3VjSi1uWFpkLTFFNF9uZUhyd0NwaDVFX1BQVGlkSHBSSzQwUTk0M3puN0czWFBfTkl4VGd1TEJkT0M4Tmp1c0czdXZqVDMwalcyZnR5WVZvaTNyMFdPTmNKejd4Z3NicmhDT1RBR2VQMmo5aENtTHZLZ1p3N3RteXhuWlFvZGhDVGgyX3ZqMjhHUFdGMTA3RXBSWjZBakRDdmpmWGFQSTlCNlBNVktya25nY0hpZ29B?oc=5",
    "published": "2026-10-08T07:00:00+00:00",
@@ -534,6 +564,48 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-27T15:09:03.616714+08:00"
+  },
+  {
+   "title": "‘Catch and Revoke’ Program Takes Off: State Department AI-Driven Visa Crackdown - Immigration Blog",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW5IQ19udTFfaEZjclJTOU5vN3lwVkVvWjA5TEVwaGs1OW1pY2NvZ3NJc1VibnBtaEpiYjhGeHVOaDU1dFpSYmI5X2xyWmc4aGNwVU56OFZnc0duSFI5ZVdSWkZlRHlZYldIVXRvVnpSWTdmS180Y25UZmh2a3QyeTlESHNiV1FiRml1anAyY3ZPMGVENnBxZkszZDk2RnBBSlR6ZW9seWJmdjFWamRBb08tUkR4dkRPdG1DOVhIRm8?oc=5",
+   "published": "2025-04-03T07:00:00+00:00",
+   "excerpt": "‘Catch and Revoke’ Program Takes Off: State Department AI-Driven Visa Crackdown Immigration Blog",
+   "author": null,
+   "source": "Google News",
+   "id": "81bfe8109e51",
+   "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-27T15:09:03.616714+08:00"
+  },
+  {
+   "title": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTTlQYkZfTVoxOUlmUXo3V0sxMXRrdG9hbGdiVU9lZ21iYjMwU1o2WkI0YXlDejJFOXBvREhucnVkYVNDYWxqTEVDT3lBQ3VweGhXeElaUW40aWt3Qi1qcFpXN2paVGlwZUU5ZS1nbUdtQk1BdEU1RVItZFFOTWxfbnpTTjNzODlqRE16aG11VVBYaEJmMXBqUTRFM0pWQWs2S0ZwWGFzSVJhTmVFdm9scUV5QXh3b1RQNEVaQmlpbFJFTHM3b0dEeTFTc05fX0t3cE45dW9CSkx4Nm9QeE82dWtsTnNQbWVoXzBZakJpMjNiZVE4VUJTcWZuMjBMRWdCMVBDMFc3MHhJb0ZQY3Iw0gGUAkFVX3lxTE1xalQ1T1RQUGw1bFdHbk1lSEFPOW1WaFBzOGZpT3MtSjlDUjB6ZFFfOURDb3NNajNsa2p2ajBYUzdXallUTmdYb3plNjJtWkVqeFpBVkpNbmJpR1RYRk9hNFJiQkQ4LUFaeXhmQzQxd1E2ZFBuRjFZTjZaTFEwY2VNaTlsNXVCSGtxUVV4TVpYN2JJX2VKMVdRZjVmLUM3aHNrVHZ2b181NWZfQldYMGJQNXFDc2M4eXdCb0oydFFqaFYybzllaW5Ia0RTQ19Db3BJMEZJRGtNWmg4azc3VlUxc3JoVlplVFlLXzJfWV9iM3k4bnk5S3V1YXp3aUpTN001cWdIWmwwZFA2WUtNckxTTVlvLQ?oc=5",
+   "published": "2026-10-07T07:00:00+00:00",
+   "excerpt": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced The Times of India",
+   "author": null,
+   "source": "Google News",
+   "id": "0808a09c60cc",
+   "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-26T15:12:08.599622+08:00"
+  },
+  {
+   "title": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization - Columbia Daily Spectator",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmE3QTRxeWxmTjRSdmdSR3RmUkRGczZnaUJQaVprT1ltOEkxYzNkZjBxX3FIWUdUejhndnI4QlViX0R1RmhNUlJIX2prcXVJbUNMX0Rqd2UySHRjZHg5X0c1eERKVWpKN0JSa3Z3MkJjUWJ6SXZMQ3I2eUhjX1Z0QVVCQVVJWFVSWFJzdXZOTkpqSmdpLTdxdkUtYXJJbFB3OWpDc2VXX193bU00WjFNSVJCYVZIb0p4dzY4THRrVkt4emJydU5KbEJFYTdwNlVoZDFpVXRqdVFiZmh1bUpocEt6dw?oc=5",
+   "published": "2026-10-08T07:00:00+00:00",
+   "excerpt": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization Columbia Daily Spectator",
+   "author": null,
+   "source": "Google News",
+   "id": "f5733e2d2741",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-26T15:12:08.599622+08:00"
   },
   {
    "title": "Employer Advisory: USCIS Policy Memorandum on Adjustment of Status Discretion (PM-602-0199) - WR Immigration",
@@ -585,34 +657,6 @@
    "author": null,
    "source": "Google News",
    "id": "ade93422606a",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-26T15:12:08.599622+08:00"
-  },
-  {
-   "title": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTTlQYkZfTVoxOUlmUXo3V0sxMXRrdG9hbGdiVU9lZ21iYjMwU1o2WkI0YXlDejJFOXBvREhucnVkYVNDYWxqTEVDT3lBQ3VweGhXeElaUW40aWt3Qi1qcFpXN2paVGlwZUU5ZS1nbUdtQk1BdEU1RVItZFFOTWxfbnpTTjNzODlqRE16aG11VVBYaEJmMXBqUTRFM0pWQWs2S0ZwWGFzSVJhTmVFdm9scUV5QXh3b1RQNEVaQmlpbFJFTHM3b0dEeTFTc05fX0t3cE45dW9CSkx4Nm9QeE82dWtsTnNQbWVoXzBZakJpMjNiZVE4VUJTcWZuMjBMRWdCMVBDMFc3MHhJb0ZQY3Iw0gGUAkFVX3lxTE1xalQ1T1RQUGw1bFdHbk1lSEFPOW1WaFBzOGZpT3MtSjlDUjB6ZFFfOURDb3NNajNsa2p2ajBYUzdXallUTmdYb3plNjJtWkVqeFpBVkpNbmJpR1RYRk9hNFJiQkQ4LUFaeXhmQzQxd1E2ZFBuRjFZTjZaTFEwY2VNaTlsNXVCSGtxUVV4TVpYN2JJX2VKMVdRZjVmLUM3aHNrVHZ2b181NWZfQldYMGJQNXFDc2M4eXdCb0oydFFqaFYybzllaW5Ia0RTQ19Db3BJMEZJRGtNWmg4azc3VlUxc3JoVlplVFlLXzJfWV9iM3k4bnk5S3V1YXp3aUpTN001cWdIWmwwZFA2WUtNckxTTVlvLQ?oc=5",
-   "published": "2026-10-07T07:00:00+00:00",
-   "excerpt": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced The Times of India",
-   "author": null,
-   "source": "Google News",
-   "id": "0808a09c60cc",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-26T15:12:08.599622+08:00"
-  },
-  {
-   "title": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization - Columbia Daily Spectator",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmE3QTRxeWxmTjRSdmdSR3RmUkRGczZnaUJQaVprT1ltOEkxYzNkZjBxX3FIWUdUejhndnI4QlViX0R1RmhNUlJIX2prcXVJbUNMX0Rqd2UySHRjZHg5X0c1eERKVWpKN0JSa3Z3MkJjUWJ6SXZMQ3I2eUhjX1Z0QVVCQVVJWFVSWFJzdXZOTkpqSmdpLTdxdkUtYXJJbFB3OWpDc2VXX193bU00WjFNSVJCYVZIb0p4dzY4THRrVkt4emJydU5KbEJFYTdwNlVoZDFpVXRqdVFiZmh1bUpocEt6dw?oc=5",
-   "published": "2026-10-08T07:00:00+00:00",
-   "excerpt": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization Columbia Daily Spectator",
-   "author": null,
-   "source": "Google News",
-   "id": "f5733e2d2741",
    "policy_signal": false,
    "relevance": null,
    "summary": null,
@@ -2414,20 +2458,6 @@
    "first_seen": "2026-11-13T13:30:22.981154+08:00"
   },
   {
-   "title": "Not Selected in the H-1B FY2027 Lottery? Here Are Your Best Options - Reddy Neumann Brown PC",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0d4WEE3d1RUSE1TWDA2cWlCX2xLZUw1Zmp6Qkp2S1ZuMkpGVnVQWm1wa2NabVpldnVyX3BoMUxPa29CYXN6SUdkQnNiM0lpXzhfaHRmRVlHd3ByWkQ4N2VuSG56eE95X3BocU1wOGVQVEY3NG5MeFp6Rk5TTnpTMldqRjlfYTJxbkJRN1pLWW1OQXBQeXdnNWJB?oc=5",
-   "published": "2026-04-01T07:00:00+00:00",
-   "excerpt": "Not Selected in the H-1B FY2027 Lottery? Here Are Your Best Options Reddy Neumann Brown PC",
-   "author": null,
-   "source": "Google News",
-   "id": "6991ac405cb3",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-13T13:30:22.981154+08:00"
-  },
-  {
    "title": "Brown University suspends CPT for international undergraduates - The American Bazaar",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnotVWV1RkVVbExOT1pnS2JMS3diYlhxd2NfRmNKNk1EN2VsNUlqWEdKY3NMUFZPQ2tPdnpMN1gyaHVYVEFlSDl0ckJmOVVJbC03VG1TY2d5SVRkVHZfdUhrS200MWRFOTVXZzdVN1BCeXFKbGRZUWxnYXV2VU84YjJDeklBT2Z6aW02SHFkdTdJQlJqal9taHhoQjQtTVNpZzNsRmd4MjFUVDRyaXhNWVFB?oc=5",
    "published": "2026-11-12T08:00:00+00:00",
@@ -2444,7 +2474,7 @@
   {
    "title": "UNC to review and update CPT processes following memo from ICE - The Daily Tar Heel",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHF0dWppY0VUcFhfU1ZqM3dtaDhVci1oQTRkU213bVE0blppdHNWNklDN3B1aWNnWUQ0cGV4LVpxRnBzYmFUMU16SS1QM3NPZEtOSl91bGUwN3l6NzlpSmFmdWFibEtJUkpGN25yNDRjQV91b1J3MDB6b3JmdUFfczNpejBzS3BDb1lIRnlNZ1RQTWt0RDRHV2Y2UDVKTnlpZ2lmNWdoOUNNTjQ5MXRIMA?oc=5",
-   "published": "2026-08-27T07:00:00+00:00",
+   "published": "2026-08-28T04:18:27+00:00",
    "excerpt": "UNC to review and update CPT processes following memo from ICE The Daily Tar Heel",
    "author": null,
    "source": "Google News",
@@ -2478,6 +2508,20 @@
    "source": "Study in the States",
    "id": "dbc536ff46ab",
    "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-13T13:30:22.981154+08:00"
+  },
+  {
+   "title": "Not Selected in the H-1B FY2027 Lottery? Here Are Your Best Options - Reddy Neumann Brown PC",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0d4WEE3d1RUSE1TWDA2cWlCX2xLZUw1Zmp6Qkp2S1ZuMkpGVnVQWm1wa2NabVpldnVyX3BoMUxPa29CYXN6SUdkQnNiM0lpXzhfaHRmRVlHd3ByWkQ4N2VuSG56eE95X3BocU1wOGVQVEY3NG5MeFp6Rk5TTnpTMldqRjlfYTJxbkJRN1pLWW1OQXBQeXdnNWJB?oc=5",
+   "published": "2026-04-01T07:00:00+00:00",
+   "excerpt": "Not Selected in the H-1B FY2027 Lottery? Here Are Your Best Options Reddy Neumann Brown PC",
+   "author": null,
+   "source": "Google News",
+   "id": "6991ac405cb3",
+   "policy_signal": false,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -4264,20 +4308,6 @@
    "first_seen": "2026-11-04T13:12:04.750607+08:00"
   },
   {
-   "title": "Policy primer: DHS proposes implementing extremely high fees to participate in OPT - AIP.ORG",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaT0ZkWnNlVFlzMTcxa1k1OEYxN3EzTmhmZEtNUkdOcmIya2tCZjZJcDRQTnVhdXNodllPd0R1QW5TcHlJNUdZZ2NfSTU1NnNSNmJMNkJKaVVDd2RTYXJ2bjczSVV0SC1Ib0NwNA?oc=5",
-   "published": "2026-10-09T07:00:00+00:00",
-   "excerpt": "Policy primer: DHS proposes implementing extremely high fees to participate in OPT AIP.ORG",
-   "author": null,
-   "source": "Google News",
-   "id": "c48b47197e4a",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-03T13:41:37.892728+08:00"
-  },
-  {
    "title": "Why is Trump cracking down on foreign student internships? - The Indian Express",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjd2NVcxcFpBUHhaUjEzNWVrd1RqLVdDQko1cWNTRkFJQ2Q2azgwVGlXNG91Mm5yMkYtUkNKc016QmZ6R1VYQl9sTjFaWWtQUlRQM21jWnFPZ2ZPTVpKaUthNU12LS1ZLW5FNHhCM0Y3eERJcnNfU3p1Z0RiMEIzYjA5RDdLem9LdnZaUUI4UEFPV2pWcVhCdjNLQUF6bXp4TkVXeUZrUTNIcGFrd0VMRTdJdWJYeEZaNTNCY3NicnZUTlJydDNGbW9VQTVJUzgxbEJnZtIB2wFBVV95cUxQRlF2eUlWZ293UC1VU3ZKdktoZTJEZDVaa0pCYUU5SmhMN2Rzc01nYVprRVgwS2FOQXlVeWQ4T3hBWnVBT1NKalpwN0V5WnduQjhqcUdQMzZBX2NlWS1yVTJTMmhYZEpSQ2JHZjdXcFlKSC1SX2ZNMjBqbTl2QlJqaHVFZ0sxaWpoUG1iZGFEVEd5NUtzci0wTGxoU3h5SlpJZVhWU3RGTHNxYXoxT3NZVXFfNnUyci1zUjB1X2NlNlRyVHlCVTdPNkNtWFczR25SRmFrS0pZcFJVaGs?oc=5",
    "published": "2026-08-29T07:00:00+00:00",
@@ -4286,6 +4316,20 @@
    "source": "Google News",
    "id": "2aae8994aaf8",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-03T13:41:37.892728+08:00"
+  },
+  {
+   "title": "Policy primer: DHS proposes implementing extremely high fees to participate in OPT - AIP.ORG",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaT0ZkWnNlVFlzMTcxa1k1OEYxN3EzTmhmZEtNUkdOcmIya2tCZjZJcDRQTnVhdXNodllPd0R1QW5TcHlJNUdZZ2NfSTU1NnNSNmJMNkJKaVVDd2RTYXJ2bjczSVV0SC1Ib0NwNA?oc=5",
+   "published": "2026-10-09T07:00:00+00:00",
+   "excerpt": "Policy primer: DHS proposes implementing extremely high fees to participate in OPT AIP.ORG",
+   "author": null,
+   "source": "Google News",
+   "id": "c48b47197e4a",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -6824,124 +6868,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "US Visa Rule Shake-Up May Hit Indian Students, Tighten Post-Study Work Options - Open Magazine",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlVpWTNRbnZDN3BpSC1sN0UtX0ppYkZ5MFAwZ0RVdm94NVZib09PYWZ3LTlId1J1djgycXVyYU02NWthVGJBUy1uaUMxUFVBcEh5Sk5YOXpIZmp0NF9KUDluN0tVRmM4Q2ZfOW9ZUnVydXFvRExiODhaaWxMN1d0N0tnNEpyV2plSDR5cXNsNjRLcWtNUU9wYU5OTFBFVGNTREJOUkl4ajBpNU93WlptZjM3OVM?oc=5",
-   "published": "2026-06-02T07:00:00+00:00",
-   "excerpt": "US Visa Rule Shake-Up May Hit Indian Students, Tighten Post-Study Work Options Open Magazine",
-   "author": null,
-   "source": "Google News",
-   "id": "59b370b856bd",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "I-485 with Pending Misdemeanor for Failure to Obey a Traffic Control Device — Anyone Similar Experience?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xaxk7t/i485_with_pending_misdemeanor_for_failure_to_obey/",
-   "published": "2026-10-20T16:56:51+00:00",
-   "excerpt": "I’m currently on F-1 OPT and have an approved EB-2 NIW I-140 with a current priority date. I’m planning to file my I-485, but I have a pending misdemeanor traffic case and would appreciate hearing from anyone with a similar experience. The charge is failure to obey a traffic control device. It resulted from a car accident where I stopped at a stop sign but entered the roadway when it was unsafe because I mistakenly selected Drive instead of Reverse. The other driver suffered a wrist injury. There was no DUI, alcohol/drugs, reckless driving allegation, hit-and-run, or intentional conduct. I also have no prior criminal history. My criminal attorney is trying to resolve the case, potentially as",
-   "author": "/u/Hefty_Negotiation183",
-   "source": "Reddit r/immigration CPT",
-   "id": "d4a6cedde9ea",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "Indian Students Could Face $70,000 OPT Fee Under Proposed US Immigration Rule - INDIA New England News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV2VlQ000bTZfWHFmZTNfRjZGQlV2N2Y3d1I5ZmgxNTFPdllCV1RaTEstUVp0dHNpczF2ckZXbmUyeHZ5NzZUUjBsbVNIaC10ZGp2VWxTemVVRXhQQTM5YW56Si13TkdVanlESWZqRHFBaER3cXJPdDFiM0Yxd20yazZ3eG54OXpEWHhiQkxmdlZuM0l3OHJVUGc3a2xLSWtXRzlfZkFhVQ?oc=5",
-   "published": "2026-10-31T07:47:10+00:00",
-   "excerpt": "Indian Students Could Face $70,000 OPT Fee Under Proposed US Immigration Rule INDIA New England News",
-   "author": null,
-   "source": "Google News",
-   "id": "120250f7bb30",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "ICE lodges detainers for Dominican illegal aliens wanted for stabbing off-duty New York City detective",
-   "url": "https://www.ice.gov/news/releases/ice-lodges-detainers-dominican-illegal-aliens-wanted-stabbing-duty-new-york-city",
-   "published": null,
-   "excerpt": "ICE New York City has lodged immigration detainers against two Dominican nationals arrested in connection with the alleged stabbing of an off-duty New York City Police Department detective in the Norwood section of the Bronx.",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "cd0361233103",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "Trump narrowed work experiences for international students. Here’s what that means for Northeastern. - The Huntington News",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSzQ3NUJJY3FyRFp4VEsybFo0M01ubU9UWlMzMFlGOWZwal84bXR3V1lfQ1BIU3pqWkFXUjBydXpnaGNYdzFFMlpFdjVyMmRyc2d5bVpVT21Ea1VaOE10clV1RHllLXNwSW1hS05ZdWRtcUtDdzFLU21xUjhPbl8zYXl6SzIxNmNDaHAycWllLTNtMWwwc2VBd0p4cFVLOU02WHlWQzd0VVdmMHUtVjZvSG05Rk9hSlNpTjZ5alFNUGptUFk3WEM2OXJRVjR3MUJldi1NSzV1eXdQaV93?oc=5",
-   "published": "2026-10-20T15:36:04+00:00",
-   "excerpt": "Trump narrowed work experiences for international students. Here’s what that means for Northeastern. The Huntington News",
-   "author": null,
-   "source": "Google News",
-   "id": "b9d9e851372b",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "International student on OPT and unsure what to do next",
-   "url": "https://www.reddit.com/r/immigration/comments/1xb28c3/international_student_on_opt_and_unsure_what_to/",
-   "published": "2026-10-20T19:49:29+00:00",
-   "excerpt": "Hi everyone, I’m an international student in the U.S. I graduated with my MBA in December 2025 and am currently on OPT. My plan was to apply for a green card through my husband once he received his green card, but he still hasn’t received it. Since we married after his asylum was approved, I understand I may not be able to join his existing case. I need to maintain lawful immigration status while figuring out my options. I tried very hard to get into a fully funded PhD program in Tennessee, but unfortunately, my applications were unsuccessful. I’m now admitted to an unfunded PhD in Biological Sciences and an MS in Information Systems and Business Analytics. I could also apply for an MS in Bi",
-   "author": "/u/nellsediqi",
-   "source": "Reddit r/immigration CPT",
-   "id": "5621e88d06bb",
-   "policy_signal": true,
-   "relevance": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "I485 question does anyone know?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xaedn3/i485_question_does_anyone_know/",
-   "published": "2026-10-20T00:54:34+00:00",
-   "excerpt": "Part1 question 14. What is your current immigration status? (If it has changed since your last arrival) I was F1 and had 1 year opt. Now I’ve passed the end of my grace period for a month. What should I put in here? F1 or Out of status? My F-1 visa page says valid through 2028 but I know that must be used with an I20. My spouse is US citizen tho. submitted by /u/Normal-Ad304 [link] [留言]",
-   "author": "/u/Normal-Ad304",
-   "source": "Reddit r/immigration CPT",
-   "id": "0a594f712087",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
-  },
-  {
-   "title": "New CPT Rule for F-1 Students | Day-1 CPT SEVP Crackdown - YouTube",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1waUdCYXlvd2h0Vk5xOFJTbzQ0VUxpX3NSdDVUcDNqMnp6ZF9WUEh0VnlfZm1JUVJYVlp1c01ycW1DNkRJN1A0MndNdld0Tnd0WEF2eUsxNGtSSnB0?oc=5",
-   "published": "2026-08-13T07:00:00+00:00",
-   "excerpt": "New CPT Rule for F-1 Students | Day-1 CPT SEVP Crackdown YouTube",
-   "author": null,
-   "source": "Google News",
-   "id": "e234506d9f8b",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-20T11:49:10.431004+08:00"
-  },
-  {
-   "title": "Can International Students Work in Taiwan After Graduation?｜Politics & Society｜2026-10-20｜web only - 天下雜誌",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hYXkybUp3TmRLMVN1azRzT25EX0MwSmNON1F3MkRZYVlPQjVEd2Z0SUxWVGpYRTdFSVpiZTB2eVcxQnJoMmZkMHpOZWIzOVNJd0NuMWcxa0p0QnhFMk9GVi1PbXNRVzA?oc=5",
-   "published": "2026-10-20T02:10:34+00:00",
-   "excerpt": "Can International Students Work in Taiwan After Graduation?｜Politics & Society｜2026-10-20｜web only 天下雜誌",
-   "author": null,
-   "source": "Google News",
-   "id": "e0f427cb1b13",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-10-20T11:49:10.431004+08:00"
   },
   {
    "title": "US Student Visa Rules Change: Higher Costs, Shorter Deadlines For International Students - Open Magazine",

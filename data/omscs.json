@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T08:04:12.351257+08:00",
+ "updated_at": "2026-12-05T14:27:10.778474+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,20 +22,20 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "note": ""
   },
   {
    "name": "Google News",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "note": ""
   },
   {
    "name": "OMSCS 官方公告",
-   "ok": true,
-   "count": 10,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "沒抓到資料（可能被擋或今天沒新內容）"
   },
   {
    "name": "Medium #omscs",
@@ -51,6 +51,19 @@
   }
  ],
  "items": [
+  {
+   "title": "Top Online Master's in Computer Science Without CS Undergrad - BestColleges",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtaEJ4V3V3YmdiYWkwVjJjUTZTb3BJUEFGQmk2bWF3MjlKU00zQUpMOHktdDBZZUdRLUMtZEFSN29GLUhyZlU1QVhEdDZNSnVrMlhvcHFxN3BTTUlMalZlRGNQQTREWTF6eFBxOHJvWUg5UVVPa1ow?oc=5",
+   "published": "2024-10-08T07:00:00+00:00",
+   "excerpt": "Top Online Master's in Computer Science Without CS Undergrad BestColleges",
+   "author": null,
+   "source": "Google News",
+   "id": "5100fe8e67f9",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-05T14:27:10.778474+08:00"
+  },
   {
    "title": "Georgia Tech Publishes Classroom AI Playbook Built from 67 Faculty Articles",
    "url": "https://omscs.gatech.edu/external-news/georgia-tech-publishes-classroom-ai-playbook-built-67-faculty-articles",
@@ -2362,53 +2375,6 @@
    "first_seen": "2026-10-21T11:39:08.980336+08:00"
   },
   {
-   "title": "Starting OMSCS in Spring '27, CS grad trying to break into tech. Any advice?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xb8ziu/starting_omscs_in_spring_27_cs_grad_trying_to/",
-   "published": "2026-10-21T00:36:47+00:00",
-   "excerpt": "Hey everyone, I'm 23, from Ottawa, and I finished my CS degree at uOttawa this June. I will start OMSCS in Spring 2027, probably doing the AI or ML spec (still deciding lol). My situation is a bit weird. I have the degree but basically no tech experience. I did one dev internship back home but nothing in Canada or the US, and right now I'm working in retail banking. Before that it was retail and customer service jobs. I really want to get into tech, ideally AI/ML eventually, and maybe move to the US down the line. So I'm curious about a few things if anyone's been through something similar: what industry do you work in? for the Canadians here, do employers here take the degree seriously, sam",
-   "author": "/u/Secret-BaGy2567",
-   "source": "Reddit r/OMSCS",
-   "id": "68fba52a4eef",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:39:08.980336+08:00"
-  },
-  {
-   "title": "Studying AI while questioning how it shapes my own thinking",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xaykqo/studying_ai_while_questioning_how_it_shapes_my/",
-   "published": "2026-10-20T17:34:17+00:00",
-   "excerpt": "Hi everyone! I'm Jai, currently pursuing OMSCS while working on AI systems in healthcare. Outside work and coursework, I write under J.ai where I explore ideas around intelligence, beliefs, language, and how we think. I spend a rather unreasonable amount of time connecting ideas, building frameworks, and then questioning those very frameworks. One question I've been exploring lately is: When AI helps us think, how do we recognise where our own thoughts end and its influence begins? I explored this through Newton's metaphor of standing on the shoulders of giants. Except now, the giants can talk back, rearrange themselves, and perhaps change what we see. Courses at OMSCS, like HCI and AI Ethic",
-   "author": "/u/NegotiableDick",
-   "source": "Reddit r/OMSCS",
-   "id": "552cf7b8c610",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:39:08.980336+08:00"
-  },
-  {
-   "title": "DO NOT believe the 24/7 support tag line",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xadus5/do_not_believe_the_247_support_tag_line/",
-   "published": "2026-10-20T00:29:44+00:00",
-   "excerpt": "https://preview.redd.it/1gzql9pqniwh1.png?width=2630&format=png&auto=webp&s=65af79aaca94d89eaa9ff7592801aeae7c43d568 GT can't seem to ever give me a break. I got a new phone yesterday, I didn't know my duo push then instantly removes all my access. So it asks me to enter DUO PUSH passcode, which I did find and inputted in....still doesn't work. So i called the support line at 5 PM PST....just for them to take me through a 4 min automated call to tell me \"we're closed for the day\". I have never been so frustrated by a authenticator application like duo push, why don't they just use google authenticator or literally any other service for god sakes. submitted by /u/tanmancoco [link] [留言]",
-   "author": "/u/tanmancoco",
-   "source": "Reddit r/OMSCS",
-   "id": "acae752162b0",
-   "admission_signal": true,
-   "keyword_hits": [
-    "application"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-20T11:48:04.037704+08:00"
-  },
-  {
    "title": "OMSCS: The Revolution Will Be Digitized - Communications of the ACM",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WV090QjhDRGRFeVB5ZmEtdmh0Z1h5V1VYM3F1NF9QQ2IzU0Z6QnhFU0dMa0wwbmdoa0hrUkZVZlJ4N1JwQllwV0g2aw?oc=5",
    "published": "2020-08-01T07:00:00+00:00",
@@ -2483,6 +2449,21 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
+   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
+   "published": "2025-02-28T08:00:00+00:00",
+   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
+   "author": null,
+   "source": "Google News",
+   "id": "11f8714f6e18",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
    "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
    "published": "2022-05-07T07:00:00+00:00",
@@ -2513,36 +2494,6 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
-   "published": "2017-01-11T08:00:00+00:00",
-   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
-   "author": null,
-   "source": "Google News",
-   "id": "6cccadeeb3ff",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
-   "author": null,
-   "source": "Google News",
-   "id": "11f8714f6e18",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
    "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
    "published": "2024-08-25T07:00:00+00:00",
@@ -2550,6 +2501,21 @@
    "author": null,
    "source": "Google News",
    "id": "0236a502b4bf",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
+   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
+   "published": "2017-01-11T08:00:00+00:00",
+   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
+   "author": null,
+   "source": "Google News",
+   "id": "6cccadeeb3ff",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

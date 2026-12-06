@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T14:27:10.778474+08:00",
+ "updated_at": "2026-12-06T14:13:08.705802+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "note": ""
   },
   {
@@ -33,9 +33,9 @@
   },
   {
    "name": "OMSCS 官方公告",
-   "ok": false,
-   "count": 0,
-   "note": "沒抓到資料（可能被擋或今天沒新內容）"
+   "ok": true,
+   "count": 10,
+   "note": ""
   },
   {
    "name": "Medium #omscs",
@@ -62,6 +62,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-05T14:27:10.778474+08:00"
   },
   {
@@ -74,6 +76,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:12.351257+08:00"
   },
   {
@@ -86,6 +90,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:12.351257+08:00"
   },
   {
@@ -98,6 +104,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-04T08:04:12.351257+08:00"
   },
   {
@@ -1557,21 +1565,6 @@
    "first_seen": "2026-10-24T11:37:35.792721+08:00"
   },
   {
-   "title": "Use Python to Analyze Georgia Tech OMSCS Course Ratings and Reviews - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2tWbDh3Tk9jY1p1Tml6Q09vNmo5VllFRHZIcndHV3g3NERiRFdXdjc0QkIxbWJodmwwNXJfZkF5S0JoTWZXOHlaWExlR0Jpci16OHAyclYwdVBvNXlaV2VFV3BLbUYxNTd6c3M0TVZtVy1RWk1UdExvZHlBRk5XSnVuZFBwTzMxVngyX21qOXdIcElydEZOT09QbGtrU25zc05jRE0xbUQ2MndabTBvSUdDcUVhaWhLRkE?oc=5",
-   "published": "2023-04-21T07:00:00+00:00",
-   "excerpt": "Use Python to Analyze Georgia Tech OMSCS Course Ratings and Reviews DataDrivenInvestor",
-   "author": null,
-   "source": "Google News",
-   "id": "43f2eafe3c1d",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-23T11:43:09.869237+08:00"
-  },
-  {
    "title": "Where Are They Now? Team Atlanta Takes AI Cybersecurity Beyond the Competition",
    "url": "https://omscs.gatech.edu/external-news/where-are-they-now-team-atlanta-takes-ai-cybersecurity-beyond-competition",
    "published": null,
@@ -1592,6 +1585,21 @@
    "excerpt": "",
    "source": "OMSCS 官方公告",
    "id": "0fdbc2225ff1",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-10-23T11:43:09.869237+08:00"
+  },
+  {
+   "title": "Use Python to Analyze Georgia Tech OMSCS Course Ratings and Reviews - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2tWbDh3Tk9jY1p1Tml6Q09vNmo5VllFRHZIcndHV3g3NERiRFdXdjc0QkIxbWJodmwwNXJfZkF5S0JoTWZXOHlaWExlR0Jpci16OHAyclYwdVBvNXlaV2VFV3BLbUYxNTd6c3M0TVZtVy1RWk1UdExvZHlBRk5XSnVuZFBwTzMxVngyX21qOXdIcElydEZOT09QbGtrU25zc05jRE0xbUQ2MndabTBvSUdDcUVhaWhLRkE?oc=5",
+   "published": "2023-04-21T07:00:00+00:00",
+   "excerpt": "Use Python to Analyze Georgia Tech OMSCS Course Ratings and Reviews DataDrivenInvestor",
+   "author": null,
+   "source": "Google News",
+   "id": "43f2eafe3c1d",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -2065,301 +2073,6 @@
    "first_seen": "2026-10-23T11:43:09.869237+08:00"
   },
   {
-   "title": "When can I contact a graduate advisor",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xbvf4a/when_can_i_contact_a_graduate_advisor/",
-   "published": "2026-10-21T18:35:15+00:00",
-   "excerpt": "I was admitted for Spring 2027, and i am looking to get some credits transfered as I took a few graduate level classes while in undergrad. I have access to buzzport now but do not see an area for contacting an advisor and was wondering where I could find that or when I will be able to thanks. submitted by /u/Alone-Document-1323 [link] [留言]",
-   "author": "/u/Alone-Document-1323",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "a0c11a1def7e",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admitted"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Very Disappointing Application Process for International Students",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1w4im2t/very_disappointing_application_process_for/",
-   "published": "2026-09-01T17:24:02+00:00",
-   "excerpt": "Hello, I applied to this program for Fall 2026 and got my letter of acceptance on April 3rd, and then, for more than 10 weeks, my application was under institutional review. In early July, they said I was missing some documents. They asked for documents that I did not even have. I had to call that U.S. number at least 20 times, and often I was not able to get answers about what exactly I should translate from my undergraduate transcript, my degree, etc. I hold a French bachelor's degree (3 years, 180 ECTS). But in the end, they told me by email that I was not eligible since I only have a French bachelor's degree and I need a master's degree to apply for the OMSCS . It does not make any sense",
-   "author": "/u/CulturalEngine169",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "d5d24d040886",
-   "admission_signal": true,
-   "keyword_hits": [
-    "application"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Pivoters into SDE from other fields",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1w2h92v/pivoters_into_sde_from_other_fields/",
-   "published": "2026-08-30T13:13:44+00:00",
-   "excerpt": "Hi All. I’ve got a simple one: How are people intending to make a pivot into SDE making a decision around it? I am a mechanical engineer (early 30s), intending to continue into product management (I have been in product since the last 4.5 years), however, I don’t want to close off technical pathways and wondering what pivoters’ thought process is. Some considerations I’d be thinking of: 1. The overall SDE job market with huge AI impact on entry level roles 2. Tier (junior, mid, senior level) of roles you’re considering 3. Potential industries you’re planning to target 4. Is pivot based purely on interest? Thanks for all your inputs! submitted by /u/SpecialPreference447 [link] [留言]",
-   "author": "/u/SpecialPreference447",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "333329220cb7",
-   "admission_signal": true,
-   "keyword_hits": [
-    "decision"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Can't find any projects on Buzzme",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1w2bx66/cant_find_any_projects_on_buzzme/",
-   "published": "2026-08-30T08:30:10+00:00",
-   "excerpt": "Hey guys, I recently got admitted into OMSCS (joining in fall 2027). I want to join a research project and hopefully get some papers published. I was looking through buzzme to get an idea about what kinds of projects people work on, and I am unable to find any research projects to join. It just says no research projects. Any idea what's happening? submitted by /u/Old_Intention7499 [link] [留言]",
-   "author": "/u/Old_Intention7499",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "0c3762dd1671",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admitted"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Graduate lounge access for local students",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1w00v8s/graduate_lounge_access_for_local_students/",
-   "published": "2026-08-27T17:43:00+00:00",
-   "excerpt": "Does anyone in Atlanta know if we have access to the graduate student lounge in the library? I want to use it to study when I’m there but don’t want to embarrass myself by getting rejected when I try to scan in 💀 submitted by /u/Dolphinpop [link] [留言]",
-   "author": "/u/Dolphinpop",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "2144cfb4c8f5",
-   "admission_signal": true,
-   "keyword_hits": [
-    "rejected"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "A reminder for anyone struggling through the OMSCS grind",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vtx7cb/a_reminder_for_anyone_struggling_through_the/",
-   "published": "2026-08-20T21:50:54+00:00",
-   "excerpt": "If you are deep in the OMSCS grind and beginning to question your purpose in life, sort this subreddit by Top of All Time . At the top are graduation posts, giant diplomas and stories about what the programme made possible. Apparently, the algorithm has decided that our preferred form of inspiration is proof that escape is achievable. The useful reminder is that nobody reaches graduation in one heroic burst of motivation. People get there through hundreds of ordinary decisions to watch the lecture, debug one more error, submit something imperfect, bomb one question in CS 6515, curse and swear at Prof Brito, and return next semester. You do not need to feel motivated every day. You only need ",
-   "author": "/u/-OMSCS-",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "34909ce0bc7c",
-   "admission_signal": true,
-   "keyword_hits": [
-    "decision"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "CS 7646: Machine Learning for Trading (Summer 2026) Review",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vt1ij0/cs_7646_machine_learning_for_trading_summer_2026/",
-   "published": "2026-08-19T22:37:29+00:00",
-   "excerpt": "DISCLOSURE: This was generated using a LLM after providing the following prompt and providing responses to the requested interview: \"I'm looking to write a comprehensive review of my experience in CS7646 and would like your assistance. I think I'd like to break it up into a review of the lectures (specifically the three distict phases), the readings, the projects, the quizzes, the exams, and the TAs. Can you act as an interviewer to capture my thoughts on each of these and pull them together after I finish?\" I have proofread this to confirm that there are no material misrepresentations of my interview responses. My final score in the course was an A. My background is a BS in Computer Science",
-   "author": "/u/tyedri",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "6cfdf924c44e",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Have TA decisions already come out?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vr6j5z/have_ta_decisions_already_come_out/",
-   "published": "2026-08-17T22:10:20+00:00",
-   "excerpt": "The Fall semester starts next Monday. If I haven't gotten any news about my TA application, should I assume I've been rejected? I'm interested in knowing so I can better schedule my semester plans. submitted by /u/deep_eye_bags [link] [留言]",
-   "author": "/u/deep_eye_bags",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "1baccec5e346",
-   "admission_signal": true,
-   "keyword_hits": [
-    "rejected",
-    "decision",
-    "application"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "When to add OMSCS to resume/linkedin?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vni5xw/when_to_add_omscs_to_resumelinkedin/",
-   "published": "2026-08-13T17:58:21+00:00",
-   "excerpt": "Hey all, I just accepted my offer of admission yesterday for Spring 2027! I have been browsing this subreddit for similar questions, and I see mixed responses where some people say they added it to their resume and LinkedIn the day they got their acceptance letter, and others did not add it until their first semester completed. I was wondering what the general consensus is in the current job market. I have no relevant job experience and have been having a rough time applying with just my BSCS, which is why I am thinking of doing this for the resume boost. submitted by /u/Intelligent-Arm8195 [link] [留言]",
-   "author": "/u/Intelligent-Arm8195",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "92e52f5a4557",
-   "admission_signal": true,
-   "keyword_hits": [
-    "accepted",
-    "admission"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "I got out, personal journey through OMSCS and SWE in general",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vljnf7/i_got_out_personal_journey_through_omscs_and_swe/",
-   "published": "2026-08-11T14:51:56+00:00",
-   "excerpt": "Finally received marks for my last class so I can post this knowing I’ll be attending graduation in December! It’ll be my second time in Atlanta, my first being in Fall 2024 for the career fair. I did a roadtrip last time I was in the area and would like to do another one this time. I’m thinking of taking this opportunity to take a roadtrip into Alabama. I’m all ears if anyone has suggestions. The way I’m writing this post isn’t going to be just quantitative course ratings (you can just find that info online) but rather why I took the classes I did, and how I lived life with respect to school and my overall progression as a software engineer. Hopefully other people find this useful. Educatio",
-   "author": "/u/Nanoburste",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "c6f8809ba8b5",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Is Computer Networks using AI-generated material?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vkqtej/is_computer_networks_using_aigenerated_material/",
-   "published": "2026-08-10T17:08:09+00:00",
-   "excerpt": "I took it this semester, and the second half had many of the module pages being denoted as \"in development\". They were missing lecture videos at the onset, and the module pages themselves got styled quite differently. My experience reading those notes was how I experience reading output from Opus: syntactically correct, but poor at conveying meaning to the audience concisely and quickly. The class was also advertising an \"AI-friendly\" approach; not so far as to say \"use it in your coursework\", but they had a tutorial that was \"AI assisted debugging\" where the focus was driving AI diagnostics using evidence-based approaches and tooling. There were also a few blurbs about AI was changing the i",
-   "author": "/u/CautiouslyFrosty",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "2a3e00562772",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Transferring between UT Austin and Georgia Tech",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vjil60/transferring_between_ut_austin_and_georgia_tech/",
-   "published": "2026-08-09T06:40:39+00:00",
-   "excerpt": "I was admitted into UT Austin for the MSCS, and did not apply to Georgia Tech OMSCS because of some personal work that work in the way; I would like to start the masters in UT Austin, but as a general question, are classes/credits between the two programs transferable in case I want to switch to the other program? submitted by /u/lucky_stardust [link] [留言]",
-   "author": "/u/lucky_stardust",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "a66f9f837182",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admitted"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "My official \"I got out\" post and OMSCS Journey",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vj9tlv/my_official_i_got_out_post_and_omscs_journey/",
-   "published": "2026-08-08T23:07:50+00:00",
-   "excerpt": "Whelp, this is officially it. I got out, and my GT/OMSCS journey is complete. I am not fully sure what to say, but I will try to share my journey since I feel like it is a bit different than some of the stories I see on here. Background: I have a Bachelor of Science in Computer Science from Cornell. I also completed 30 extra graduate credits on top of my Bachelor (including a Masters project) and a minor in Operations Research. Cornell wouldn't let me convert my credits into a Masters or even let me apply them to a Masters degree since I didn't go about it through the proper channels initially. This bothered me, but my pseudo-masters was good enough to get me a job at Oracle working on a tea",
-   "author": "/u/RobotChad100",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "6cae6418fba7",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "I Got Out! A Recent College Grad Early Career Perspective",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vj48bi/i_got_out_a_recent_college_grad_early_career/",
-   "published": "2026-08-08T19:05:09+00:00",
-   "excerpt": "With the end of the summer semester, I can officially say I got out! It's absolutely surreal to finally be at the end of this journey, and I want to bring a perspective that I feel is underrepresented in OMSCS. For some context, I graduated from HYPSM with a Bachelor's in CS (3.1/4.0) in May 2023, and I also had done a couple of FAANG data science internships. Even with a HYPSM degree and internship experiences, I struggled to land a role in the job market. I didn't get a return offer from my last internship, as I graduated during the peak of layoffs. Most of the coursework I had done in undergrad was also geared towards software engineering, and I was absolutely terrible at any of that at t",
-   "author": "/u/platanopoder",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "cef743063d12",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "Research opportunities are what currently sets OMSCS apart",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vi8tr7/research_opportunities_are_what_currently_sets/",
-   "published": "2026-08-07T18:34:47+00:00",
-   "excerpt": "OMSCS began with what was then a unique value proposition: A fully online, part time, affordable CS masters from a quality institution that retained academic rigor. I would no longer say that proposition is unique. You have several programs that hold the same promise, and even offer some advantages over OMSCS: UT Austin's MSCSO ($10k), which has a stronger ML and deep learning focus (and is more selective for people who care about that sort of thing) UIUC's online MCS ($20k, ish). I actually don't think this program has much of a comparative advantage other than the regional strength of UIUC's brand in some places CU Boulder's online MSCS ($15k), which has an on-ramp sequence with auto-admis",
-   "author": "/u/Aspiring2Yuppiedom",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "9cd5391e2905",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "How OMSCS changed my life for the better",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1venza3/how_omscs_changed_my_life_for_the_better/",
-   "published": "2026-08-03T19:51:49+00:00",
-   "excerpt": "I wanted to come on here to discuss how OMSCS has completely changed my career tragectory and how I think it can be a huge catalyst for your career as well. For context I graduated from a T40 University back in 2024, good school but definitely not a tech school. Like many graduates, at the time I was struggling to find work after graduating with only a small internship and some research experience on my resume. I was honestly distraught and felt completely stuck. I would spend my time networking, building personal projects and presenting them to startups, and even going to job conferences to try and land my first gig. After a little over a year with almost no success I was starting to give u",
-   "author": "/u/SwanAccomplished8369",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "046cbecd3228",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "I am planning to get married",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1ve6a3d/i_am_planning_to_get_married/",
-   "published": "2026-08-03T07:15:53+00:00",
-   "excerpt": "Hey everyone, I'm planning to apply for Spring 2027, but I'm a little unsure about the timing. If I'm admitted, I'll also be getting married around December and moving to another country London to join my wife. January and February will probably be spent settling into a new place, figuring out paperwork, and starting a new routine. Because my IELTS expires in February, Spring would be much more convenient than waiting another semester. My plan would only be one course at a time. For context, I've been a software engineer for about four years. I mostly work on backend systems, full-stack apps, AI products, and cloud infrastructure. I enjoy studying outside work anyway, which is why OMSCS has ",
-   "author": "/u/ApprehensiveDemand97",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "f766a2d11dba",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admitted"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
-   "title": "SGA Has Stopped Conference Funding for Online Master’s Students—With No Announcement!",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1vahbhv/sga_has_stopped_conference_funding_for_online/",
-   "published": "2026-07-30T02:52:27+00:00",
-   "excerpt": "Link: https://www.sga.gatech.edu/sga-conference-fund/ Honestly, this feels like a slap in the face. Tuition is increasing again this fall, and it seems to be becoming a yearly thing. Yes, I know Georgia Tech is still affordable for many students, and it's the University System of Georgia Board of Regents that made the tuition decision. Still, I believed that online master’s students would be treated equally to our on-campus peers. I was made to believe that unlike students in many other online master’s programs, we can actively participate in research, take research-focused courses, present at conferences, and publish in journals. Until now, I also believed that we could apply for SGA confer",
-   "author": "/u/ZealousidealDate5632",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "b83592a80f5b",
-   "admission_signal": true,
-   "keyword_hits": [
-    "decision"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-22T11:38:37.984911+08:00"
-  },
-  {
    "title": "How Does Georgia Institute of Technology Rank Among America's Best Colleges? - U.S. News & World Report",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01c0ZDYXhzQzI3X1RvNjE3VE5NckttYjRVQllCNkFTOG1PUDlodkE2cTRMM2ppbmJDUUlfOVZxLXJ6d2pOTS10WDRDS2hUNl85UmJQdmswakszN1k2d29aSURLRm84c1VadEZkOGtqMjEyVEZiLWs0MlVhRFRKUQ?oc=5",
    "published": "2017-02-24T03:40:54+00:00",
@@ -2449,21 +2162,6 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
-   "author": null,
-   "source": "Google News",
-   "id": "11f8714f6e18",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
    "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
    "published": "2022-05-07T07:00:00+00:00",
@@ -2494,13 +2192,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
-   "published": "2024-08-25T07:00:00+00:00",
-   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
+   "published": "2017-01-11T08:00:00+00:00",
+   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
    "author": null,
    "source": "Google News",
-   "id": "0236a502b4bf",
+   "id": "6cccadeeb3ff",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -2509,13 +2207,28 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
-   "published": "2017-01-11T08:00:00+00:00",
-   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
+   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
+   "published": "2025-02-28T08:00:00+00:00",
+   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
    "author": null,
    "source": "Google News",
-   "id": "6cccadeeb3ff",
+   "id": "11f8714f6e18",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
+   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
+   "published": "2024-08-25T07:00:00+00:00",
+   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "author": null,
+   "source": "Google News",
+   "id": "0236a502b4bf",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:41:09.102173+08:00",
+ "updated_at": "2026-12-08T18:05:10.202793+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -40,7 +40,7 @@
   {
    "name": "Medium #omscs",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "note": ""
   },
   {
@@ -1535,36 +1535,6 @@
    "first_seen": "2026-10-24T11:37:35.792721+08:00"
   },
   {
-   "title": "Which classes require (or would be easier with) x64 CPU architecture?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xdng4u/which_classes_require_or_would_be_easier_with_x64/",
-   "published": "2026-10-23T19:22:47+00:00",
-   "excerpt": "Which courses either require you to have a computer with x64 CPU architecture or would make your life noticeably easier if you used a CPU with that architecture compared to Apple Silicon? submitted by /u/JustAPieceOfMeat385 [link] [留言]",
-   "author": "/u/JustAPieceOfMeat385",
-   "source": "Reddit r/OMSCS",
-   "id": "aa80ca19d0eb",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:37:35.792721+08:00"
-  },
-  {
-   "title": "Soup Kings: The OG début straight outta KBAI",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xdn48e/soup_kings_the_og_début_straight_outta_kbai/",
-   "published": "2026-10-23T19:10:29+00:00",
-   "excerpt": "https://preview.redd.it/aooennfym9xh1.png?width=944&format=png&auto=webp&s=da81e9df1f95fa119dc09371dcf54dad33994d7a Following the smash hit \"Homework 2,\" Dr. Joyner and Dr. Ashok just released their debut album, \"Soup Kings\"! Listen to it as you finish your Mini-Project this weekend. [From Ed] submitted by /u/WilliamEdwardson [link] [留言]",
-   "author": "/u/WilliamEdwardson",
-   "source": "Reddit r/OMSCS",
-   "id": "6647a6d892b3",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:37:35.792721+08:00"
-  },
-  {
    "title": "Where Are They Now? Team Atlanta Takes AI Cybersecurity Beyond the Competition",
    "url": "https://omscs.gatech.edu/external-news/where-are-they-now-team-atlanta-takes-ai-cybersecurity-beyond-competition",
    "published": null,
@@ -1697,6 +1667,21 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
+   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
+   "published": "2024-08-25T07:00:00+00:00",
+   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "author": null,
+   "source": "Google News",
+   "id": "0236a502b4bf",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
    "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
    "published": "2023-05-03T07:00:00+00:00",
@@ -1742,21 +1727,6 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
-   "published": "2024-08-25T07:00:00+00:00",
-   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
-   "author": null,
-   "source": "Google News",
-   "id": "0236a502b4bf",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
    "title": "Georgia Tech’s Online MS In Computer Science Continues To Thrive. Why That’s Important For The Future of MOOCs - Forbes",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUjk1TXI4MW1UUnZXd3RMOG5VQlFIVkNmVWN4UFZCcVN6U3ItUjhmM3BNdGswOUZEMUk0cW5KYU1abm54RkowRTI4blN1OFFhY3I3MGtUTDE3SzFjdTFDNG5TTmZiaEdxclR0d3QwM0FZQWFmZkV4c21yMTFGc3p2TFZRcFFGMHlKOFJHSXd4NGNudnB6ZmZ2MGRGSWU3RjNZWWsyZVVlaTdabFhCLXp0LXYtdFlQeU00REgzYm4zVFQ3ZlphUjBwQTVpemhIX0ROMlBUSWh1Wkc4OWQ0S1J3bU1uTmRBTjlNeGh2QnphX2JmYW45VTZOTQ?oc=5",
    "published": "2021-07-01T07:00:00+00:00",
@@ -1779,36 +1749,6 @@
    "author": "B",
    "source": "Medium #omscs",
    "id": "ff0c3c06a57f",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
-   "title": "What It Actually Took to Apply to Georgia Tech’s OMSCS",
-   "url": "https://medium.com/@mktmargot/what-it-actually-took-to-apply-to-georgia-techs-omscs-c2610effa551?source=rss------omscs-5",
-   "published": "2026-08-21T10:01:03+00:00",
-   "excerpt": "Last time, I laid out the plan in one clean sentence: apply to Georgia Tech’s OMSCS, keep working, see what happens. What I left out is… Continue reading on Medium »",
-   "author": "CluelessChed",
-   "source": "Medium #omscs",
-   "id": "4c2fe4dd0136",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
-   "title": "Two Years Out, and Why I’m Not Waiting to Start",
-   "url": "https://medium.com/@mktmargot/two-years-out-and-why-im-not-waiting-to-start-b6323de31c97?source=rss------omscs-5",
-   "published": "2026-08-18T09:21:38+00:00",
-   "excerpt": "When my fiancé called to tell me he’d gotten into his MBA program, the news came bundled with something else — he wanted to get married… Continue reading on Medium »",
-   "author": "CluelessChed",
-   "source": "Medium #omscs",
-   "id": "e82dd4bdac48",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

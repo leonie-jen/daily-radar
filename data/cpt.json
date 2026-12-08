@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:42:03.206440+08:00",
+ "updated_at": "2026-12-08T18:06:04.371187+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,6 +58,42 @@
  ],
  "items": [
   {
+   "title": "Northwestern will return to pre-August standard for CPT review - The Daily Northwestern",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUEllRDRNRHdPdXRxUW1wY3lIZ0NBS0hFZTZPTUxoc3pBUVR3cmhBSUZ0bmt0eVR4SUNMMmV6RU8yajNkSldFZFVtbU9mWEtvd3U3R1dfU2lpbkJBWGR1djJDX3FrSEs1RlplY1czYjJKYy02M1h3UlFLQlpwSkVrT3BoV1lHVGFzaVc5UlJERnktZ2hmb0NGVXpZZjdsZjJOSjRwbUQ3dXZ2TjJxd0RLZDZHeU5rZXcwdWlhbGZIN2FfVHJQVElaSkRQLV9wQm81alJ5MmdoNHI4VWZvZzIzRw?oc=5",
+   "published": "2026-11-18T08:00:00+00:00",
+   "excerpt": "Northwestern will return to pre-August standard for CPT review The Daily Northwestern",
+   "author": null,
+   "source": "Google News",
+   "id": "eed3d06058ba",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-08T18:06:04.371187+08:00"
+  },
+  {
+   "title": "Chugh, LLP - Attorneys & CPAs - Chugh, LLP - Attorneys & CPAs",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTzFFeU9Ibng4c1NPRXFmRllLdVpQS1JlY3lKaUxsVWpRNjdMUmpVMmpqajBMZEN1MEV1TFpnQ3NFWDFraUFxb0pnU3RzcEtjc256VXRDVGtqa01UejR5VWxJU3Q1ZDJpcFhBOVlaeC04NDRjaElFcktBX1RsSzBQZ3NtRXctaC04Ul9GRmpyZUlFMU5DNlN2VEVFTEN5U3NyaFVqeDIwUDBycGdxRmVCTnEtenN4RW03LUg2a1B0ekNpNjRPLWxJaElmUWxLZ0Y2TjI1dWNHd1RLaDQwaXBDc0J1cS1ZTWFZWTZZR2ZfNA?oc=5",
+   "published": "2026-11-16T08:00:00+00:00",
+   "excerpt": "Chugh, LLP - Attorneys & CPAs Chugh, LLP - Attorneys & CPAs",
+   "author": null,
+   "source": "Google News",
+   "id": "d7cc8ffc18c8",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-08T18:06:04.371187+08:00"
+  },
+  {
+   "title": "International students express relief and criticisms as Georgetown resumes CPT - The Georgetown Voice",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVxekF2UmtnMlpqM1lOSzAtNjZEd0FHMjJVZG1LclB2NG45OTFPVWwwc2pVbDJmNU83c3BZcXRrX1RxZkdtblVPcV82X2J6MUZSNUc0c25iSllycjhWSGQwUTF2Qnp6Q0taalBiMGFvOUk2RmJKekFQSXItODdkQ250RVRKUFR1SUNKOFJ5blQtNFl3ZTZjYWZYRVFJMUJXeTQ2WmNtQzNLVEpKNDNfMkx6akhYY0ZoVnc?oc=5",
+   "published": "2026-12-07T22:25:34+00:00",
+   "excerpt": "International students express relief and criticisms as Georgetown resumes CPT The Georgetown Voice",
+   "author": null,
+   "source": "Google News",
+   "id": "5ca2e988e059",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-08T18:06:04.371187+08:00"
+  },
+  {
    "title": "The New School restricts CPT work authorization for international students - The New School Free Press",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVotSGdtdEZtRUJqS0NQZGMzcFJFODZxYXJVYmdORXdWRUVOWk1DRGRuX0JhZXIxUHNZQVlJWmEwdmlnNEVmcW10NFNiTmx6M0Nlc2VhNFpPNUFfYTNRNEhBVnd0QlZubnpya1ZWRF9xc0t5TFRmRGZNbEhXYTd4SzlQSWMxUFhxSjVEWi1WZXg5RktueE92dUJQYWlxaWw5bGhiVmFUSUNUdnBMUlZGN25Gb1dPVC1XWGJBRF9R?oc=5",
    "published": "2026-10-11T07:00:00+00:00",
@@ -67,6 +103,8 @@
    "id": "effe0bb33b50",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -79,6 +117,8 @@
    "id": "91542d4022b9",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -91,6 +131,8 @@
    "id": "ffa7a74d05a6",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -103,6 +145,8 @@
    "id": "21e923aa8029",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -115,6 +159,8 @@
    "id": "0ee8811a2c93",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -127,6 +173,8 @@
    "id": "6e0b18fe8d61",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -139,6 +187,8 @@
    "id": "be863969915d",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -151,6 +201,8 @@
    "id": "ac4d68df677a",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -163,6 +215,8 @@
    "id": "b1fee8944d29",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:03.206440+08:00"
   },
   {
@@ -648,20 +702,6 @@
    "first_seen": "2026-11-27T15:09:03.616714+08:00"
   },
   {
-   "title": "Chugh, LLP - Attorneys & CPAs - Chugh, LLP - Attorneys & CPAs",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWUV3dlB3aFhqVUtJRW9wenN0WV9HRURjSTBSNE8zVk53Z2dfSUVpLWMtWGp0VEhGZlVZc3BjTWNKZEZnVFlCcVBxRDRzeUFnaG8xUkF0N3VjSi1uWFpkLTFFNF9uZUhyd0NwaDVFX1BQVGlkSHBSSzQwUTk0M3puN0czWFBfTkl4VGd1TEJkT0M4Tmp1c0czdXZqVDMwalcyZnR5WVZvaTNyMFdPTmNKejd4Z3NicmhDT1RBR2VQMmo5aENtTHZLZ1p3N3RteXhuWlFvZGhDVGgyX3ZqMjhHUFdGMTA3RXBSWjZBakRDdmpmWGFQSTlCNlBNVktya25nY0hpZ29B?oc=5",
-   "published": "2026-10-08T07:00:00+00:00",
-   "excerpt": "Chugh, LLP - Attorneys & CPAs Chugh, LLP - Attorneys & CPAs",
-   "author": null,
-   "source": "Google News",
-   "id": "710a21fdf1f5",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-27T15:09:03.616714+08:00"
-  },
-  {
    "title": "DHS proposes $70K fee for initial OPT participation and $30K for extensions - Higher Ed Dive",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTnNvUEdTbzlubHBmUEMtUkVLZmd6cV9oMHpLZTdnVldQZDN1RHplRHphem54OHBmMWlTNXRJaWlNQWt4cGlwQ2FzMnhmOE1yeXdhQ3pZaHQyYTlhbXZhWEp5Zm5VZS1SMWkzQXRpNU83eVpweTdkbHpuelA4Rlc0WnZGbHA5ZmVlQVJLalRUMmpKMDVmZnRJam9tSnNlXzBuMFU5Y3gxNHFfMVpMQm52czdOUGJFUQ?oc=5",
    "published": "2026-10-07T07:00:00+00:00",
@@ -669,6 +709,20 @@
    "author": null,
    "source": "Google News",
    "id": "ab5c765d8ee9",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-27T15:09:03.616714+08:00"
+  },
+  {
+   "title": "Chugh, LLP - Attorneys & CPAs - Chugh, LLP - Attorneys & CPAs",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWUV3dlB3aFhqVUtJRW9wenN0WV9HRURjSTBSNE8zVk53Z2dfSUVpLWMtWGp0VEhGZlVZc3BjTWNKZEZnVFlCcVBxRDRzeUFnaG8xUkF0N3VjSi1uWFpkLTFFNF9uZUhyd0NwaDVFX1BQVGlkSHBSSzQwUTk0M3puN0czWFBfTkl4VGd1TEJkT0M4Tmp1c0czdXZqVDMwalcyZnR5WVZvaTNyMFdPTmNKejd4Z3NicmhDT1RBR2VQMmo5aENtTHZLZ1p3N3RteXhuWlFvZGhDVGgyX3ZqMjhHUFdGMTA3RXBSWjZBakRDdmpmWGFQSTlCNlBNVktya25nY0hpZ29B?oc=5",
+   "published": "2026-10-08T07:00:00+00:00",
+   "excerpt": "Chugh, LLP - Attorneys & CPAs Chugh, LLP - Attorneys & CPAs",
+   "author": null,
+   "source": "Google News",
+   "id": "710a21fdf1f5",
    "policy_signal": false,
    "relevance": null,
    "summary": null,
@@ -1152,20 +1206,6 @@
    "first_seen": "2026-11-21T13:57:12.181758+08:00"
   },
   {
-   "title": "CPT Lawsuit: Judge Weighs Pause on F-1 Internship Limits After Hearing - immigration-analytics.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkVHUkpaanpTLTNmRThlTHE4Zk5hSW55ckNwSzFtNXpRWnlsN0JpRmk2ZDFOb2xERVdueGVaUDFpdm02SzNBNUh6eFkwOERadnE4MzJweVFQTE1OQkttWnhpLWF3WE5wTGpPUEItSkNqX19RcFZFMjRFbFF6eE1mNVRwNnc0NjhEZGc?oc=5",
-   "published": "2026-11-09T08:00:00+00:00",
-   "excerpt": "CPT Lawsuit: Judge Weighs Pause on F-1 Internship Limits After Hearing immigration-analytics.com",
-   "author": null,
-   "source": "Google News",
-   "id": "bc8b79d3d105",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-20T14:04:01.376293+08:00"
-  },
-  {
    "title": "Back-to-back rulings block Trump's visa cap and CPT crackdown for international students - Latin Times",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjF5cy1jUkdOVFNMd0ZVQ05ocDdMYnVLYTdDanljZU56UUNvU25JZkQwVTliMDhnaFZOZF80cGdFTFJ6aWJDY0NnbkstNHdVQUlLR1RVR0ZRelQtc2xNd2d1eE9qVkRQOS1tRFpsUmk1WExKbU5BQjdTV3JkdGlsdzUtQW9rMmZZb1RHcE5tMkhZZ2xKZ0pwcmYyS2otakZjQUxMYm9Sd2lFNEhLaHBuczFJRUEwcVJKNFE?oc=5",
    "published": "2026-11-19T08:00:00+00:00",
@@ -1188,6 +1228,20 @@
    "source": "Google News",
    "id": "3586fc98dbd8",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-20T14:04:01.376293+08:00"
+  },
+  {
+   "title": "CPT Lawsuit: Judge Weighs Pause on F-1 Internship Limits After Hearing - immigration-analytics.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkVHUkpaanpTLTNmRThlTHE4Zk5hSW55ckNwSzFtNXpRWnlsN0JpRmk2ZDFOb2xERVdueGVaUDFpdm02SzNBNUh6eFkwOERadnE4MzJweVFQTE1OQkttWnhpLWF3WE5wTGpPUEItSkNqX19RcFZFMjRFbFF6eE1mNVRwNnc0NjhEZGc?oc=5",
+   "published": "2026-11-09T08:00:00+00:00",
+   "excerpt": "CPT Lawsuit: Judge Weighs Pause on F-1 Internship Limits After Hearing immigration-analytics.com",
+   "author": null,
+   "source": "Google News",
+   "id": "bc8b79d3d105",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -6330,130 +6384,6 @@
    "policy_signal": false,
    "relevance": null,
    "first_seen": "2026-10-25T11:35:53.948243+08:00"
-  },
-  {
-   "title": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn - The Daily Pennsylvanian",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1V3dERETDFOSkxnUGZLb2F0LVZuQ2p3WjBJUnpBN0RvXzZfYnR3WmZVTGlmUzdfRGV3ZnpFVlBybVpZNlo4aVhJbXRrbTVDSWxMb1gxZkhwb2dfWHVvMEs5eGkzSDJnYk5aU2ZyenRTVDJWcXNTQjAxN1g0cjdsaVY1TTdJMklrZ05UUzZEVG92Ymk1OTRHR3B0cDN2V3JKeVBIYmYzbw?oc=5",
-   "published": "2026-09-01T03:16:25+00:00",
-   "excerpt": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn The Daily Pennsylvanian",
-   "author": null,
-   "source": "Google News",
-   "id": "09fb146b2bb8",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "After second ICE threat, UC Berkeley indefinitely suspends international student work authorizations - Daily Cal",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQREk3RlI0eHZZbW00aGdKNy1aWjl0OHVDbGxIWS16OUpaNVNSM2ZDa2cwOGI5d3hJWVlwUDZ6a051bTQyM19QRXRJTkNjSE1lWlpfekRRTDlUTHVIakRubHg0SUlMNE5CMy0wSXJjZE1Ga2gyS1RxT19KQ0dVOFlHM1YtbDFnMmoyeWgxZ0dhZGc1cFFJNlVaZklvMWE4VW1fa1pHb2FZQXFTbWh4Y0VaLTQzelNfaVBkWXBNeFZla2Z0VmxsdmpTRUUwY250bnowMnNvUXZtSm5qb0tFZzFkZUFTOUQ4N2xReTJjYU0zOUlzRnZFYV9DcnlkNzJyaFY3UzZINnlPQUM0SENDU01TdU4tNHU?oc=5",
-   "published": "2026-08-26T07:00:00+00:00",
-   "excerpt": "After second ICE threat, UC Berkeley indefinitely suspends international student work authorizations Daily Cal",
-   "author": null,
-   "source": "Google News",
-   "id": "9fd83fec1d42",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "Trump administration proposes a $70,000 fee for international students to work in the U.S. - PBS",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDczRmpkQnAzSnNnQTh1SnJqNlVWbVBfSHJUcFROWklMQzNCRDJPdUllYlVmQVZ6OVJtRFlVRGY3bTQxUmZ1dDhBNmxNM0NOeDdJV0RYWHJpNGRITmVYc3EyeG14N0hWelFiMWFLdVV1QllLZXBWNmRiOGhaWEN4VGk5ZjFiVWg4alZJaEFIM1Y5RTV2Si1vWXFxc0tWMDl6RERRclNqRnZqYWRydVNkRTdESDFQRHpaa2k3ZWJXUWVWbGfSAcgBQVVfeXFMTXpaVS1PRWdEZUxmWUZ4aVBGc0tVeUdNNERFM29xVXB2R0Z1TFVWV0Y0TW9DbWVsV0pTS0U1TWk4Z2l5MDFLWFN2Nm5jOXdjWTkxRkU1TjJiY1c3WGlnY21QWWlmTXQ1cWVlOFl3RG9JbHhFRVVLNzhMbzdBQmFJTGxQSzRuWnVzWjNGaFVFdWxtY2hNZmxrZTNtWEp5RTNBaFRWVWl2V21sYnIyYjlESjhTZVlDckVzVnFBX2ZkUDdWb0w0X1dhZFc?oc=5",
-   "published": "2026-10-07T07:00:00+00:00",
-   "excerpt": "Trump administration proposes a $70,000 fee for international students to work in the U.S. PBS",
-   "author": null,
-   "source": "Google News",
-   "id": "84dd473d7772",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "PAUSED due to nationwide injunction: Fixed period of admission & extension of stay - FAQs for students in F-1 status in the U.S. prior to rule effective date - University of Colorado Boulder",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3JnaEd6NEN0ZTBoZkxIeXRDVjNKb3ZPWndkMlBfWVg1bUMwLUEtMHdUS0lJSHVXd0ppY19wby1fM01ZN2N6blZDWFJ2d0dUTG9TT0t1TGZwNFJfVGJUbFZKcHNqRWZIakhNVmtJNFVEUzREa0xqSHdWRGJvWWNkUnI1X2pLUGhORWZmT01fZGY4c0hidUlEOXdJV09mYlN6VTFJTkNTTmV0VGMtN0VJeGlpTjhhazJ1UEx5cFY1T2R6RjQzQlp6Xw?oc=5",
-   "published": "2026-08-31T07:00:00+00:00",
-   "excerpt": "PAUSED due to nationwide injunction: Fixed period of admission & extension of stay - FAQs for students in F-1 status in the U.S. prior to rule effective date University of Colorado Boulder",
-   "author": null,
-   "source": "Google News",
-   "id": "3fc04f803aa9",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "What is Curricular Practical Training and what does the latest ICE memo on CPT mean? A guide for F-1 stude - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQUI2LUdxM0RpUWRpMVBSQ0RPdHFJVEhBaklKUWc1VEpwVnluUFRPZ3o2ZFJyb2dUV0NRekJsSmg5VGlFdkVJOTYxSXJkMDVUZ0JPTGxQTEpTUTZpSFYzdXJpM0p3a0lzM2lpMFN5NkVzZFh4d0MxMEJMY1ZxdkxtRHBTYWNSTnozWUxDTUtHR05FVjdwVnhxRU5BcVNBQ0tDSFVLOURfM2J0Z21BTWlDX0VJS1d5dVE0QkNZSkh0b2gwejZqSnlzYWNPRGM2VWswYm5iQmFPMkpySklqMzJybUFrLTE5VHNzNlNnT1pVUEFBU1pUWGZ6TWpvYm4zQ0wtUHfSAYcCQVVfeXFMUFBkdHQxcXI4YjZ1UjRuQU9XSWJ3UXowNWgtX24tYlZXZU5rU09YbkwtNnlDQzM2U0JVTHZwMHVteHNJR1ZKc3FfaldoWlp3d1NuaUVPVVU2VDVZRFhwY2V3cUFwVzZDZGItaVVRRGVPRWl6V2FmS0h0U0pSSUZyYW41cnN6eVpNSzVGWlRuSFVQOXZQdDJoNzdlSk9OcEFiZzhuajFqOTJVcmJlM09DQjY3NU1wc0hvQkxRTEE5ZVg0WHV5Q2VXRjBpSXRqc2xIel9ibE5ZTEJJNzJkUTNXanlQTjBBNUdaaTJfUVl1QW1ZREsxQ3VOWXllMG1GdXMwYmtnLV9nT3c?oc=5",
-   "published": "2026-08-27T07:00:00+00:00",
-   "excerpt": "What is Curricular Practical Training and what does the latest ICE memo on CPT mean? A guide for F-1 stude The Economic Times",
-   "author": null,
-   "source": "Google News",
-   "id": "756702c732c7",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "J1",
-   "url": "https://www.reddit.com/r/immigration/comments/1xdabia/j1/",
-   "published": "2026-10-23T10:27:37+00:00",
-   "excerpt": "Are employers allowed to hire on J1 visa for a full time role? How does that work? Is J1 transfer allowed after opt? submitted by /u/Clean_Match6971 [link] [留言]",
-   "author": "/u/Clean_Match6971",
-   "source": "Reddit r/immigration CPT",
-   "id": "6e23076565d6",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "Should I take a short-term contract job on F-1 OPT if I already have a full-time job starting in March?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xd3wvw/should_i_take_a_shortterm_contract_job_on_f1_opt/",
-   "published": "2026-10-23T04:07:17+00:00",
-   "excerpt": "tl;dr: I’m an international student in the US on post-completion F-1 OPT. I received a short-term contract job paying fair hourly, potentially starting in early November. I’ve already accepted a full-time job starting March of 2027. The contract says I can resign at any time but requests two weeks’ notice. It also has a broad 18-month non-solicitation/non-performance clause. Is it worth taking the contract for a few months, or could it create immigration, legal, or future employment issues? I’m an international student in the US who recently graduated with a Master’s in Computer Science and am currently on post-completion F-1 OPT. I received an offer for a QA Engineer position through a staf",
-   "author": "/u/swedevknowsball",
-   "source": "Reddit r/immigration CPT",
-   "id": "3c7368549a11",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "Employment End Date Suddenly Disappeared from Inactive Post-Completion OPT in SEVP Portal — Has Anyone Experienced This?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xdpwqb/employment_end_date_suddenly_disappeared_from/",
-   "published": "2026-10-23T20:59:25+00:00",
-   "excerpt": "Hi everyone, I’m currently on STEM OPT and recently noticed something strange in my SEVP Portal. One of my previous employers under Inactive Post-Completion OPT had the correct employment end date displayed before, but suddenly the end date disappeared. This happened around the time my DSO was processing employment updates for my STEM OPT. I contacted SEVP, but they couldn’t explain why the end date disappeared. I’ve also reached out to my DSO to get it checked. My previous I-20s show the correct employment dates. Has anyone experienced something similar? ● Can historical employment end dates disappear due to a SEVIS/SEVP Portal synchronization issue? ● Has anyone noticed changes to inactive",
-   "author": "/u/Straight_Desk5415",
-   "source": "Reddit r/immigration CPT",
-   "id": "1c73f7907264",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
-  },
-  {
-   "title": "Title: H-1B COS pending (filed by consulting firm), joining a different company on STEM OPT. Transfer right after approval?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xdjuov/title_h1b_cos_pending_filed_by_consulting_firm/",
-   "published": "2026-10-23T17:07:26+00:00",
-   "excerpt": "On STEM OPT (valid till mid-2027). A consulting firm filed my H-1B COS in June, still pending. I never worked for them. I've accepted a full-time W-2 job at another company, starting next month on STEM OPT. Plan: once the COS is approved, my new employer files a change-of-employer petition right away. Questions: Anyone done this without ever working for or getting paid by the original petitioner? Any RFE issues? If the original company won't share the I-797A, how did your new employer handle it? The consulting firm had me sign a 2-year agreement. Did anyone face penalties for not joining? Thanks! submitted by /u/Nst0909 [link] [留言]",
-   "author": "/u/Nst0909",
-   "source": "Reddit r/immigration CPT",
-   "id": "b174f7e88c58",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-10-24T11:38:12.118886+08:00"
   },
   {
    "title": "DHS Finalizes End of Automatic EAD Extensions: Who Is Affected and What’s Next? - Reddy Neumann Brown PC",

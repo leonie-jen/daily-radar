@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:42:46.480343+08:00",
+ "updated_at": "2026-12-08T18:06:31.138341+08:00",
  "sources": [
   {
    "name": "匯率 USD/TWD",
@@ -22,6 +22,30 @@
  ],
  "items": [
   {
+   "title": "[美股] 2026-12-08 美股盤後報告",
+   "url": "https://harrymemo.com/outputs/us/2026-12-08_US_Market_Dashboard",
+   "published": "2026-12-08",
+   "excerpt": "",
+   "market_section": "us",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "80badbf9b175",
+   "relevance": null,
+   "first_seen": "2026-12-08T18:06:31.138341+08:00"
+  },
+  {
+   "title": "[台股] 2026-12-08 台股盤後報告",
+   "url": "https://harrymemo.com/outputs/tw/2026-12-08_TW_Market_Dashboard",
+   "published": "2026-12-08",
+   "excerpt": "",
+   "market_section": "tw",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "f9127819a98d",
+   "relevance": null,
+   "first_seen": "2026-12-08T18:06:31.138341+08:00"
+  },
+  {
    "title": "[台股] 2026-12-07 台股盤後報告",
    "url": "https://harrymemo.com/outputs/tw/2026-12-07_TW_Market_Dashboard",
    "published": "2026-12-07",
@@ -31,6 +55,8 @@
    "source": "哈利的投資研究筆記庫",
    "id": "92ecd4ef426a",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:46.480343+08:00"
   },
   {
@@ -43,6 +69,8 @@
    "source": "哈利的投資研究筆記庫",
    "id": "80e3bd6b5ffd",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-07T14:42:46.480343+08:00"
   },
   {
@@ -996,38 +1024,10 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-26T11:38:56.931046+08:00"
-  },
-  {
-   "title": "[美股] 2026-10-24 美股盤後報告",
-   "url": "https://harrymemo.com/outputs/us/2026-10-24_US_Market_Dashboard",
-   "published": "2026-10-24",
-   "excerpt": "",
-   "market_section": "us",
-   "paywalled": true,
-   "source": "哈利的投資研究筆記庫",
-   "id": "fe699537a349",
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:28.831850+08:00"
-  },
-  {
-   "title": "[台股] 2026-10-23 台股盤後報告",
-   "url": "https://harrymemo.com/outputs/tw/2026-10-23_TW_Market_Dashboard",
-   "published": "2026-10-23",
-   "excerpt": "",
-   "market_section": "tw",
-   "paywalled": true,
-   "source": "哈利的投資研究筆記庫",
-   "id": "2406d0aee12c",
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:38:28.831850+08:00"
   }
  ],
  "fx": {
-  "usd_twd": 32.991,
+  "usd_twd": 32.95,
   "source": "rter.info",
   "history": [
    {
@@ -1401,10 +1401,14 @@
    {
     "d": "2026-12-07",
     "v": 32.991
+   },
+   {
+    "d": "2026-12-08",
+    "v": 32.95
    }
   ],
-  "change_7d": 0.039,
-  "change_30d": 0.226,
+  "change_7d": 0.058,
+  "change_30d": 0.185,
   "alert_below": 30.5,
   "good_time_to_buy": false,
   "note": "中間價，實際銀行買賣會有價差"
@@ -1413,61 +1417,61 @@
   {
    "symbol": "^TWII",
    "name": "台股加權",
-   "price": 40963.46,
-   "change": -1079.63,
-   "change_pct": 2.57,
-   "currency": "TWD",
-   "as_of": "2026-12-04",
-   "market": "TW"
-  },
-  {
-   "symbol": "^GSPC",
-   "name": "S&P 500",
-   "price": 7297.07,
-   "change": -108.91,
-   "change_pct": -1.47,
-   "currency": "USD",
-   "as_of": "2026-12-05",
-   "market": "US"
-  },
-  {
-   "symbol": "^IXIC",
-   "name": "那斯達克",
-   "price": 24186.779,
-   "change": -586.24,
-   "change_pct": -2.37,
-   "currency": "USD",
-   "as_of": "2026-12-04",
-   "market": "US"
-  },
-  {
-   "symbol": "^SOX",
-   "name": "費半",
-   "price": 9362.482,
-   "change": -639.812,
-   "change_pct": -6.4,
-   "currency": "USD",
-   "as_of": "2026-12-04",
-   "market": "US"
-  },
-  {
-   "symbol": "2330.TW",
-   "name": "台積電",
-   "price": 2140.0,
-   "change": -120.0,
-   "change_pct": -5.31,
+   "price": 38886.28,
+   "change": -2077.18,
+   "change_pct": 5.07,
    "currency": "TWD",
    "as_of": "2026-12-07",
    "market": "TW"
   },
   {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "price": 7222.54,
+   "change": -74.53,
+   "change_pct": -1.02,
+   "currency": "USD",
+   "as_of": "2026-12-07",
+   "market": "US"
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "那斯達克",
+   "price": 23826.036,
+   "change": -360.743,
+   "change_pct": -1.49,
+   "currency": "USD",
+   "as_of": "2026-12-07",
+   "market": "US"
+  },
+  {
+   "symbol": "^SOX",
+   "name": "費半",
+   "price": 8991.846,
+   "change": -370.636,
+   "change_pct": -3.96,
+   "currency": "USD",
+   "as_of": "2026-12-07",
+   "market": "US"
+  },
+  {
+   "symbol": "2330.TW",
+   "name": "台積電",
+   "price": 2130.0,
+   "change": -10.0,
+   "change_pct": -0.47,
+   "currency": "TWD",
+   "as_of": "2026-12-08",
+   "market": "TW"
+  },
+  {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 138.81,
-   "change": -11.76,
-   "change_pct": -7.81,
+   "price": 130.87,
+   "change": -7.94,
+   "change_pct": -5.72,
    "currency": "USD",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-07",
    "market": "US"
   }
  ],

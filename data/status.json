@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-07T14:42:47.830571+08:00",
- "duration_sec": 139.2,
+ "updated_at": "2026-12-08T18:06:32.961825+08:00",
+ "duration_sec": 123.0,
  "sections": [
   {
    "key": "omscs",
    "label": "OMSCS 情報",
    "ok": true,
-   "items": 139,
+   "items": 135,
    "sources": [
     {
      "name": "Reddit r/OMSCS",
@@ -47,7 +47,7 @@
     {
      "name": "Medium #omscs",
      "ok": true,
-     "count": 10,
+     "count": 8,
      "note": ""
     },
     {
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 501,
+   "items": 495,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 965,
+   "items": 961,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -152,8 +152,8 @@
     },
     {
      "name": "LinkedIn 職缺",
-     "ok": false,
-     "count": 0,
+     "ok": true,
+     "count": 10,
      "note": "LinkedIn 常擋機器人，抓不到屬正常"
     },
     {

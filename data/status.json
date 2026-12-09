@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T18:06:32.961825+08:00",
- "duration_sec": 123.0,
+ "updated_at": "2026-12-09T18:04:51.311022+08:00",
+ "duration_sec": 143.5,
  "sections": [
   {
    "key": "omscs",
@@ -29,7 +29,7 @@
     {
      "name": "Google News",
      "ok": true,
-     "count": 10,
+     "count": 9,
      "note": ""
     },
     {
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 495,
+   "items": 460,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 961,
+   "items": 958,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 72,
+   "items": 74,
    "sources": [
     {
      "name": "匯率 USD/TWD",
@@ -210,12 +210,12 @@
      "name": "股價報價",
      "ok": true,
      "count": 1,
-     "note": "6 檔"
+     "note": "5 檔"
     },
     {
      "name": "哈利的投資研究筆記庫",
      "ok": true,
-     "count": 5,
+     "count": 6,
      "note": ""
     }
    ]

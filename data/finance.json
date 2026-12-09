@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:06:31.138341+08:00",
+ "updated_at": "2026-12-09T18:04:50.321744+08:00",
  "sources": [
   {
    "name": "匯率 USD/TWD",
@@ -11,16 +11,40 @@
    "name": "股價報價",
    "ok": true,
    "count": 1,
-   "note": "6 檔"
+   "note": "5 檔"
   },
   {
    "name": "哈利的投資研究筆記庫",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "note": ""
   }
  ],
  "items": [
+  {
+   "title": "[美股] 2026-12-09 美股盤後報告",
+   "url": "https://harrymemo.com/outputs/us/2026-12-09_US_Market_Dashboard",
+   "published": "2026-12-09",
+   "excerpt": "",
+   "market_section": "us",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "240628ce02b3",
+   "relevance": null,
+   "first_seen": "2026-12-09T18:04:50.321744+08:00"
+  },
+  {
+   "title": "[台股] 2026-12-09 台股盤後報告",
+   "url": "https://harrymemo.com/outputs/tw/2026-12-09_TW_Market_Dashboard",
+   "published": "2026-12-09",
+   "excerpt": "",
+   "market_section": "tw",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "d3e941a925e8",
+   "relevance": null,
+   "first_seen": "2026-12-09T18:04:50.321744+08:00"
+  },
   {
    "title": "[美股] 2026-12-08 美股盤後報告",
    "url": "https://harrymemo.com/outputs/us/2026-12-08_US_Market_Dashboard",
@@ -31,6 +55,8 @@
    "source": "哈利的投資研究筆記庫",
    "id": "80badbf9b175",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-08T18:06:31.138341+08:00"
   },
   {
@@ -43,15 +69,17 @@
    "source": "哈利的投資研究筆記庫",
    "id": "f9127819a98d",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-08T18:06:31.138341+08:00"
   },
   {
-   "title": "[台股] 2026-12-07 台股盤後報告",
+   "title": "[台股] 2026/12/07 台股盤後：⚠️ 今日重大事件：加權指數寫下史上第四大單日跌點、跌破年線；NVDA 延後季報申報與 AI…",
    "url": "https://harrymemo.com/outputs/tw/2026-12-07_TW_Market_Dashboard",
    "published": "2026-12-07",
-   "excerpt": "",
+   "excerpt": "2026/12/07 台股盤後：⚠️ 今日重大事件：加權指數寫下史上第四大單日跌點、跌破年線；NVDA 延後季報申報與 AI…｜哈利的投資研究筆記庫 ← 返回 報告列表 首頁 目錄 🤖 哈利小助理 🏛️ 台股市值前十 📈 大盤與重點指標 🏦 三大法人 📈 日漲幅資金主軸 📉 日跌幅資金主軸 🌡️ 產業熱力圖 📰 產業敘事 🔮 未來展望 💡 未來關注重點 📊 0050 估值雷達 🎯 0050 目標價 📋 0050 估值排行 TW Dashboard 報告：2026-12-07（台北）｜查詢：2026-12-07 18:32 台北 本日市場報告 估值雷達 Beta 🇹🇼 台股深度分析 Dashboard ⚠️ 今日重大事件 ：加權指數寫下史上第四大單日跌點、跌破年線；NVDA 延後季報申報與 AI Capex 疑慮催化電子鏈多檔跌停。 🤖 哈利小助理 · 今日精評 不專業分析師視野 · 統整盤勢與展望 偏多 偏防守：保留現金、減碼融資與漲停後追高部位； 2330 台積電 底倉可留但勿加碼，材料鏈等 12/10 催化明朗再評估。 美股科技恐慌外溢的「補跌殺盤日」——加權跌破年線、電子鏈一字排跌停，市場在賭 AI Capex 敘事是否進入驗證空窗而非單日洗盤。 總經背景 美東 12/4 費半 傳媒報導重挫約 6.4%， S&P 500 收跌 1.47%、 Nasdaq 2.37%； NVDA 延後提交 10-Q、OpenAI 營收傳落後目標等催化重燃 AI 變現疑慮。 10Y 公債 5.08%（ FRED DGS10 ，2026-12-03）維持貼 5% 上方。新台幣 USD/TWD 約 33.02（日 +0.32% ）。立法院審議國安基金是否擴大護盤規模，財政部傳備時間不及，政策預期未能即時穩住情緒。當日三大法人合計賣超 207.31 億（外資賣超 107.07 億、投信賣超 67.79 億、自營賣超 32.46 億）。 資金輪動 資金全面逃離昨日仍偏強的 AI 基建鏈：載板PCB（ 3037 欣興 、 8046 南電 、 2383 台光電 ）均跌約 -9.9% ，散熱電源（ 2308 台達電 、 3017 奇鋐 ）同步跌停；AI 網通（ 2345 智邦 、 2368 金像電 ）二度重摔。相對「抗跌」僅電信防禦（ 2412 中華電 、 3045 台灣大 、 4904 遠傳 ）與傳產航運（跌幅較淺），屬跌市避險而非新多頭主線。金融均跌約 -3% ，跟指數調節、非撐盤角色。 台美連動 NVDA -7.81% 與延後季報申報 → 市場解讀為 AI 龍頭內控／獲利能見度風險 → 費半 崩 → 台股 2308 台達電 、 3017 奇鋐 、 6669 緯穎 等「機櫃 Capex beta」率先跌停，ODM 2382 廣達 -2.78% 反而相對抗跌，代表賣的是估值與籌碼而非全面砍單。TSM ADR -4.69% 領先 2330 台積電 -4.65% （證交所收 2140 元、 -5.31% ）→ 代工權值跟跌但未領跌跌停潮，短線看外資期現貨是否續殺。OpenAI 營收傳落差 → 雲端 Capex 敘事動搖 → 載板／網通／散熱同時斷頭，與 DELL -5.59% 映射的緯穎週線 -17% 共振。 今日統整 跌深放大的「敘事反轉日」：媒體報導單日跌點為史上第四大、終場收在最低，加權 39,032.41 點（^TWII 日 -4.71% ，週 -5.08% ），4 萬點與 3.9 萬關卡一日失守。電子權值與材料鏈提款同步，僅電信三雄逆風收紅；上市成交 FMTQIK ",
    "market_section": "tw",
-   "paywalled": true,
+   "paywalled": false,
    "source": "哈利的投資研究筆記庫",
    "id": "92ecd4ef426a",
    "relevance": null,
@@ -1027,7 +1055,7 @@
   }
  ],
  "fx": {
-  "usd_twd": 32.95,
+  "usd_twd": 33.014,
   "source": "rter.info",
   "history": [
    {
@@ -1405,10 +1433,14 @@
    {
     "d": "2026-12-08",
     "v": 32.95
+   },
+   {
+    "d": "2026-12-09",
+    "v": 33.014
    }
   ],
-  "change_7d": 0.058,
-  "change_30d": 0.185,
+  "change_7d": 0.122,
+  "change_30d": 0.224,
   "alert_below": 30.5,
   "good_time_to_buy": false,
   "note": "中間價，實際銀行買賣會有價差"
@@ -1417,61 +1449,51 @@
   {
    "symbol": "^TWII",
    "name": "台股加權",
-   "price": 38886.28,
-   "change": -2077.18,
-   "change_pct": 5.07,
-   "currency": "TWD",
-   "as_of": "2026-12-07",
-   "market": "TW"
-  },
-  {
-   "symbol": "^GSPC",
-   "name": "S&P 500",
-   "price": 7222.54,
-   "change": -74.53,
-   "change_pct": -1.02,
-   "currency": "USD",
-   "as_of": "2026-12-07",
-   "market": "US"
-  },
-  {
-   "symbol": "^IXIC",
-   "name": "那斯達克",
-   "price": 23826.036,
-   "change": -360.743,
-   "change_pct": -1.49,
-   "currency": "USD",
-   "as_of": "2026-12-07",
-   "market": "US"
-  },
-  {
-   "symbol": "^SOX",
-   "name": "費半",
-   "price": 8991.846,
-   "change": -370.636,
-   "change_pct": -3.96,
-   "currency": "USD",
-   "as_of": "2026-12-07",
-   "market": "US"
-  },
-  {
-   "symbol": "2330.TW",
-   "name": "台積電",
-   "price": 2130.0,
-   "change": -10.0,
-   "change_pct": -0.47,
+   "price": 38976.81,
+   "change": 90.53,
+   "change_pct": 0.23,
    "currency": "TWD",
    "as_of": "2026-12-08",
    "market": "TW"
   },
   {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "price": 7257.08,
+   "change": 34.54,
+   "change_pct": 0.48,
+   "currency": "USD",
+   "as_of": "2026-12-08",
+   "market": "US"
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "那斯達克",
+   "price": 24026.105,
+   "change": 200.069,
+   "change_pct": 0.84,
+   "currency": "USD",
+   "as_of": "2026-12-08",
+   "market": "US"
+  },
+  {
+   "symbol": "^SOX",
+   "name": "費半",
+   "price": 8933.823,
+   "change": -58.023,
+   "change_pct": -0.65,
+   "currency": "USD",
+   "as_of": "2026-12-08",
+   "market": "US"
+  },
+  {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 130.87,
-   "change": -7.94,
-   "change_pct": -5.72,
+   "price": 129.86,
+   "change": -1.01,
+   "change_pct": -0.77,
    "currency": "USD",
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "market": "US"
   }
  ],

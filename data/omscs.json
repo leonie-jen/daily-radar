@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T18:03:07.622345+08:00",
+ "updated_at": "2026-12-10T21:24:07.021553+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "note": ""
   },
   {
@@ -1476,49 +1476,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-27T12:02:04.851438+08:00"
-  },
-  {
-   "title": "how do you guys find other students near you?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xer06w/how_do_you_guys_find_other_students_near_you/",
-   "published": "2026-10-25T02:47:17+00:00",
-   "excerpt": "i've seen a bunch of posts here like \"anyone from ___?\" and it got me thinking has anyone actually found classmates in their city or someone from the same course to study with? how'd you do it? for me it's kinda hard since everything's online. curious if it's just me or if others feel the same, or if you just don't care about meeting people and that's fine too lol submitted by /u/Alive_Cow304 [link] [留言]",
-   "author": "/u/Alive_Cow304",
-   "source": "Reddit r/OMSCS",
-   "id": "794540f4c7df",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-26T11:37:37.724246+08:00"
-  },
-  {
-   "title": "Any Chicago meetups late Dec / early Jan?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xe3xhl/any_chicago_meetups_late_dec_early_jan/",
-   "published": "2026-10-24T09:09:59+00:00",
-   "excerpt": "Hi all! I’m an incoming Spring 2027 student, currently based in Seoul. I’ll be in Chicago for about three weeks, from late December through mid-January. I know most people will probably be busy with family over the holidays, but if anyone’s planning a meetup in Chicago around then, I’d love to join! Coffee, drinks, whatever works. It’d be great to meet some fellow OMSCS folks in person before the semester kicks off. Thanks! submitted by /u/kokoyellow [link] [留言]",
-   "author": "/u/kokoyellow",
-   "source": "Reddit r/OMSCS",
-   "id": "4d59e495fa74",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-26T11:37:37.724246+08:00"
-  },
-  {
-   "title": "Looking for 2 Guest Tickets – Fall 2026 OMSCS Commencement",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xep2tm/looking_for_2_guest_tickets_fall_2026_omscs/",
-   "published": "2026-10-25T01:08:43+00:00",
-   "excerpt": "Hey everyone! I’m looking for 2 extra guest tickets for Georgia Tech’s Fall 2026 commencement ceremony. If anyone has spare tickets they won’t be using, I’d really appreciate it if you could reach out. Please feel free to comment or send me a DM. Thanks in advance, and congratulations to everyone graduating this fall! 🎓🐝 submitted by /u/Queim [link] [留言]",
-   "author": "/u/Queim",
-   "source": "Reddit r/OMSCS",
-   "id": "60cc11604dbb",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "first_seen": "2026-10-26T11:37:37.724246+08:00"
   },
   {
    "title": "Seeking Third Technical Cofounder",

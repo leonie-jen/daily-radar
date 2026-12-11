@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T21:24:07.021553+08:00",
+ "updated_at": "2026-12-11T21:58:36.026559+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -1416,66 +1416,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-29T12:45:03.990995+08:00"
-  },
-  {
-   "title": "Any update on the separate conference (travel) fund for us?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xfm9js/any_update_on_the_separate_conference_travel_fund/",
-   "published": "2026-10-26T03:35:16+00:00",
-   "excerpt": "A while ago, I posted here that SGA had stopped Conference & Career Development Fund eligibility for Online Master’s students. Their FAQ currently says: “A separate fund for Online Masters students is being planned.” Has anyone heard any update on this separate fund, including when it might become available? Just wondering if there has been any progress since the policy change. Thanks! submitted by /u/ZealousidealDate5632 [link] [留言]",
-   "author": "/u/ZealousidealDate5632",
-   "source": "Reddit r/OMSCS",
-   "id": "b1af1eda4172",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-27T12:02:04.851438+08:00"
-  },
-  {
-   "title": "GaTech MSCS vs UIUC MCS",
-   "url": "https://www.reddit.com/r/gradadmissions/comments/1liooah/gatech_mscs_vs_uiuc_mcs/",
-   "published": "2025-06-23T18:40:32+00:00",
-   "excerpt": "Title. Not interested in research. My concern is with Georgia Tech; I feel the degree may not help me stand out, given the large number of OMSCS graduates entering the job market compared to UIUC. (Nothing against OMSCS, it’s just that there may be too many of us for the degree to remain a strong differentiator) What would be the better choice here? Edit: this question is for the ON CAMPUS programs submitted by /u/Much-Level3132 [link] [留言]",
-   "author": "/u/Much-Level3132",
-   "source": "Reddit r/gradadmissions",
-   "id": "e7950603383b",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-27T12:02:04.851438+08:00"
-  },
-  {
-   "title": "Georgia Tech OMSCS vs Electrical Engineering MS at Northeastern",
-   "url": "https://www.reddit.com/r/gradadmissions/comments/1la9u1q/georgia_tech_omscs_vs_electrical_engineering_ms/",
-   "published": "2025-06-13T07:25:35+00:00",
-   "excerpt": "I am working full time and planning on doing a part time masters. Both Northeastern and Georgia Tech would cost roughly the same and are relatively cheap due to a tuition scholarship. I eventually want to pursue something in the HPC/Hardware Software Codesign space, but my main goal is just to continue my education. I do not know how Georgia Tech’s CS masters would look vs NEU’s masters in Electrical Engineering on my resume, and I am not sure whether the tradeoff of an in person program in Boston would be worth the flexibility of a fully online program. Any opinions or advice is appreciated. submitted by /u/TheSid12 [link] [留言]",
-   "author": "/u/TheSid12",
-   "source": "Reddit r/gradadmissions",
-   "id": "0730751e61f7",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-27T12:02:04.851438+08:00"
-  },
-  {
-   "title": "Non-CS Background, Applying to OMSCS for Fall 2027 - Is It Worth It?",
-   "url": "https://www.reddit.com/r/gradadmissions/comments/1xeg2br/noncs_background_applying_to_omscs_for_fall_2027/",
-   "published": "2026-10-24T18:29:23+00:00",
-   "excerpt": "Hi everyone! I’m considering applying to Georgia Tech’s OMSCS program for Fall 2027 and would appreciate some feedback on my background and whether this is the right path for me. **Education** * Bachelor’s degree in Communications and Media Studies from the University of Calgary (non-CS). * Took introductory courses in Python and Java during my degree. * Also completed a couple of Web Communications courses covering HTML, CSS, JavaScript, and PHP. **Additional Preparation** * Completed Harvard’s CS50’s Web Programming with Python and JavaScript (CS50W). * Completed a web development bootcamp with mentorship from a senior developer at SoSafe. * Earned a Certificate of Distinction in the Canad",
-   "author": "/u/Defiant_Mud602",
-   "source": "Reddit r/gradadmissions",
-   "id": "cff81ddf976d",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-27T12:02:04.851438+08:00"
   },
   {
    "title": "Seeking Third Technical Cofounder",

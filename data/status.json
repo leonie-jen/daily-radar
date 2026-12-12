@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T21:59:55.321887+08:00",
- "duration_sec": 128.1,
+ "updated_at": "2026-12-12T21:57:47.094877+08:00",
+ "duration_sec": 126.2,
  "sections": [
   {
    "key": "omscs",
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 462,
+   "items": 470,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 954,
+   "items": 945,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -152,8 +152,8 @@
     },
     {
      "name": "LinkedIn 職缺",
-     "ok": false,
-     "count": 0,
+     "ok": true,
+     "count": 10,
      "note": "LinkedIn 常擋機器人，抓不到屬正常"
     },
     {
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 76,
+   "items": 75,
    "sources": [
     {
      "name": "匯率 USD/TWD",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:56:39.711764+08:00",
+ "updated_at": "2026-12-13T20:01:11.874734+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "note": ""
   },
   {
@@ -52,6 +52,32 @@
  ],
  "items": [
   {
+   "title": "5 Reasons Why I Enjoy Taking Online Masters to learn Data Science - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1phSncwdjQxY0QzRWQzbWVnZEpfdlI2RnlKSi1fUmJHQWU5YXVSMTRjbTRoTUNmM2paOTA1clhJWUg3X0d1TWlaUVRFMThkYXRJdGwtWWI0WmtMOEpxTmdoYWN4NWQxblVqb2VuUVNoLWdTVm9KY0lQUVVfUnhrNnY3T2NCMXA4MFVWclljZTN5QzNSRHhXUHZ1Ui1NdTVQY21oeGF5THNYdEdGUlJJN0t0aE8weEU?oc=5",
+   "published": "2020-12-26T08:00:00+00:00",
+   "excerpt": "5 Reasons Why I Enjoy Taking Online Masters to learn Data Science DataDrivenInvestor",
+   "author": null,
+   "source": "Google News",
+   "id": "3e299541f687",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-13T20:01:11.874734+08:00"
+  },
+  {
+   "title": "Former Teaching Assistant and Student Embark on OMSCS Journey Together - Georgia Tech News Center",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2VDUmNlTndDQmoweGltZGF2MGpWTTdYZmNjUHZtQlBrYUN0dUVkYjVrV2poNER1SnJ4czhMUmRhVHVydEdONmExc3VYSUJyZGJYdk54OWlRTFZYTUxGXzZlQUFlVGx3eG85eXpJZmpnbXk4S2ZseTJSMjZfRGVLaTI5aEJlclZTVjN6QV81VnpDazBvd25lamJoenlTcDVBV0kxUnJnWGpJbk0?oc=5",
+   "published": "2024-05-07T07:00:00+00:00",
+   "excerpt": "Former Teaching Assistant and Student Embark on OMSCS Journey Together Georgia Tech News Center",
+   "author": null,
+   "source": "Google News",
+   "id": "d4e768abfb19",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-13T20:01:11.874734+08:00"
+  },
+  {
    "title": "Use Python to Analyze Georgia Tech OMSCS Course Ratings and Reviews - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ2tWbDh3Tk9jY1p1Tml6Q09vNmo5VllFRHZIcndHV3g3NERiRFdXdjc0QkIxbWJodmwwNXJfZkF5S0JoTWZXOHlaWExlR0Jpci16OHAyclYwdVBvNXlaV2VFV3BLbUYxNTd6c3M0TVZtVy1RWk1UdExvZHlBRk5XSnVuZFBwTzMxVngyX21qOXdIcElydEZOT09QbGtrU25zc05jRE0xbUQ2MndabTBvSUdDcUVhaWhLRkE?oc=5",
    "published": "2023-04-21T07:00:00+00:00",
@@ -62,6 +88,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-12T21:56:39.711764+08:00"
   },
   {
@@ -1356,81 +1384,6 @@
    "first_seen": "2026-10-30T12:44:13.847971+08:00"
   },
   {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlJvNDJaQ09BUWh6Q3JaaWE3Z0p3WlYwTnBZNGNtYTVQeFVzYXFtQVlLTHB6T3dPWnIwenRZeS1MQ3ppeDZYcVotdldSMnlPQTU5SFgwS1FJUFhEVlluNUVtLVZnWG9RVExfSEREMTBuZmZ0ZGtLaVF1YnFiaHRkeTFvRWwzR3RibzhiYUhqTGZ5dHdPTTc2NVEzTGw0a293eFVRQURHUjdKVmthN0dPN0lET3duREJr?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
-   "author": null,
-   "source": "Google News",
-   "id": "fdaa4f968c53",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:45:03.990995+08:00"
-  },
-  {
-   "title": "CS 6515: Graduate Algorithms New Format",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xhlosc/cs_6515_graduate_algorithms_new_format/",
-   "published": "2026-10-28T11:38:47+00:00",
-   "excerpt": "Hey everyone, Heard through the grapevine that GA changed up its format recently, and honestly, this class scares me the most. Since it's slated to be my final class to cross the finish line, I really want to make sure I pass it on the first try and don't get stuck lingering. For those currently in it or who just went through the newer format: - How has the course been treating you since the changes? - For a class like GA, do you recommend pre-studying specific topics beforehand, or is it fine to just go in cold when the semester starts? Appreciate any reality checks or advice! submitted by /u/brodzyb [link] [留言]",
-   "author": "/u/brodzyb",
-   "source": "Reddit r/OMSCS",
-   "id": "633375620592",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:45:03.990995+08:00"
-  },
-  {
-   "title": "Preparing Math and ML for OMSCS(ML Specialization)",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xhfwwi/preparing_math_and_ml_for_omscsml_specialization/",
-   "published": "2026-10-28T05:46:01+00:00",
-   "excerpt": "I'm planning to start Georgia Tech's OMSCS program (Machine Learning specialization) in Fall 2027, and I'm a bit worried about my math and machine learning background. I've found several resources that I'm considering: Georgia Tech's Linear Algebra MOOCs on edX Georgia Tech's Probability and Statistics MOOCs on edX MIT 18.06 – Linear Algebra Andrew Ng's Machine Learning Specialization MIT 6.036 – Introduction to Machine Learning I'm not sure which ones to prioritize or whether completing all of them would be overkill. For those who have taken OMSCS ML courses, especially CS 7641, which resources would you recommend? Are there any other courses or topics I should focus on? I'd really apprecia",
-   "author": "/u/Frequent-Till862",
-   "source": "Reddit r/OMSCS",
-   "id": "01b4caa3e69d",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:45:03.990995+08:00"
-  },
-  {
-   "title": "Question on option to select",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xhko5k/question_on_option_to_select/",
-   "published": "2026-10-28T10:45:39+00:00",
-   "excerpt": "Hello Everyone, I am looking to know what are the implications related to people who select Project vs Thesis vs Course option, career-wise? Can someone explain what option is better than other and why? I am looking for interviews from large companies after I complete the OMSCS. Do companies look for if specific options were selected by students? submitted by /u/somik1987 [link] [留言]",
-   "author": "/u/somik1987",
-   "source": "Reddit r/OMSCS",
-   "id": "2a75a87853e8",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:45:03.990995+08:00"
-  },
-  {
-   "title": "Should I withdraw from AOS ?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xh25gg/should_i_withdraw_from_aos/",
-   "published": "2026-10-27T19:26:48+00:00",
-   "excerpt": "This is my 4th semester. I took HPCA in Fall 25, GIOS in Spring 26 and CN in Summer 26. I scored all A so far. So a perfect 4 gpa. But now in AOS, after getting scores of HW, prelab, project 1 and test 1, I stand at 70%. I am lagging behind in course content too. I am worried I will only get B. And leaving grade aside too, I feel like I am not able to learn that much, I need to revisit these things to understand better. So I am thinking of withdrawing, but i am not sure. Do I still have a chance to cover up? According to my calculations, I will need 100% scores in almost all the remaining tests and projects. I think there is no curve. submitted by /u/uniquesoulfromearth [link] [留言]",
-   "author": "/u/uniquesoulfromearth",
-   "source": "Reddit r/OMSCS",
-   "id": "916b06ef2d60",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:45:03.990995+08:00"
-  },
-  {
    "title": "Seeking Third Technical Cofounder",
    "url": "https://news.ycombinator.com/item?id=48682086",
    "published": "2026-06-26T03:39:51Z",
@@ -1547,13 +1500,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
-   "published": "2024-08-25T07:00:00+00:00",
-   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
+   "published": "2022-05-07T07:00:00+00:00",
+   "excerpt": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging Nature",
    "author": null,
    "source": "Google News",
-   "id": "0236a502b4bf",
+   "id": "29987ae51976",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -1562,13 +1515,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
-   "published": "2022-05-07T07:00:00+00:00",
-   "excerpt": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging Nature",
+   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
+   "published": "2023-05-03T07:00:00+00:00",
+   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "29987ae51976",
+   "id": "54defa3e479c",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -1607,13 +1560,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
-   "published": "2023-05-03T07:00:00+00:00",
-   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
+   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
+   "published": "2024-08-25T07:00:00+00:00",
+   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "54defa3e479c",
+   "id": "0236a502b4bf",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

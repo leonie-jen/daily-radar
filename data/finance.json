@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:57:45.660217+08:00",
+ "updated_at": "2026-12-13T20:02:13.717247+08:00",
  "sources": [
   {
    "name": "匯率 USD/TWD",
@@ -16,7 +16,7 @@
   {
    "name": "哈利的投資研究筆記庫",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "note": ""
   }
  ],
@@ -31,6 +31,8 @@
    "source": "哈利的投資研究筆記庫",
    "id": "cc4fd0a7d033",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-12T21:57:45.660217+08:00"
   },
   {
@@ -1026,48 +1028,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-30T12:45:24.017248+08:00"
-  },
-  {
-   "title": "[美股] 2026-10-29 美股盤後報告",
-   "url": "https://harrymemo.com/outputs/us/2026-10-29_US_Market_Dashboard",
-   "published": "2026-10-29",
-   "excerpt": "",
-   "market_section": "us",
-   "paywalled": true,
-   "source": "哈利的投資研究筆記庫",
-   "id": "ca99f3cd5079",
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:46:26.169972+08:00"
-  },
-  {
-   "title": "[加密貨幣] 2026-10-29 加密貨幣盤後報告",
-   "url": "https://harrymemo.com/outputs/crypto/2026-10-29_CRYPTO_Weekly_Dashboard",
-   "published": "2026-10-29",
-   "excerpt": "",
-   "market_section": "crypto",
-   "paywalled": true,
-   "source": "哈利的投資研究筆記庫",
-   "id": "01f732d37387",
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:46:26.169972+08:00"
-  },
-  {
-   "title": "[台股] 2026-10-28 台股盤後報告",
-   "url": "https://harrymemo.com/outputs/tw/2026-10-28_TW_Market_Dashboard",
-   "published": "2026-10-28",
-   "excerpt": "",
-   "market_section": "tw",
-   "paywalled": true,
-   "source": "哈利的投資研究筆記庫",
-   "id": "56f8a812a44b",
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-29T12:46:26.169972+08:00"
   }
  ],
  "fx": {
@@ -1465,10 +1425,14 @@
    {
     "d": "2026-12-12",
     "v": 33.043
+   },
+   {
+    "d": "2026-12-13",
+    "v": 33.043
    }
   ],
   "change_7d": 0.004,
-  "change_30d": 0.079,
+  "change_30d": 0.207,
   "alert_below": 30.5,
   "good_time_to_buy": false,
   "note": "中間價，實際銀行買賣會有價差"
@@ -1507,11 +1471,11 @@
   {
    "symbol": "^SOX",
    "name": "費半",
-   "price": 9167.838,
-   "change": 372.892,
-   "change_pct": 4.24,
+   "price": null,
+   "change": null,
+   "change_pct": null,
    "currency": "USD",
-   "as_of": "2026-12-11",
+   "as_of": null,
    "market": "US"
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T20:02:02.917331+08:00",
+ "updated_at": "2026-12-14T20:52:01.635895+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,15 +58,41 @@
  ],
  "items": [
   {
+   "title": "UCI reviews international student work program following second ICE memo - New University",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVlVNTBCVE9OSGxrVTZEQlVld2w3a3JrVUJxVHlTOGx0Tm5tS3VubjgyaHBzTExFMk5vWDltMW0xU3NyTkphcVhiSXRUUHVTR3FGTWNHMjZQOWwxeF8wYVdPMHRxWjVGWm8wRHBpWi1rMUFhdDVOUndlQWQ0aF9QNWRWZ05US3NNZHJWaHhQMmxqWjRoTk1YYklqeUVkZnZWWmVUSXBkZzhRT044T2xr?oc=5",
+   "published": "2026-08-27T07:00:00+00:00",
+   "excerpt": "UCI reviews international student work program following second ICE memo New University",
+   "author": null,
+   "source": "Google News",
+   "id": "490b306680e4",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-14T20:52:01.635895+08:00"
+  },
+  {
+   "title": "CPT restrictions won’t bear positive results - Daily Trojan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUk1ua0tKdURTX2tTNVdOZHBWcm9fNkh4UlBIemZOcGhScVlkdk5JXzJ1RDh1aWVpWGY5VkxMTFp5YkJlMFlKTkNMUWJPRnliRmdVaHptYnhfZzJwaVNldjhKc3BLN2N3bko0R0RjSzdCRDZZYmRiOV8xeUhjTU9SZGpkUzUwUQ?oc=5",
+   "published": "2026-09-04T07:00:00+00:00",
+   "excerpt": "CPT restrictions won’t bear positive results Daily Trojan",
+   "author": null,
+   "source": "Google News",
+   "id": "637700b09ea4",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-14T20:52:01.635895+08:00"
+  },
+  {
    "title": "Uncertainty remains for international students after Vanderbilt resumes CPT processing for NYC program - The Vanderbilt Hustler",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcHJVMVhBNEJEaGRINDh6QV9wX24wZTVqUFFRem54VTQxVkg2UEZSdks2RUZuQVM5NENMNjFHNUtvM3lBaEpseklHWUl4R2ZLU2lKcW5nbWZjYXJiYjJraDRGRDJFV1NsS2tFcnM3eUw5VFRsYWxwdjhwLV9GX2NLME5lNG04QWt0SFUwTG9jZ0ZLUHVISGZrQXpTcHdiQnBBeGw4dG5FaU9MYjhGdU9qcUNJdjVHUE51dWFNa0Zobk9IUXlkTXlrbjczdzYzVjhuRzB3MVJ5Rm80QmRW?oc=5",
-   "published": "2026-12-12T18:18:57+00:00",
+   "published": "2026-12-12T17:43:32+00:00",
    "excerpt": "Uncertainty remains for international students after Vanderbilt resumes CPT processing for NYC program The Vanderbilt Hustler",
    "author": null,
    "source": "Google News",
    "id": "38543912140d",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -79,6 +105,8 @@
    "id": "706a12dbac09",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -91,6 +119,8 @@
    "id": "c76120c18c35",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -103,6 +133,8 @@
    "id": "69f4ab24ff48",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -115,6 +147,8 @@
    "id": "b1098100ee3c",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -127,6 +161,8 @@
    "id": "a5b21ac9a2c6",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -139,6 +175,8 @@
    "id": "1fb549c3bff4",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -151,6 +189,8 @@
    "id": "29d970faaef5",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -163,6 +203,8 @@
    "id": "a8273b602110",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -175,6 +217,8 @@
    "id": "8819a5c6aab5",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
@@ -354,6 +398,20 @@
    "first_seen": "2026-12-11T21:59:12.194282+08:00"
   },
   {
+   "title": "How to Stay in France After Graduation | Job Seeker & Business Creator Permit - Fragomen",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjhoeXJ0QnVvc0w0SHhjVU5LU1R6RVlIZTh3RTFpX282eC1vU0tmY0owUGg4aU9CaDNnaW10SDltWTg0T3gxMmxsVUQwQktIcVpQRWMwV3dYMVI4V0F2Q0VoVVh5WjFkeUF0cTlFM2owXzRhSVJieFBYVUdUVVJuM2UySFpOeG1lekl1V29DLVZsZmJtbXNJb1VSWGdIcWlCSTlReHRpS0hwNEdtUUNDOHJUMm9Rc2FYUllOa1QteUhMdw?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "excerpt": "How to Stay in France After Graduation | Job Seeker & Business Creator Permit Fragomen",
+   "author": null,
+   "source": "Google News",
+   "id": "337b4254fdad",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-11T21:59:12.194282+08:00"
+  },
+  {
    "title": "Wellesley to lift CPT pause, not all international students eligible - The Wellesley News",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2sxSVZBUkREakxxYUYzelpGY1FpT21sb1VjUFVXTlhlbEZSdFV0bFlKQXlqazBUY1Mtb2ozQmlvYk00c3ZmcmxETXJDNFNDeGtyb1FzM0lweUZOSU9vbFQ4UEtiak5MM2t6OS1zb1JmLTJEdG9SZXU1TjJHbkl1a1RzRHV5dDhXOW1FVjUxUVpTRXhmSmloZWF3ejdSa3NnZXZiaUVxcEdrNlhnYzhyTlpPUjQwdFAwdEMtRjNmWQ?oc=5",
    "published": "2026-12-11T13:11:14+00:00",
@@ -380,18 +438,6 @@
    "first_seen": "2026-12-11T21:59:12.194282+08:00"
   },
   {
-   "title": "How to Stay in France After Graduation | Job Seeker & Business Creator Permit - Fragomen",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjhoeXJ0QnVvc0w0SHhjVU5LU1R6RVlIZTh3RTFpX282eC1vU0tmY0owUGg4aU9CaDNnaW10SDltWTg0T3gxMmxsVUQwQktIcVpQRWMwV3dYMVI4V0F2Q0VoVVh5WjFkeUF0cTlFM2owXzRhSVJieFBYVUdUVVJuM2UySFpOeG1lekl1V29DLVZsZmJtbXNJb1VSWGdIcWlCSTlReHRpS0hwNEdtUUNDOHJUMm9Rc2FYUllOa1QteUhMdw?oc=5",
-   "published": "2026-12-10T11:20:24+00:00",
-   "excerpt": "How to Stay in France After Graduation | Job Seeker & Business Creator Permit Fragomen",
-   "author": null,
-   "source": "Google News",
-   "id": "337b4254fdad",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-12-11T21:59:12.194282+08:00"
-  },
-  {
    "title": "Formerly tightened student visa regulations loosened following summer crackdown - The Williams Record",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmdMRVFDV3NDSnNleTJraEN1Q05PYVVXOGF6X0tSU3JMUGtSMWUwWlczelAwSWhDTkVlSkJmbUdvU1FtOXdPeEd5YzVPTktNSmg5OXdBOHJGYlhPUkRSTlI0SHcwMHhNUmpvSjBDRnQ5TldDLU1rMzI4eG9UQVlyNDMtRnNlOHR5ekZVRTZIMUsxSTl5blo4cWF6OFV3ZFB6MTF0VC1iSmlYVUYwUG42OHZmc0hRYUM2N0Vj?oc=5",
    "published": "2026-12-09T09:34:22+00:00",
@@ -408,7 +454,7 @@
   {
    "title": "Harvard Resumes Temporary Work Authorization for International Students - The Harvard Crimson",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEJSdl9YRkV1Zy00S0IzWTRlSlB3OFpIM1h6OWZpSUx0by1vUWFXd1dtNzBlc3N4RXNaOFV1WkNoWFphYWdjbjVZM1JGcDhkM25ULWVQcnBjY3V4NEF5ZWt6TlJ0OTUwMlU5TklEdE1xWFZpRlNrMG55NlRubUlPTEo3OWtvdXYzclU5aHUxcw?oc=5",
-   "published": "2026-12-09T21:05:48+00:00",
+   "published": "2026-12-08T08:00:00+00:00",
    "excerpt": "Harvard Resumes Temporary Work Authorization for International Students The Harvard Crimson",
    "author": null,
    "source": "Google News",
@@ -5946,76 +5992,6 @@
    "first_seen": "2026-10-30T12:45:08.186554+08:00"
   },
   {
-   "title": "OPT RFE from USCIS requesting biometrics due to potentially adverse information",
-   "url": "https://www.reddit.com/r/immigration/comments/1xip7iw/opt_rfe_from_uscis_requesting_biometrics_due_to/",
-   "published": "2026-10-29T16:45:03+00:00",
-   "excerpt": "I received an RFE from USCIS stating that potentially adverse information was found during the review of my case and that I need to appear at an Application Support Center (ASC) to have my biometrics collected, including my photograph, signature, and fingerprints. The notice says that after completing the biometrics appointment, I must submit a copy of the stamped ASC appointment notice as part of my RFE response. My concern is that I already completed my biometrics in April, and they took my photograph at that time. However, my ASC-stamped notice was damaged, so I cannot include a clear copy of it with my RFE response. My RFE response deadline is November 15. I have a few questions: 1)Has a",
-   "author": "/u/Odd_Ring_3621",
-   "source": "Reddit r/immigration CPT",
-   "id": "f15c9c914d80",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:45:08.186554+08:00"
-  },
-  {
-   "title": "Title: H-1B Consular Processing With Former Employer — Now on STEM OPT With Different Employer. Travel and Transfer Questions",
-   "url": "https://www.reddit.com/r/immigration/comments/1xhxp8v/title_h1b_consular_processing_with_former/",
-   "published": "2026-10-28T19:19:20+00:00",
-   "excerpt": "Hi everyone, I’m currently on F-1 STEM OPT and looking for insights from anyone who has experienced a similar situation. My situation: ● I was selected in the FY 2027 H-1B lottery. ● My previous employer was a staffing/vendor company, and I was working on a client project when they filed my H-1B petition under consular processing (not change of status). ● The client project eventually ended, and my employment with the sponsoring vendor also ended. ● Around the same time, I received a full-time job offer from a different company and switched employers while remaining on STEM OPT. ● I completed the required STEM OPT employer-change reporting with my school and received an updated I-20. ● My F-",
-   "author": "/u/Cute-Host4273",
-   "source": "Reddit r/immigration CPT",
-   "id": "116b06b6aa85",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:45:08.186554+08:00"
-  },
-  {
-   "title": "STEM OPT I-983: HR and manager both signed, but my manager is in India and my DSO is asking for his US phone number. What can I do?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xhw9v9/stem_opt_i983_hr_and_manager_both_signed_but_my/",
-   "published": "2026-10-28T18:28:44+00:00",
-   "excerpt": "Hi everyone, I’m on F-1 OPT and working for an E-Verify employer. I’m hoping someone has dealt with this before. Where things stand with my I-983 for STEM Extension: My HR has completed and signed their part. My manager has also signed. Both are willing to cooperate and sign whatever is needed. The problem is that my manager works from India, so he doesn’t have a US phone number. My DSO is asking for the supervisor’s US phone number, and I’m not sure how to handle it. Some questions: Does the supervisor on the I-983 need to be physically in the US, or is it fine for them to be based abroad? Is a US phone number actually required, or can I provide his Indian number with the country code (+91)",
-   "author": "/u/Curious_Musician1680",
-   "source": "Reddit r/immigration CPT",
-   "id": "338eaf147158",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:45:08.186554+08:00"
-  },
-  {
-   "title": "DHS Proposes Significant New Fees for Optional Practical Training - JD Supra",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSW1IX2F6RFJPS2VrVG5kdEFGaF9iajF3SWNLUk5kc3htcVhCMjg0Y3BiYXJwaWc0YlA3ZUR6WGd3R1ZtUVYyU2g5SlJrWHJQbFNXLU16YXNLZnJUUmZFQV9kYUE4YUNURXpVcUt6WlJfMUwyZnphcmUyLXYyU0R2c0pZT1FRa1k?oc=5",
-   "published": "2026-10-15T07:00:00+00:00",
-   "excerpt": "DHS Proposes Significant New Fees for Optional Practical Training JD Supra",
-   "author": null,
-   "source": "Google News",
-   "id": "e8b5c67b4f6b",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:45:08.186554+08:00"
-  },
-  {
-   "title": "UMD international graduate students face new internship limits after federal restrictions - The Diamondback",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOVI3elBmRkJBWkhFYzFmV2duVjhYZTNrQi1NdFBnOTFSOVdzS2s4UWN0Y2cyTG9RbkpEOTVmWUdxWFhFMldVNlJoX1BnVVJTWnA0Sm02czUwaFRZcVFGMEx6aW5ic0d2TFpCQWl3bWNZZ0J0WC1QT01xa3hNVFg4RG1EZVVlZy1mcW8xanhFQXlZczhQSzVBMkFTaFBsR3R0?oc=5",
-   "published": "2026-10-29T04:00:00+00:00",
-   "excerpt": "UMD international graduate students face new internship limits after federal restrictions The Diamondback",
-   "author": null,
-   "source": "Google News",
-   "id": "fb5657734814",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:45:08.186554+08:00"
-  },
-  {
    "title": "Understanding proposed changes to Optional Practical Training (OPT) - American Physical Society",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWFFka01DZDJKaGJZbVg4QUxSWFFfaXMxTm1Na2ZQY0gydTN1Nzg2dFpEcF9qb19qMGpNOXB1dUx0NDk0dFNiWWtIWXlWWnpjMDZacHNZSndRUWJlY0FPVi1XZjVzYVRqNURpdU5acWpuYmMyMW9pWEJPUy1VNkNKbktmWHlOMWZveW1SVXE0STFzeWZKNkQ2Y1VNZFhSTlJCaFE?oc=5",
    "published": "2026-10-21T15:44:49+00:00",
@@ -6254,20 +6230,6 @@
    "first_seen": "2026-09-05T21:08:07.595859+08:00"
   },
   {
-   "title": "International students face new CPT scrutiny as Trump administration warns US universities - The American Bazaar",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaldNWHV5N0E5MUV2VFphNjNTQUxCdVZJMVRTVHhYUUVIMmVYZDlOYXJkZmdtZkpzNzBsRUpqbXVrV0dPNXppVHdvd1o5T1p0aEhqd2xDcTVfQTZucXFERDZzVnpmZFFHRUlhcnprUmt6b0wxMkhmdkp5N0pNSnRTLUZoT1BOUUVtc1lSMmY0ajdHM3NMODlqSGlwSlVDRGJVdldnZzhHaktweF85UW9SelF6SWNVQURHNE1NSElueTIwUnJWYk1saHctVVZjb3F5QnRQU0duUjhXdw?oc=5",
-   "published": "2026-08-28T07:00:00+00:00",
-   "excerpt": "International students face new CPT scrutiny as Trump administration warns US universities The American Bazaar",
-   "author": null,
-   "source": "Google News",
-   "id": "8b2f8ee84ac4",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:08:07.595859+08:00"
-  },
-  {
    "title": "International students could face tighter CPT scrutiny under new SEVP warning - The American Bazaar",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYUFyQWhsVmVFQndJY0tYVHhGSE1wcko5UlNUY1lxOS14MVAtTXlzdmtoLW84eVQ5QVVjSW1GZ2d6cmxsQ0U2eUl0V2N1TFNBQnN6d2FHRk5FZWlOOTdVQ0VaWGNySFgxMDFvQ1RvNXJpalM2b2YyazU5MElsWVBERFJIaXdaRUV3MnFDSEpkZVZnLUctUWJSbTF0MDI0ZjFIcW1rSzZGUVFQSlVaQlhuZzgySE1zRktBanNOX1BfWEFZQWI0eXcxOQ?oc=5",
    "published": "2026-08-13T07:00:00+00:00",
@@ -6276,6 +6238,20 @@
    "source": "Google News",
    "id": "06deb0faf5ec",
    "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:08:07.595859+08:00"
+  },
+  {
+   "title": "International students face new CPT scrutiny as Trump administration warns US universities - The American Bazaar",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaldNWHV5N0E5MUV2VFphNjNTQUxCdVZJMVRTVHhYUUVIMmVYZDlOYXJkZmdtZkpzNzBsRUpqbXVrV0dPNXppVHdvd1o5T1p0aEhqd2xDcTVfQTZucXFERDZzVnpmZFFHRUlhcnprUmt6b0wxMkhmdkp5N0pNSnRTLUZoT1BOUUVtc1lSMmY0ajdHM3NMODlqSGlwSlVDRGJVdldnZzhHaktweF85UW9SelF6SWNVQURHNE1NSElueTIwUnJWYk1saHctVVZjb3F5QnRQU0duUjhXdw?oc=5",
+   "published": "2026-08-28T07:00:00+00:00",
+   "excerpt": "International students face new CPT scrutiny as Trump administration warns US universities The American Bazaar",
+   "author": null,
+   "source": "Google News",
+   "id": "8b2f8ee84ac4",
+   "policy_signal": false,
    "relevance": null,
    "summary": null,
    "tags": null,

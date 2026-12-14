@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T20:01:11.874734+08:00",
+ "updated_at": "2026-12-14T20:51:07.764308+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -62,6 +62,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:01:11.874734+08:00"
   },
   {
@@ -75,6 +77,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-13T20:01:11.874734+08:00"
   },
   {
@@ -1316,66 +1320,6 @@
    "author": "vedantbarve",
    "source": "Medium #omscs",
    "id": "b7b6734adc4f",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:44:13.847971+08:00"
-  },
-  {
-   "title": "Anyone else not finding time after work anymore and its affecting OMSCS?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xibt52/anyone_else_not_finding_time_after_work_anymore/",
-   "published": "2026-10-29T05:52:16+00:00",
-   "excerpt": "Hi, I wanted to share my experience over the past year. My boss found out about AI and since then has been working me like a dog. I’m working 60 hour weeks now and on top of it I have to attend hackathons, give presentations at conferences, evaluate new AI tools, answer calls on a Sunday and work on thanksgiving too. This just started happening to me a year ago. I used to have time after work to actually do my OMSCS course work but now I’m constantly doing work after work just to keep up with the new technology and stay competitive. I worked as a software engineer for 5 years before this year and I never had to work this hard to stay on top of things. I know this program is designed for peop",
-   "author": "/u/Typical_Childhood674",
-   "source": "Reddit r/OMSCS",
-   "id": "ea09279d4a77",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:44:13.847971+08:00"
-  },
-  {
-   "title": "Should I drop CS6515. Is it worth staying at this point?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xi67my/should_i_drop_cs6515_is_it_worth_staying_at_this/",
-   "published": "2026-10-29T01:02:31+00:00",
-   "excerpt": "As of right now I currently have a 55.83% in the course and just took exam 3 this past weekend and now coming to the conclusion that for the graphs exam I have a suboptimal solution for 1/2 problems and judging from what the TA said in office hours I also got the second frq completely wrong on this exam. There are 2 more exams with one of them being the final that has a 10% extra credit. And as of right now I am in the ML spec but have the courses needed for the AI spec so could possibly get a C and switch specs. But at this point I don't know if I can even get a C grade in this class. I have this weekend to decide, I don't feel like I am making the connections needed to do well on these exa",
-   "author": "/u/Emotional-Corgi4923",
-   "source": "Reddit r/OMSCS",
-   "id": "5539f369dc25",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:44:13.847971+08:00"
-  },
-  {
-   "title": "AOS is kinda old outdated, is CS 6211: System Design for Cloud Computing same old and outdated?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xhxbu2/aos_is_kinda_old_outdated_is_cs_6211_system/",
-   "published": "2026-10-28T19:06:07+00:00",
-   "excerpt": "Doing AOS rn, reading papers and watching videos.. feels super outdates, even kinda boring tbh. is CS 6211: System Design for Cloud Computing same old and outdated ? or is DC wouild be a bit better more align with current tech ? submitted by /u/Bitter-Shop-7724 [link] [留言]",
-   "author": "/u/Bitter-Shop-7724",
-   "source": "Reddit r/OMSCS",
-   "id": "81b4b9d89911",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-30T12:44:13.847971+08:00"
-  },
-  {
-   "title": "Not yet enrolled, when can I access my gatech email?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xcv9nx/not_yet_enrolled_when_can_i_access_my_gatech_email/",
-   "published": "2026-10-22T21:23:47+00:00",
-   "excerpt": "I need a gatech email and account to signup for my country's local educational benefits. I can login to BuzzPort and Passport, but outlook 365 does not work. submitted by /u/Appropriate-Air-4592 [link] [留言]",
-   "author": "/u/Appropriate-Air-4592",
-   "source": "Reddit r/OMSCS",
-   "id": "e437beaf43d0",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

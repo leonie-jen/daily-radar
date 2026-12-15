@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T20:51:07.764308+08:00",
+ "updated_at": "2026-12-16T02:42:04.246182+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "note": ""
   },
   {
@@ -51,6 +51,19 @@
   }
  ],
  "items": [
+  {
+   "title": "OMSCS Alum Teams with His Family to Create App Aiding Children with Echolalia - Georgia Tech News Center",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDFKQnBKMmNfUVNsWWZhVHVMSldHaE5MbnpZTngyZTJ1MDAtODc1dmZRenJvLTkyLUhqamgwZXlvT0VDZUJVN3E3TF93WTZ3dDg5X1VmSWFZcnBwd3FJMUVMMlZ4N3ZMLS03OHRYZDY1TFpMNWhLeDBabTJ6MzZKaGFJNTlvUWJaaC1UN1pscWFGQm4xMXhLaTNQazJYQy1hQWpUWEExcw?oc=5",
+   "published": "2025-01-27T08:00:00+00:00",
+   "excerpt": "OMSCS Alum Teams with His Family to Create App Aiding Children with Echolalia Georgia Tech News Center",
+   "author": null,
+   "source": "Google News",
+   "id": "3fe0c49fd522",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-16T02:42:04.246182+08:00"
+  },
   {
    "title": "5 Reasons Why I Enjoy Taking Online Masters to learn Data Science - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1phSncwdjQxY0QzRWQzbWVnZEpfdlI2RnlKSi1fUmJHQWU5YXVSMTRjbTRoTUNmM2paOTA1clhJWUg3X0d1TWlaUVRFMThkYXRJdGwtWWI0WmtMOEpxTmdoYWN4NWQxblVqb2VuUVNoLWdTVm9KY0lQUVVfUnhrNnY3T2NCMXA4MFVWclljZTN5QzNSRHhXUHZ1Ui1NdTVQY21oeGF5THNYdEdGUlJJN0t0aE8weEU?oc=5",
@@ -1206,113 +1219,6 @@
    "first_seen": "2026-11-01T12:48:37.518677+08:00"
   },
   {
-   "title": "Thoughts on New ML Course Format",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xjogl6/thoughts_on_new_ml_course_format/",
-   "published": "2026-10-30T19:11:57+00:00",
-   "excerpt": "Looks like it finally happened - ML is getting an update as of the Dr. Joyner email an hour ago. Based on the instructor, seems like the new format will probably match the on-campus version going on this fall [ Link ]. I'm taking it now, so obviously I had to compare. From the syllabus and scrolling through the notes, the big differences seems to be: 4 \"assignments\" that seem to likely be more traditional homework (10% each) + one term-long \"project\" that looks more like a combo of two Isabell-style reports (supervised / unsupervised). More direct coverage of math, including SVD, optimization theory, etc. in much more detail. RL is completely dropped. Big sections are Math / Info Theory, Uns",
-   "author": "/u/tryinryan_",
-   "source": "Reddit r/OMSCS",
-   "id": "43d65f573a93",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
-   "title": "Is AIES actually a course on ethics in Statistics?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xjv4ku/is_aies_actually_a_course_on_ethics_in_statistics/",
-   "published": "2026-10-30T23:44:46+00:00",
-   "excerpt": "Looking through the open lectures for AI Ethics and Society, it looks like the content is mostly bias in statistical data? Is my reading correct that the course primarily focuses on the Data Science / statistics? I took KBAI previously and we had many insightful and thought-provoking side discussions on Ed about AI alignment, ethics frameworks and governance, self-driving cars' approach to the trolley problem , what the implementation of Asimov's laws in AI would look like.... so many fascinating topics... and I see none of that in the lectures at a glance, only endless statistics... Is there more to the course, actually focusing on AI? submitted by /u/EnchantedPlaneswalke [link] [留言]",
-   "author": "/u/EnchantedPlaneswalke",
-   "source": "Reddit r/OMSCS",
-   "id": "00dc7382e995",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
-   "title": "How is NLP this Fall? Does it still feel annoying?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xjh0ix/how_is_nlp_this_fall_does_it_still_feel_annoying/",
-   "published": "2026-10-30T14:33:24+00:00",
-   "excerpt": "I’m very torn on whether to take NLP or KBAI as my very last course in the program. I think NLP would be more interesting and feels like it would be nicer to talk about in interviews, KBAI and its consistency is something I also heavily value for my very last class. NLP’s behavior towards students also hasn’t been the most appealing. The quizzes weekly where I would have to clear out my desk setup seems like a nuisance. Sure I do it now for CN, but it’s just twice a semester for that class. Any advice or recommendations? submitted by /u/RuinousTrickster [link] [留言]",
-   "author": "/u/RuinousTrickster",
-   "source": "Reddit r/OMSCS",
-   "id": "4e57b2021996",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
-   "title": "HELP - FAANG offer, First Semester, Withdrawal, Readmission",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xjqnvr/help_faang_offer_first_semester_withdrawal/",
-   "published": "2026-10-30T20:36:27+00:00",
-   "excerpt": "I'm in my first semester of ML4T, I enjoy it, but I got a job offer and start November 30th. I feel like the position is closer to what I already did (business/finance), and it wasn't OMSCS that got me this job. But I enjoy OMSCS and want to have an option in the future to maybe work on similar things. I'm only in my first class. Tomorrow is the withdrawal deadline. I don't see myself taking spring or summer classes, so I'd have to get readmission. Just have no idea if withdrawing is better than toughing it out, getting at least a B, and then seeking readmission later. I havea big move coming up so finishing the class will be TOUGH. HELP ! submitted by /u/distant-explosion [link] [留言]",
-   "author": "/u/distant-explosion",
-   "source": "Reddit r/OMSCS",
-   "id": "38e78222d45a",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admission"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
-   "title": "Those who took gios in fall 2025 and spring 2026, what was the grade cutoff for an A",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xjpdb9/those_who_took_gios_in_fall_2025_and_spring_2026/",
-   "published": "2026-10-30T19:47:07+00:00",
-   "excerpt": "TLDR: Those of you who took gios in fall 2025 and spring 2026, what was the grade cutoff for an A? I am trying to see if it makes sense for me to drop the course or not Unfortunately my grade for the project 1 was not so hot - I had a working solution for part 1 server, but accidentally submitted the solution for part 2 server to part 1 (I was sleep deprived and panicking to submit part 2) - so I lost the points for part 1 server on top of not completing part 2 client or the readme. I really want an A for this course because it may help with getting into other courses, internships, or even a PhD program if I decide to pursue that. Assuming I get 100% on the rest of the projects and perform s",
-   "author": "/u/Duum",
-   "source": "Reddit r/OMSCS",
-   "id": "0fb8f2c5f195",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
-   "title": "CS 7470 Mobile and Ubiquitous Computing (How has the course been recently)?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xjdqib/cs_7470_mobile_and_ubiquitous_computing_how_has/",
-   "published": "2026-10-30T12:14:42+00:00",
-   "excerpt": "Hi everyone, For those currently taking CS 7470 Mobile and Ubiquitous Computing in Fall 2026 or who took it in Summer 2026, how has the course been? It has had a reputation for poor organisation, unclear structure and unresponsive TAs in previous semesters. Have things improved? I'd particularly appreciate feedback on: Course organisation and TA responsiveness. Average workload (hours per week). Assignments and project difficulty. Any recent experiences would be appreciated. Thanks! submitted by /u/crisdanyx [link] [留言]",
-   "author": "/u/crisdanyx",
-   "source": "Reddit r/OMSCS",
-   "id": "e94217ab983e",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
-   "title": "How is KBAI this semester? Fall 26",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xiyqe3/how_is_kbai_this_semester_fall_26/",
-   "published": "2026-10-29T22:46:58+00:00",
-   "excerpt": "I’m looking at options for my second class next semester. it seems like KBAI has changed a few times in the last bunch of years, so I’m not sure how much stock I should put in historical sentiments. how have students found the class this semester? submitted by /u/Necessary-Buffalo-97 [link] [留言]",
-   "author": "/u/Necessary-Buffalo-97",
-   "source": "Reddit r/OMSCS",
-   "id": "99d80295ef93",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-31T12:29:13.537675+08:00"
-  },
-  {
    "title": "A Step-by-Step Guide to Applying to Georgia Tech’s OMSCS Program as an Indian Applicant",
    "url": "https://medium.com/@barvevedant/a-step-by-step-guide-to-applying-to-georgia-techs-omscs-program-as-an-indian-applicant-3912d09aa2e1?source=rss------omscs-5",
    "published": "2026-10-29T12:52:48+00:00",
@@ -1444,13 +1350,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
-   "published": "2022-05-07T07:00:00+00:00",
-   "excerpt": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging Nature",
+   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
+   "published": "2023-05-03T07:00:00+00:00",
+   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "29987ae51976",
+   "id": "54defa3e479c",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -1459,13 +1365,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
-   "published": "2023-05-03T07:00:00+00:00",
-   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
+   "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
+   "published": "2022-05-07T07:00:00+00:00",
+   "excerpt": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging Nature",
    "author": null,
    "source": "Google News",
-   "id": "54defa3e479c",
+   "id": "29987ae51976",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

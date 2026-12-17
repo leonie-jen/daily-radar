@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T19:14:09.183847+08:00",
+ "updated_at": "2026-12-17T12:56:14.764262+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -34,7 +34,7 @@
   {
    "name": "OMSCS 官方公告",
    "ok": true,
-   "count": 3,
+   "count": 10,
    "note": ""
   },
   {
@@ -52,6 +52,42 @@
  ],
  "items": [
   {
+   "title": "GT Researchers Play Lead Role at NeurIPS 2026",
+   "url": "https://omscs.gatech.edu/external-news/gt-researchers-play-lead-role-neurips-2026",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "7c47a5589605",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-17T12:56:14.764262+08:00"
+  },
+  {
+   "title": "Where Are They Now? Team Atlanta Takes AI Cybersecurity Beyond the Competition",
+   "url": "https://omscs.gatech.edu/external-news/where-are-they-now-team-atlanta-takes-ai-cybersecurity-beyond-competition",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "76452fa7004b",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-17T12:56:14.764262+08:00"
+  },
+  {
+   "title": "When a Ship’s Systems Lie, Cybersecurity Gets Complicated",
+   "url": "https://omscs.gatech.edu/external-news/when-ships-systems-lie-cybersecurity-gets-complicated",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "0fdbc2225ff1",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-17T12:56:14.764262+08:00"
+  },
+  {
    "title": "TumorLab: Drug synergy and 96-well plate planning from omics data",
    "url": "https://tumorlab.org/",
    "published": "2026-12-16T05:20:40Z",
@@ -61,6 +97,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-16T19:14:09.183847+08:00"
   },
   {
@@ -1171,36 +1209,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-03T13:40:43.902212+08:00"
-  },
-  {
-   "title": "Seminar schedule/timing question",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xljz5l/seminar_scheduletiming_question/",
-   "published": "2026-11-02T01:13:14+00:00",
-   "excerpt": "Is there an official schedule for seminars? besides what is listed on this page -- https://omscs.gatech.edu/seminars . Or how do you know when they are going to be offered? I am asking because I'm starting this upcoming Spring semester and my plan was to start with Computer Networks. Then I saw that last summer the Intro to C Programming seminar was offered and I read some people suggested it's a good way to brush up on C before taking GIOS. So I was going to go Computer Networks this spring, Intro to C seminar in the summer (because I was guessing it was offered only in the summer as it was offered this fall), then GIOS next fall. However, I just looked at the classes for this spring and I ",
-   "author": "/u/sammaus",
-   "source": "Reddit r/OMSCS",
-   "id": "71f1ef329381",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-02T12:50:45.631851+08:00"
-  },
-  {
-   "title": "Georgia Tech OMSCS Robotics: AI Techniques Course Review | Vlog Ep. 15 - YouTube",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5NU03Z1Y1d3dBaUUtNk1mM1p4SDI2M3Vtb09SNHdicFZ1YXBSUzNwaE1WVVZlV0E3ZTFrVFlySDlEakFPOFJJbWJGcUpjTTVRb0tKUGVPREhSMWNj?oc=5",
-   "published": "2025-05-25T07:00:00+00:00",
-   "excerpt": "Georgia Tech OMSCS Robotics: AI Techniques Course Review | Vlog Ep. 15 YouTube",
-   "author": null,
-   "source": "Google News",
-   "id": "b4ee9a4b24a4",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-02T12:50:45.631851+08:00"
   },
   {
    "title": "A Step-by-Step Guide to Applying to Georgia Tech’s OMSCS Program as an Indian Applicant",

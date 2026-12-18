@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:56:14.764262+08:00",
+ "updated_at": "2026-12-18T12:17:10.387551+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -28,7 +28,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "note": ""
   },
   {
@@ -61,6 +61,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-17T12:56:14.764262+08:00"
   },
   {
@@ -73,6 +75,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-17T12:56:14.764262+08:00"
   },
   {
@@ -85,6 +89,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-17T12:56:14.764262+08:00"
   },
   {
@@ -1255,10 +1261,10 @@
    "first_seen": "2026-10-21T11:39:08.980336+08:00"
   },
   {
-   "title": "OMSCS: The Revolution Will Be Digitized - Communications of the ACM",
+   "title": "OMSCS: The Revolution Will Be Digitized - Communications of the ACM -",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WV090QjhDRGRFeVB5ZmEtdmh0Z1h5V1VYM3F1NF9QQ2IzU0Z6QnhFU0dMa0wwbmdoa0hrUkZVZlJ4N1JwQllwV0g2aw?oc=5",
    "published": "2020-08-01T07:00:00+00:00",
-   "excerpt": "OMSCS: The Revolution Will Be Digitized Communications of the ACM",
+   "excerpt": "OMSCS: The Revolution Will Be Digitized Communications of the ACM -",
    "author": null,
    "source": "Google News",
    "id": "11dbfbd3de7e",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:17:10.387551+08:00",
+ "updated_at": "2026-12-19T12:12:03.597031+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -1170,51 +1170,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-05T13:31:35.214136+08:00"
-  },
-  {
-   "title": "CS6750: 1st semester workload experience",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xmi0t2/cs6750_1st_semester_workload_experience/",
-   "published": "2026-11-03T03:15:26+00:00",
-   "excerpt": "I've started OMSCS this semester, and I made the mistake of taking 2 courses - HCI & RAIT. I will only talk about HCI here. Learning material on this is an F-ing A. Top class. Some background: I have a CS undergrad degree and 9 YOE. But the structure of the course material, papers and examples are great! GREAT! Sure, after going through it you will feel - \"A lot of this is common sense.\" But you know, Newton's 1st law feels the same too. After you've learnt something, it's starts feeling simpler and common sense. That's the magic of the teacher. Try reading a chapter's required reading before going through the lecture material, you'll understand what I mean. Anyway, on the workload. I'll be ",
-   "author": "/u/Low_Supermarket1228",
-   "source": "Reddit r/OMSCS",
-   "id": "13ea73af0ac2",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-03T13:40:43.902212+08:00"
-  },
-  {
-   "title": "How bad are these NLP Meta lectures",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xlnwr3/how_bad_are_these_nlp_meta_lectures/",
-   "published": "2026-11-02T04:34:06+00:00",
-   "excerpt": "Currently taking up NLP and going through the lectures done in collaboration with Meta. It's pathetically bad and I have learnt nothing. Just reading from the notes would have been easier for me. Is it just me or do other folks agree? submitted by /u/Background_Topic9458 [link] [留言]",
-   "author": "/u/Background_Topic9458",
-   "source": "Reddit r/OMSCS",
-   "id": "c666d6948bd6",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-03T13:40:43.902212+08:00"
-  },
-  {
-   "title": "Cannot login into Canvas - Getting 2FA Error",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xmj274/cannot_login_into_canvas_getting_2fa_error/",
-   "published": "2026-11-03T04:07:24+00:00",
-   "excerpt": "https://preview.redd.it/go7dz6cxnbzh1.png?width=1043&format=png&auto=webp&s=87ab8448a74cce41b85d8fcda044d829657ba66a Same as body, i tried and i was able to login into Passport but cannot login to canvas. Can anyone help? As its part of MFA Failure Cannot login to Gradescope Outlook Canvas EDIT: Its resolved now! submitted by /u/Cold_Releasee [link] [留言]",
-   "author": "/u/Cold_Releasee",
-   "source": "Reddit r/OMSCS",
-   "id": "846f1b2ff54b",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-03T13:40:43.902212+08:00"
   },
   {
    "title": "A Step-by-Step Guide to Applying to Georgia Tech’s OMSCS Program as an Indian Applicant",

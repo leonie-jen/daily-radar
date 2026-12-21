@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:57:32.957850+08:00",
+ "updated_at": "2026-12-21T12:25:07.316535+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,6 +58,126 @@
  ],
  "items": [
   {
+   "title": "DHS’s $100k Fee on STEM OPT Would Break High-Skilled Immigration - Institute for Progress",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB3TlgyY0FqZ0Y2WGJlZmVIRE1YNkprVmtSd2pXa0s1eG5WenZyR3paaFREcXJPZEstSHVBYVJWUlpMOHM?oc=5",
+   "published": "2026-10-12T07:00:00+00:00",
+   "excerpt": "DHS’s $100k Fee on STEM OPT Would Break High-Skilled Immigration Institute for Progress",
+   "author": null,
+   "source": "Google News",
+   "id": "849eef5d633a",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Collier County Naples Jail Center, Naples, FL, Oct. 27, 2026",
+   "url": "https://www.ice.gov/node/70812",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "d92075fe72d9",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Lawrence County Jail, Deadwood, SD, Nov. 3, 2026",
+   "url": "https://www.ice.gov/node/70811",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "0722b69870e2",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Washoe County Jail, Reno, NV, Sept. 30–Oct 30, 2026",
+   "url": "https://www.ice.gov/node/70810",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "04720b7d4621",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 South Texas ICE Processing Center, Pearsall, TX, Oct 27-29, 2026",
+   "url": "https://www.ice.gov/node/70809",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "746634081548",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Northwest State Correctional Center, Swanton, VT, Sept. 23–Oct. 22, 2026",
+   "url": "https://www.ice.gov/node/70808",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "6f5bc4f66801",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Martin County Jail, Stuart, FL, Sept. 30–Oct. 29, 2026",
+   "url": "https://www.ice.gov/node/70807",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "004184d71afb",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Kaufman County Detention, Kaufman, TX, Oct. 7–Nov. 6, 2026",
+   "url": "https://www.ice.gov/node/70806",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "b370acd62f9e",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Eloy Federal Contract Facility, Eloy, AZ, Dec. 1-3, 2026",
+   "url": "https://www.ice.gov/node/70805",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "d635a38c072f",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
+   "title": "2027 Elmore County Jail, Mountain Home, ID, Sept. 23–Oct. 22, 2026",
+   "url": "https://www.ice.gov/node/70804",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "8e528cca1692",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
+  },
+  {
    "title": "DHS Proposes Massive OPT Fees for F-1 Student Programs - Clark Hill",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWRRa1VvUHF6YjNfVUtCRFkzYzQwYmJMaXRGMDhLUXNFdkRUSkx2OUtBUzJTckpXN2F2NWJMRWtlY3o2bm85UmctUkNfNFZXdHJ5RGI2TmFiQ2tPWDZfSDU3N2ZYUHd6a19QQllPT3loemRBNTV1Rk93Zk1IWnpoaXlSU1REd0VxNW5xa1VVRUxiVk5NbExfajc0bHF4QV9rOXFMa0N3VVhzUW5RbERNekZ5N1BGX2N1dVJfNnFYQQ?oc=5",
    "published": "2026-10-12T07:00:00+00:00",
@@ -67,6 +187,8 @@
    "id": "dbacf40e780e",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-20T11:57:32.957850+08:00"
   },
   {
@@ -1128,7 +1250,7 @@
   {
    "title": "International students express relief and criticisms as Georgetown resumes CPT - The Georgetown Voice",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVxekF2UmtnMlpqM1lOSzAtNjZEd0FHMjJVZG1LclB2NG45OTFPVWwwc2pVbDJmNU83c3BZcXRrX1RxZkdtblVPcV82X2J6MUZSNUc0c25iSllycjhWSGQwUTF2Qnp6Q0taalBiMGFvOUk2RmJKekFQSXItODdkQ250RVRKUFR1SUNKOFJ5blQtNFl3ZTZjYWZYRVFJMUJXeTQ2WmNtQzNLVEpKNDNfMkx6akhYY0ZoVnc?oc=5",
-   "published": "2026-12-07T22:25:34+00:00",
+   "published": "2026-12-07T08:00:00+00:00",
    "excerpt": "International students express relief and criticisms as Georgetown resumes CPT The Georgetown Voice",
    "author": null,
    "source": "Google News",
@@ -1808,20 +1930,6 @@
    "first_seen": "2026-11-27T15:09:03.616714+08:00"
   },
   {
-   "title": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTTlQYkZfTVoxOUlmUXo3V0sxMXRrdG9hbGdiVU9lZ21iYjMwU1o2WkI0YXlDejJFOXBvREhucnVkYVNDYWxqTEVDT3lBQ3VweGhXeElaUW40aWt3Qi1qcFpXN2paVGlwZUU5ZS1nbUdtQk1BdEU1RVItZFFOTWxfbnpTTjNzODlqRE16aG11VVBYaEJmMXBqUTRFM0pWQWs2S0ZwWGFzSVJhTmVFdm9scUV5QXh3b1RQNEVaQmlpbFJFTHM3b0dEeTFTc05fX0t3cE45dW9CSkx4Nm9QeE82dWtsTnNQbWVoXzBZakJpMjNiZVE4VUJTcWZuMjBMRWdCMVBDMFc3MHhJb0ZQY3Iw0gGUAkFVX3lxTE1xalQ1T1RQUGw1bFdHbk1lSEFPOW1WaFBzOGZpT3MtSjlDUjB6ZFFfOURDb3NNajNsa2p2ajBYUzdXallUTmdYb3plNjJtWkVqeFpBVkpNbmJpR1RYRk9hNFJiQkQ4LUFaeXhmQzQxd1E2ZFBuRjFZTjZaTFEwY2VNaTlsNXVCSGtxUVV4TVpYN2JJX2VKMVdRZjVmLUM3aHNrVHZ2b181NWZfQldYMGJQNXFDc2M4eXdCb0oydFFqaFYybzllaW5Ia0RTQ19Db3BJMEZJRGtNWmg4azc3VlUxc3JoVlplVFlLXzJfWV9iM3k4bnk5S3V1YXp3aUpTN001cWdIWmwwZFA2WUtNckxTTVlvLQ?oc=5",
-   "published": "2026-10-07T07:00:00+00:00",
-   "excerpt": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced The Times of India",
-   "author": null,
-   "source": "Google News",
-   "id": "0808a09c60cc",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-26T15:12:08.599622+08:00"
-  },
-  {
    "title": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization - Columbia Daily Spectator",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmE3QTRxeWxmTjRSdmdSR3RmUkRGczZnaUJQaVprT1ltOEkxYzNkZjBxX3FIWUdUejhndnI4QlViX0R1RmhNUlJIX2prcXVJbUNMX0Rqd2UySHRjZHg5X0c1eERKVWpKN0JSa3Z3MkJjUWJ6SXZMQ3I2eUhjX1Z0QVVCQVVJWFVSWFJzdXZOTkpqSmdpLTdxdkUtYXJJbFB3OWpDc2VXX193bU00WjFNSVJCYVZIb0p4dzY4THRrVkt4emJydU5KbEJFYTdwNlVoZDFpVXRqdVFiZmh1bUpocEt6dw?oc=5",
    "published": "2026-10-08T07:00:00+00:00",
@@ -1830,6 +1938,20 @@
    "source": "Google News",
    "id": "f5733e2d2741",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-26T15:12:08.599622+08:00"
+  },
+  {
+   "title": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTTlQYkZfTVoxOUlmUXo3V0sxMXRrdG9hbGdiVU9lZ21iYjMwU1o2WkI0YXlDejJFOXBvREhucnVkYVNDYWxqTEVDT3lBQ3VweGhXeElaUW40aWt3Qi1qcFpXN2paVGlwZUU5ZS1nbUdtQk1BdEU1RVItZFFOTWxfbnpTTjNzODlqRE16aG11VVBYaEJmMXBqUTRFM0pWQWs2S0ZwWGFzSVJhTmVFdm9scUV5QXh3b1RQNEVaQmlpbFJFTHM3b0dEeTFTc05fX0t3cE45dW9CSkx4Nm9QeE82dWtsTnNQbWVoXzBZakJpMjNiZVE4VUJTcWZuMjBMRWdCMVBDMFc3MHhJb0ZQY3Iw0gGUAkFVX3lxTE1xalQ1T1RQUGw1bFdHbk1lSEFPOW1WaFBzOGZpT3MtSjlDUjB6ZFFfOURDb3NNajNsa2p2ajBYUzdXallUTmdYb3plNjJtWkVqeFpBVkpNbmJpR1RYRk9hNFJiQkQ4LUFaeXhmQzQxd1E2ZFBuRjFZTjZaTFEwY2VNaTlsNXVCSGtxUVV4TVpYN2JJX2VKMVdRZjVmLUM3aHNrVHZ2b181NWZfQldYMGJQNXFDc2M4eXdCb0oydFFqaFYybzllaW5Ia0RTQ19Db3BJMEZJRGtNWmg4azc3VlUxc3JoVlplVFlLXzJfWV9iM3k4bnk5S3V1YXp3aUpTN001cWdIWmwwZFA2WUtNckxTTVlvLQ?oc=5",
+   "published": "2026-10-07T07:00:00+00:00",
+   "excerpt": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced The Times of India",
+   "author": null,
+   "source": "Google News",
+   "id": "0808a09c60cc",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -5350,34 +5472,6 @@
    "policy_signal": false,
    "relevance": null,
    "first_seen": "2026-11-06T13:31:02.130240+08:00"
-  },
-  {
-   "title": "Trump admin cracks down on international student work program - Campus Reform",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1l4ZUNJUlJweWp1amJnYmlTQWpLaTdyWXNEd3VIZENJY0Y4UjVUODMwekJDaEJ6aWJUZDlIalhhY2M5NUpNdnptR0lDTkJqckhEV0Z4YzZiWDdfZngyaVFPb3VGOUhnVDROZ0dXVG5RdGVFcy1ScHlaTDEtQ1pCWGdIc2ViaVM2eFJuaXhfNm9OT3NIdEJ0VGxkc1I?oc=5",
-   "published": "2026-09-01T07:00:00+00:00",
-   "excerpt": "Trump admin cracks down on international student work program Campus Reform",
-   "author": null,
-   "source": "Google News",
-   "id": "f08ccd839e8e",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-05T13:32:11.355805+08:00"
-  },
-  {
-   "title": "M-1 Visa Flight Training in the USA - MiGFlug",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUlKNGNSelFmc1M2cmRNU29GYnpmV2g3TFdVZDY4cGlZOFpsMFQ4NEFjbzA5cjVrRGZVMEcxU0N3SDF1UENNM3Z1bEVCNXFEYm03NHNBcGV6QWw4enZRRGg1dzViWlRIOUdPTUNLRU83cTZLd1JTNFhZZ0tGQ1dZNVEtWDBRbXAwc1F4SHFPUXBrM1BycmZQNw?oc=5",
-   "published": "2026-11-04T15:37:32+00:00",
-   "excerpt": "M-1 Visa Flight Training in the USA MiGFlug",
-   "author": null,
-   "source": "Google News",
-   "id": "ceb9eededd37",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-05T13:32:11.355805+08:00"
   },
   {
    "title": "Why is Trump cracking down on foreign student internships? - The Indian Express",

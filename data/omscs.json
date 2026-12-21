@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:56:38.681072+08:00",
+ "updated_at": "2026-12-21T12:24:13.568866+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -1117,53 +1117,6 @@
    "excerpt": "",
    "source": "OMSCS 官方公告",
    "id": "90597a5f4163",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-05T13:31:35.214136+08:00"
-  },
-  {
-   "title": "I just got withdrawn randomly on 31st....",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xo6qv2/i_just_got_withdrawn_randomly_on_31st/",
-   "published": "2026-11-05T02:07:02+00:00",
-   "excerpt": "UPDATE: They put me back in the course. They found 0 keystroke activity on my account and yet still withdrawn....LOL i guess they got hacked again Anyone know what to do if you just randomly got withdrawn from the course? I barely even touch my course beside doing the actual work so i have no idea how this happened... Yes, my payment was paid. On registration hub, it shows that student initiated a withdrawal. This is quite literally impossible unless there was a system bug. They also already processed my refund today on the payment portal of 41% of original payment... submitted by /u/YungRev [link] [留言]",
-   "author": "/u/YungRev",
-   "source": "Reddit r/OMSCS",
-   "id": "52799cd4fd78",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-05T13:31:35.214136+08:00"
-  },
-  {
-   "title": "Georgia Tech or UT Austin for Online MSCS",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1wjoedo/georgia_tech_or_ut_austin_for_online_mscs/",
-   "published": "2026-09-18T12:07:13+00:00",
-   "excerpt": "I recently got accepted to both Georgia Tech’s OMSCS as well as UT Austin’s online CS program. I’m most interested in AI / machine learning but am struggling with a decision as these seem to be the two best programs within this very affordable “class”. Obviously this is the GT sub but any input is greatly appreciated. submitted by /u/RichPresentation8314 [link] [留言]",
-   "author": "/u/RichPresentation8314",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "42e6b87489a8",
-   "admission_signal": true,
-   "keyword_hits": [
-    "accepted",
-    "decision"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-05T13:31:35.214136+08:00"
-  },
-  {
-   "title": "Medical AI Harms Mostly Bypass Treating Doctors",
-   "url": "https://omscs.gatech.edu/external-news/medical-ai-harms-mostly-bypass-treating-doctors",
-   "published": null,
-   "excerpt": "",
-   "source": "OMSCS 官方公告",
-   "id": "75358243f6ac",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

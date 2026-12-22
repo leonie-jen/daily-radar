@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T12:24:13.568866+08:00",
+ "updated_at": "2026-12-22T13:49:34.802491+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "note": ""
   },
   {
@@ -1015,100 +1015,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
-   "title": "Anybody currently doing this program and not employed?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xp5qwt/anybody_currently_doing_this_program_and_not/",
-   "published": "2026-11-06T06:21:02+00:00",
-   "excerpt": "If you are employed outside of software/CS, what are you doing? Full time or part time? submitted by /u/JustAPieceOfMeat385 [link] [留言]",
-   "author": "/u/JustAPieceOfMeat385",
-   "source": "Reddit r/OMSCS",
-   "id": "3d7b0449d3e2",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-07T12:58:07.318346+08:00"
-  },
-  {
-   "title": "Are you okay? r/OMSCS Mental Health Check-in.",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xpdinv/are_you_okay_romscs_mental_health_checkin/",
-   "published": "2026-11-06T14:01:04+00:00",
-   "excerpt": "You're doing great! Don't sweat the most recent or upcoming project, test, grade, etc. Make sure you give your best shot, and never, ever succumb to cheating. The OSI Police are in full force during this critical period, and you know it, through the Reddit threads that you would occasionally find how onerous these threats could be. You Are Not Alone & You'll Get Through This. Know that you are not alone. We all go through ups and downs and have tests or projects that don't go as planned. Never fear as bright days are ahead of you. Utilize this thread if you're feeling down and or want someone to talk to. We are all in this together and we're here for you and one another. There is a lot more ",
-   "author": "/u/AutoModerator",
-   "source": "Reddit r/OMSCS",
-   "id": "0bd0fe82ccd5",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-07T12:58:07.318346+08:00"
-  },
-  {
-   "title": "Unique Program Offers Campus Research Opportunities for Online Students - Georgia Tech News Center",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0ZlSlQ5T2JrVjEtYmpGUGtzb1F1SlBIT0trOENndE9PeG9pN2pQNllxLUc5bk1vTzNmSW1GVWFsNl9ZQl92NnEwbGJjNGYyLTJkNjE0NDFnMEE5UlBybTJraXU1cDVlT1VJUEtFaU9WczBXRHZMTWpsRWxHYTlmQmtXNkJrS3NJMy1KUDBZQ0w0aWc5b25LOExxaVZiZEQ5SmFEaXF4N2RyRTQ?oc=5",
-   "published": "2024-04-29T07:00:00+00:00",
-   "excerpt": "Unique Program Offers Campus Research Opportunities for Online Students Georgia Tech News Center",
-   "author": null,
-   "source": "Google News",
-   "id": "2ffcf459be25",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-06T13:30:16.832652+08:00"
-  },
-  {
-   "title": "[Profile Review] Working DS applying part-time: GT OMSCS, Cornell Tech part-time MEng, Columbia CVN (Fall 2027)",
-   "url": "https://www.reddit.com/r/gradadmissions/comments/1xp21cf/profile_review_working_ds_applying_parttime_gt/",
-   "published": "2026-11-06T02:57:15+00:00",
-   "excerpt": "I'm moving to the NYC area in January and keeping my remote job while I study. Want to move into ML/applied AI roles in NYC in the next few years. Not planning on a PhD right now. Education BS Computer Science + Psychology (behavioral/cognitive neuro), University of Florida, graduated 2026, cum laude GPA: 3.54 No GRE needed Work ~1.5 years as a data scientist at a mid-size healthcare data company (internship that turned into full-time) Stuff like provider outcome modeling, claims analysis, a dedup pipeline that went to production, synthetic data generation Research Undergrad RA in a neuroimaging lab for about a year: built an MRI brain-age prediction pipeline on 10k+ scans, came back this su",
-   "author": "/u/jacobnar",
-   "source": "Reddit r/gradadmissions",
-   "id": "ea81cd4e0a6b",
-   "admission_signal": true,
-   "keyword_hits": [
-    "profile"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-06T13:30:16.832652+08:00"
-  },
-  {
-   "title": "[Profile Review] Working DS applying part-time: GT OMSCS, Cornell Tech part-time MEng, Columbia CVN (Fall 2027)",
-   "url": "https://www.reddit.com/r/gradadmissions/comments/1xoqj1n/profile_review_working_ds_applying_parttime_gt/",
-   "published": "2026-11-05T18:38:17+00:00",
-   "excerpt": "submitted by /u/jacobnar [link] [留言]",
-   "author": "/u/jacobnar",
-   "source": "Reddit r/gradadmissions",
-   "id": "c0cc6f7e09d7",
-   "admission_signal": true,
-   "keyword_hits": [
-    "profile"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-06T13:30:16.832652+08:00"
-  },
-  {
-   "title": "Preferences? Cornell Tech part-time MEng vs Columbia CVN vs GT OMSCS while working full-time in NYC",
-   "url": "https://www.reddit.com/r/gradadmissions/comments/1xo86sy/preferences_cornell_tech_parttime_meng_vs/",
-   "published": "2026-11-05T03:17:58+00:00",
-   "excerpt": "submitted by /u/jacobnar [link] [留言]",
-   "author": "/u/jacobnar",
-   "source": "Reddit r/gradadmissions",
-   "id": "f421c03d138c",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-06T13:30:16.832652+08:00"
   },
   {
    "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",

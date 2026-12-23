@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:50:10.827616+08:00",
+ "updated_at": "2026-12-23T13:03:38.015526+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,6 +58,30 @@
  ],
  "items": [
   {
+   "title": "International students weigh futures in US amid Trump’s visa, immigration crackdown - The GW Hatchet",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX005MjlkajVPcWFOUmdsb08zT1p3T1A4OHRCX2dQQjFKVFB6c3BWVlFXYk9YT3FsN21sZDY4T29xa2pnQ18zcGZ5NWgzalh0MmJuYTR3ZHhtalYxaFJLZTVCcTAzeG5Eb2hDbGlObjFQT0JnZUNUZlVXZVRTZjB1WERDU0ZwNnJpNHoycEZPZGM3b0RoY2JkdEZjcUMtbDN0NFRGVkRPY2xDZ3dTRHRIMkk3VlRldw?oc=5",
+   "published": "2026-10-26T07:00:00+00:00",
+   "excerpt": "International students weigh futures in US amid Trump’s visa, immigration crackdown The GW Hatchet",
+   "author": null,
+   "source": "Google News",
+   "id": "009e0d888116",
+   "policy_signal": true,
+   "relevance": null,
+   "first_seen": "2026-12-23T13:03:38.015526+08:00"
+  },
+  {
+   "title": "DHS Proposes New OPT Fees: What It Means for F-1 Students, Schools, Employers - Immigration Blog",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbVJ6NGZDaU92amtxYXNwSHFPdEN3a2R0TUluMmF3QmlCU1R6MlV5MUk2OFVNQnVUNHJYZHBnbHVfMlgyc1RKOHRrUXYzc1hGWGNyLXNZQ29TLWhfRF9MWEttOGoyQmpIcWVRbDB4VjQ5TDRhRkxKa1p6Mzg2VWJWeTl5dUJUOEdsVEs1R2lhSUJQWTBCaEZvMmJ2b2hrWFM5T2lpLUZUM0JHN05MaC1tSjZ6dHpLS2NqSnNMU3pn?oc=5",
+   "published": "2026-10-08T07:00:00+00:00",
+   "excerpt": "DHS Proposes New OPT Fees: What It Means for F-1 Students, Schools, Employers Immigration Blog",
+   "author": null,
+   "source": "Google News",
+   "id": "2897fd1782a8",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-23T13:03:38.015526+08:00"
+  },
+  {
    "title": "STEM OPT Reporting Rules: How Missed Reports Put F-1 Status at Risk - immigration-analytics.com",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzBYc3Z1eGdicjNLVzEyb2lmTFJrT1NyNlhjc0d0ZnJxb1QxdFdPSmVPb2h4Q1huRlppd0U1M1JKcmMwYVFNVG1Cemt1QWpvMDhaQjE4MTdXRzlHTDhmN1RUeVRtU2RQSjNDUy0tMG04VUFmU0MydXA5VlVtbTJpblhTaUtWZmJDSVJLT2VTc2U1UQ?oc=5",
    "published": "2026-12-22T03:25:05+00:00",
@@ -67,6 +91,8 @@
    "id": "f46f25509463",
    "policy_signal": true,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-22T13:50:10.827616+08:00"
   },
   {
@@ -79,6 +105,8 @@
    "id": "4ecca98e7364",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-22T13:50:10.827616+08:00"
   },
   {
@@ -440,6 +468,20 @@
    "first_seen": "2026-12-18T12:18:04.686222+08:00"
   },
   {
+   "title": "Court Extends Vacatur On OPT Extensions For STEM Students - Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUldZQlZYc1ZwZE9vUmhUOXZUT1VDZVdOQi1nbEM5TjR1ZlB6U3JrREVHa25oZ24tRzFUTkZPb3RERUJWYkVMSWZvc2l3TmVkQWN2YWtBZDZjcHhCSGhVXy1YTW9EZW1PQk5HdGg1VGFBaGZOV2EzYm4yVUlWRlhOV1pQM3VtalhxdWVaU204TXc2OFp5a0JubW5HQVNLLWozNk01amU2Sm9Wb29YMkpwRWlZMjJtWWduSGxkSjRB?oc=5",
+   "published": "2026-12-17T12:02:24+00:00",
+   "excerpt": "Court Extends Vacatur On OPT Extensions For STEM Students Legal 500",
+   "author": null,
+   "source": "Google News",
+   "id": "fa9a918c6570",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-18T12:18:04.686222+08:00"
+  },
+  {
    "title": "New STEM OPT Extension Rules: Critical Takeaways, Part 2 - Legal 500",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVkNvcU55dGpuNzRqWGt2ODdZR1ZoSldFYTBId09VYUtsUHM5WjNQVWdzNzRFTXpMTldidFV1WHVhbWRIZmFwQVJCS2xoOVJ5cUxkUVZxMnRaNXNSTDRXaGo1dmtHbnBraFNXaHY2bVBvclRUOVJra0xubmFRZFpOTVZFMk4zeHhRMlpkZmNNWENUNElwczcxSW9xOEFweHpETXhjWi1hVVBaVElTdlo3OVJkbGg2TVdNT2c?oc=5",
    "published": "2026-12-17T08:09:10+00:00",
@@ -451,18 +493,6 @@
    "relevance": null,
    "summary": null,
    "tags": null,
-   "first_seen": "2026-12-18T12:18:04.686222+08:00"
-  },
-  {
-   "title": "Court Extends Vacatur On OPT Extensions For STEM Students - Legal 500",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUldZQlZYc1ZwZE9vUmhUOXZUT1VDZVdOQi1nbEM5TjR1ZlB6U3JrREVHa25oZ24tRzFUTkZPb3RERUJWYkVMSWZvc2l3TmVkQWN2YWtBZDZjcHhCSGhVXy1YTW9EZW1PQk5HdGg1VGFBaGZOV2EzYm4yVUlWRlhOV1pQM3VtalhxdWVaU204TXc2OFp5a0JubW5HQVNLLWozNk01amU2Sm9Wb29YMkpwRWlZMjJtWWduSGxkSjRB?oc=5",
-   "published": "2026-12-17T12:02:24+00:00",
-   "excerpt": "Court Extends Vacatur On OPT Extensions For STEM Students Legal 500",
-   "author": null,
-   "source": "Google News",
-   "id": "fa9a918c6570",
-   "policy_signal": false,
-   "relevance": null,
    "first_seen": "2026-12-18T12:18:04.686222+08:00"
   },
   {
@@ -840,7 +870,7 @@
   {
    "title": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn - The Daily Pennsylvanian",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1V3dERETDFOSkxnUGZLb2F0LVZuQ2p3WjBJUnpBN0RvXzZfYnR3WmZVTGlmUzdfRGV3ZnpFVlBybVpZNlo4aVhJbXRrbTVDSWxMb1gxZkhwb2dfWHVvMEs5eGkzSDJnYk5aU2ZyenRTVDJWcXNTQjAxN1g0cjdsaVY1TTdJMklrZ05UUzZEVG92Ymk1OTRHR3B0cDN2V3JKeVBIYmYzbw?oc=5",
-   "published": "2026-09-01T03:16:25+00:00",
+   "published": "2026-12-20T11:24:32+00:00",
    "excerpt": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn The Daily Pennsylvanian",
    "author": null,
    "source": "Google News",
@@ -1000,6 +1030,20 @@
    "first_seen": "2026-12-12T21:57:33.977502+08:00"
   },
   {
+   "title": "Northeastern chancellor pens letter to DHS against proposed OPT fees - The Huntington News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXVDNk93WXZzNHljeDIyb2FIOHowWHMzZlJNeU85YXU0bkJsNGtVZXNKUG96ZGhQTTVFQy1Sb3BGVEtITFdhVEwyS3hua2ROaHNPTTFkeEdvNGVZMUZUeFFlbDRJeVBvQmZnSFN5S3AwRXlKSV8zcTl2UTI3dmhwbUlGMU1QazBsVzhVQ09HVERpaExmQ2VwX1BLUkcwWjZ1bk1JWVpkTHRnVF9LR2sxYVFkTUxqQQ?oc=5",
+   "published": "2026-12-10T08:00:00+00:00",
+   "excerpt": "Northeastern chancellor pens letter to DHS against proposed OPT fees The Huntington News",
+   "author": null,
+   "source": "Google News",
+   "id": "548dd61e43c6",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-11T21:59:12.194282+08:00"
+  },
+  {
    "title": "How to Stay in France After Graduation | Job Seeker & Business Creator Permit - Fragomen",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjhoeXJ0QnVvc0w0SHhjVU5LU1R6RVlIZTh3RTFpX282eC1vU0tmY0owUGg4aU9CaDNnaW10SDltWTg0T3gxMmxsVUQwQktIcVpQRWMwV3dYMVI4V0F2Q0VoVVh5WjFkeUF0cTlFM2owXzRhSVJieFBYVUdUVVJuM2UySFpOeG1lekl1V29DLVZsZmJtbXNJb1VSWGdIcWlCSTlReHRpS0hwNEdtUUNDOHJUMm9Rc2FYUllOa1QteUhMdw?oc=5",
    "published": "2026-12-10T08:00:00+00:00",
@@ -1039,18 +1083,6 @@
    "relevance": null,
    "summary": null,
    "tags": null,
-   "first_seen": "2026-12-11T21:59:12.194282+08:00"
-  },
-  {
-   "title": "Northeastern chancellor pens letter to DHS against proposed OPT fees - The Huntington News",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXVDNk93WXZzNHljeDIyb2FIOHowWHMzZlJNeU85YXU0bkJsNGtVZXNKUG96ZGhQTTVFQy1Sb3BGVEtITFdhVEwyS3hua2ROaHNPTTFkeEdvNGVZMUZUeFFlbDRJeVBvQmZnSFN5S3AwRXlKSV8zcTl2UTI3dmhwbUlGMU1QazBsVzhVQ09HVERpaExmQ2VwX1BLUkcwWjZ1bk1JWVpkTHRnVF9LR2sxYVFkTUxqQQ?oc=5",
-   "published": "2026-12-11T00:57:29+00:00",
-   "excerpt": "Northeastern chancellor pens letter to DHS against proposed OPT fees The Huntington News",
-   "author": null,
-   "source": "Google News",
-   "id": "548dd61e43c6",
-   "policy_signal": false,
-   "relevance": null,
    "first_seen": "2026-12-11T21:59:12.194282+08:00"
   },
   {
@@ -1290,20 +1322,6 @@
    "first_seen": "2026-12-09T18:04:01.394338+08:00"
   },
   {
-   "title": "Northwestern will return to pre-August standard for CPT review - The Daily Northwestern",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUEllRDRNRHdPdXRxUW1wY3lIZ0NBS0hFZTZPTUxoc3pBUVR3cmhBSUZ0bmt0eVR4SUNMMmV6RU8yajNkSldFZFVtbU9mWEtvd3U3R1dfU2lpbkJBWGR1djJDX3FrSEs1RlplY1czYjJKYy02M1h3UlFLQlpwSkVrT3BoV1lHVGFzaVc5UlJERnktZ2hmb0NGVXpZZjdsZjJOSjRwbUQ3dXZ2TjJxd0RLZDZHeU5rZXcwdWlhbGZIN2FfVHJQVElaSkRQLV9wQm81alJ5MmdoNHI4VWZvZzIzRw?oc=5",
-   "published": "2026-11-18T08:00:00+00:00",
-   "excerpt": "Northwestern will return to pre-August standard for CPT review The Daily Northwestern",
-   "author": null,
-   "source": "Google News",
-   "id": "eed3d06058ba",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-08T18:06:04.371187+08:00"
-  },
-  {
    "title": "International students express relief and criticisms as Georgetown resumes CPT - The Georgetown Voice",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVxekF2UmtnMlpqM1lOSzAtNjZEd0FHMjJVZG1LclB2NG45OTFPVWwwc2pVbDJmNU83c3BZcXRrX1RxZkdtblVPcV82X2J6MUZSNUc0c25iSllycjhWSGQwUTF2Qnp6Q0taalBiMGFvOUk2RmJKekFQSXItODdkQ250RVRKUFR1SUNKOFJ5blQtNFl3ZTZjYWZYRVFJMUJXeTQ2WmNtQzNLVEpKNDNfMkx6akhYY0ZoVnc?oc=5",
    "published": "2026-12-07T08:00:00+00:00",
@@ -1311,6 +1329,20 @@
    "author": null,
    "source": "Google News",
    "id": "5ca2e988e059",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-08T18:06:04.371187+08:00"
+  },
+  {
+   "title": "Northwestern will return to pre-August standard for CPT review - The Daily Northwestern",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUEllRDRNRHdPdXRxUW1wY3lIZ0NBS0hFZTZPTUxoc3pBUVR3cmhBSUZ0bmt0eVR4SUNMMmV6RU8yajNkSldFZFVtbU9mWEtvd3U3R1dfU2lpbkJBWGR1djJDX3FrSEs1RlplY1czYjJKYy02M1h3UlFLQlpwSkVrT3BoV1lHVGFzaVc5UlJERnktZ2hmb0NGVXpZZjdsZjJOSjRwbUQ3dXZ2TjJxd0RLZDZHeU5rZXcwdWlhbGZIN2FfVHJQVElaSkRQLV9wQm81alJ5MmdoNHI4VWZvZzIzRw?oc=5",
+   "published": "2026-11-18T08:00:00+00:00",
+   "excerpt": "Northwestern will return to pre-August standard for CPT review The Daily Northwestern",
+   "author": null,
+   "source": "Google News",
+   "id": "eed3d06058ba",
    "policy_signal": false,
    "relevance": null,
    "summary": null,
@@ -1624,20 +1656,6 @@
    "first_seen": "2026-12-04T08:04:55.378611+08:00"
   },
   {
-   "title": "GU Delays Update to Off-Campus Work Rules for International Students - The Hoya",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFJpVjFfXzhRUVBjRGZPOEFNS1dyMG1LbkpwbWFOS2ttY3U0d2kxTUZzMjd5dXVvS1RGUVBxeHRaZ0k5ODFEYnJGc2lpU1JoYk15a19DM2gyTVFidWxQVHZ2MjR2dFVSZEtISHU5dHNsNkZDbUVwYXAtRTZSc0lyNjBkT3JZNjFUOHVyQmdmWk92YTcza0FDZXNB?oc=5",
-   "published": "2026-12-02T05:46:12+00:00",
-   "excerpt": "GU Delays Update to Off-Campus Work Rules for International Students The Hoya",
-   "author": null,
-   "source": "Google News",
-   "id": "f5d18cc2b8de",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-03T04:30:02.057596+08:00"
-  },
-  {
    "title": "NU announces it will not approve experiential learning CPT requests from international students - The Daily Northwestern",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOS0hnbmJsSnVkZFlhdk1FLVZvcE8ySEloSVZBcUdOSlVmZnZLSUxjRnVFdkY3YzFNZTF2dnFfcEtlWXc2cVRDMFlmM3MwY09wZGU2enZHcG9ZbnE5TFd6X1EyaVJ3UEFQdGhoYlJZNHVubUtiYzR1b1RqR21UODd2RWY4cGtXQ3A0LWNJYXk5X2R5dnNrczNuVTFuWkFvRlBKNjZmVDN5eUlZdWdVUHVyMUFxbFF3YThzZzVlaEJsZS1iMUkzOXJjUWVzX0tNa3o3REJaWjdHQnE1TzZSM29yTGtUckE1eUlQU1NjNDJVRHQ5ckUzYi00MnU5SjZYUFlraTJPRlNDcTg?oc=5",
    "published": "2026-08-31T07:00:00+00:00",
@@ -1646,6 +1664,20 @@
    "source": "Google News",
    "id": "cc0190251936",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-03T04:30:02.057596+08:00"
+  },
+  {
+   "title": "GU Delays Update to Off-Campus Work Rules for International Students - The Hoya",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFJpVjFfXzhRUVBjRGZPOEFNS1dyMG1LbkpwbWFOS2ttY3U0d2kxTUZzMjd5dXVvS1RGUVBxeHRaZ0k5ODFEYnJGc2lpU1JoYk15a19DM2gyTVFidWxQVHZ2MjR2dFVSZEtISHU5dHNsNkZDbUVwYXAtRTZSc0lyNjBkT3JZNjFUOHVyQmdmWk92YTcza0FDZXNB?oc=5",
+   "published": "2026-12-02T05:46:12+00:00",
+   "excerpt": "GU Delays Update to Off-Campus Work Rules for International Students The Hoya",
+   "author": null,
+   "source": "Google News",
+   "id": "f5d18cc2b8de",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -1986,20 +2018,6 @@
    "first_seen": "2026-11-27T15:09:03.616714+08:00"
   },
   {
-   "title": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization - Columbia Daily Spectator",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmE3QTRxeWxmTjRSdmdSR3RmUkRGczZnaUJQaVprT1ltOEkxYzNkZjBxX3FIWUdUejhndnI4QlViX0R1RmhNUlJIX2prcXVJbUNMX0Rqd2UySHRjZHg5X0c1eERKVWpKN0JSa3Z3MkJjUWJ6SXZMQ3I2eUhjX1Z0QVVCQVVJWFVSWFJzdXZOTkpqSmdpLTdxdkUtYXJJbFB3OWpDc2VXX193bU00WjFNSVJCYVZIb0p4dzY4THRrVkt4emJydU5KbEJFYTdwNlVoZDFpVXRqdVFiZmh1bUpocEt6dw?oc=5",
-   "published": "2026-10-08T07:00:00+00:00",
-   "excerpt": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization Columbia Daily Spectator",
-   "author": null,
-   "source": "Google News",
-   "id": "f5733e2d2741",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-26T15:12:08.599622+08:00"
-  },
-  {
    "title": "CPT restriction for international students: Universities challenge new ICE policy, says it was announced - The Times of India",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOTTlQYkZfTVoxOUlmUXo3V0sxMXRrdG9hbGdiVU9lZ21iYjMwU1o2WkI0YXlDejJFOXBvREhucnVkYVNDYWxqTEVDT3lBQ3VweGhXeElaUW40aWt3Qi1qcFpXN2paVGlwZUU5ZS1nbUdtQk1BdEU1RVItZFFOTWxfbnpTTjNzODlqRE16aG11VVBYaEJmMXBqUTRFM0pWQWs2S0ZwWGFzSVJhTmVFdm9scUV5QXh3b1RQNEVaQmlpbFJFTHM3b0dEeTFTc05fX0t3cE45dW9CSkx4Nm9QeE82dWtsTnNQbWVoXzBZakJpMjNiZVE4VUJTcWZuMjBMRWdCMVBDMFc3MHhJb0ZQY3Iw0gGUAkFVX3lxTE1xalQ1T1RQUGw1bFdHbk1lSEFPOW1WaFBzOGZpT3MtSjlDUjB6ZFFfOURDb3NNajNsa2p2ajBYUzdXallUTmdYb3plNjJtWkVqeFpBVkpNbmJpR1RYRk9hNFJiQkQ4LUFaeXhmQzQxd1E2ZFBuRjFZTjZaTFEwY2VNaTlsNXVCSGtxUVV4TVpYN2JJX2VKMVdRZjVmLUM3aHNrVHZ2b181NWZfQldYMGJQNXFDc2M4eXdCb0oydFFqaFYybzllaW5Ia0RTQ19Db3BJMEZJRGtNWmg4azc3VlUxc3JoVlplVFlLXzJfWV9iM3k4bnk5S3V1YXp3aUpTN001cWdIWmwwZFA2WUtNckxTTVlvLQ?oc=5",
    "published": "2026-10-07T07:00:00+00:00",
@@ -2008,6 +2026,20 @@
    "source": "Google News",
    "id": "0808a09c60cc",
    "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-26T15:12:08.599622+08:00"
+  },
+  {
+   "title": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization - Columbia Daily Spectator",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmE3QTRxeWxmTjRSdmdSR3RmUkRGczZnaUJQaVprT1ltOEkxYzNkZjBxX3FIWUdUejhndnI4QlViX0R1RmhNUlJIX2prcXVJbUNMX0Rqd2UySHRjZHg5X0c1eERKVWpKN0JSa3Z3MkJjUWJ6SXZMQ3I2eUhjX1Z0QVVCQVVJWFVSWFJzdXZOTkpqSmdpLTdxdkUtYXJJbFB3OWpDc2VXX193bU00WjFNSVJCYVZIb0p4dzY4THRrVkt4emJydU5KbEJFYTdwNlVoZDFpVXRqdVFiZmh1bUpocEt6dw?oc=5",
+   "published": "2026-10-08T07:00:00+00:00",
+   "excerpt": "Columbia alerts students about DHS-proposed $70,000 fee for international student work authorization Columbia Daily Spectator",
+   "author": null,
+   "source": "Google News",
+   "id": "f5733e2d2741",
+   "policy_signal": false,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -3866,20 +3898,6 @@
    "first_seen": "2026-11-13T13:30:22.981154+08:00"
   },
   {
-   "title": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers - American Immigration Council",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzJldTJ6cVFhaEpENDdjckRxZWVBYWNZYUpFdTZIa29BYTF6TjlrM3c5ZHBhZi03Nkhhbnh1NVZIR2V2V0I1ZlBtRy1sWUZWTng4elJYbE9iTG5EdlZTRG16ZnR0ajlPWW1tM19vYkFPUHRTZXlSbnQ2QVlnSGxWUmFJQ3hOUDgtb0Jz?oc=5",
-   "published": "2026-11-17T08:00:00+00:00",
-   "excerpt": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers American Immigration Council",
-   "author": null,
-   "source": "Google News",
-   "id": "d854e8c08865",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-13T13:30:22.981154+08:00"
-  },
-  {
    "title": "December 2024 SEVP Spotlight",
    "url": "https://studyinthestates.dhs.gov/december-2024-sevp-spotlight",
    "published": "2024-12-11T20:58:58+00:00",
@@ -3888,6 +3906,20 @@
    "source": "Study in the States",
    "id": "dbc536ff46ab",
    "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-11-13T13:30:22.981154+08:00"
+  },
+  {
+   "title": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers - American Immigration Council",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzJldTJ6cVFhaEpENDdjckRxZWVBYWNZYUpFdTZIa29BYTF6TjlrM3c5ZHBhZi03Nkhhbnh1NVZIR2V2V0I1ZlBtRy1sWUZWTng4elJYbE9iTG5EdlZTRG16ZnR0ajlPWW1tM19vYkFPUHRTZXlSbnQ2QVlnSGxWUmFJQ3hOUDgtb0Jz?oc=5",
+   "published": "2026-11-17T08:00:00+00:00",
+   "excerpt": "Trump Administration Targets F-1 Students, Creating Turmoil for Them, U.S. Universities, and U.S. Employers American Immigration Council",
+   "author": null,
+   "source": "Google News",
+   "id": "d854e8c08865",
+   "policy_signal": false,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -4992,58 +5024,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "[26M] Planning to move abroad. Will a City & Guilds UK certificate (without Indian govt. affiliation) cause issues with WES & Work Visas?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xqo2iy/26m_planning_to_move_abroad_will_a_city_guilds_uk/",
-   "published": "2026-11-08T02:55:08+00:00",
-   "excerpt": "Hey everyone, I am a 26M holding a Bachelor’s degree from a UGC-affiliated university in India. I am looking to transition into the culinary world and want to pursue a Diploma in Bakery and Patisserie with the ultimate goal of moving and working abroad in the future. I am currently facing a huge dilemma regarding institute choices and document legalization, and I really need some guidance from people who have been through this process or understand immigration logistics. The Dilemma: I came across Cook and Bake Academy in Paschim Vihar, Delhi. They offer a City & Guilds (UK) Level 2 Diploma. Their program is strictly affiliated with City & Guilds UK and awards their certificate. The fee is q",
-   "author": "/u/DesperatePlatypus917",
-   "source": "Reddit r/immigration CPT",
-   "id": "7c49ebb6c5f0",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:53:08.069069+08:00"
-  },
-  {
-   "title": "Immigration",
-   "url": "https://www.reddit.com/r/immigration/comments/1xpzo1m/immigration/",
-   "published": "2026-11-07T06:35:57+00:00",
-   "excerpt": "My ex entered the United States on an F-1 student visa and graduated in May 2026. He applied for post-completion OPT in February 2026, but as of November 2026, his application is still pending, and he has not received his EAD or work permit. He reportedly has two DUI convictions within approximately two years, was placed on probation, had his driver's license suspended, and later faced another charge for driving with a suspended license, resulting in probation-related legal issues. Is he technically illegal as of right now to stay in America? T submitted by /u/Public-Truth3388 [link] [留言]",
-   "author": "/u/Public-Truth3388",
-   "source": "Reddit r/immigration CPT",
-   "id": "9ed299db9977",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:53:08.069069+08:00"
-  },
-  {
-   "title": "M-1 Visa Flight Training in the USA - MiGFlug",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0tjT0IzMUxwQ3RqRlIwMWdnVVhTcEFWYTh0Wl9aWWVDWXJBVkRONTNOR3Uzd05DMWFmYm0yQWhGTXBWS0JRRnFHZXU3VkZLNGRBc1lYcllLMHNHZHdJVkVKRU52bmx3Y0FianBlMnozd2ZybGV4OFBUYkRlVDVSaWNnR2NxSUJ2TS1pVUs4ZTRES0VMUVRYT1ZidXI?oc=5",
-   "published": "2026-11-04T15:37:33+00:00",
-   "excerpt": "M-1 Visa Flight Training in the USA MiGFlug",
-   "author": null,
-   "source": "Google News",
-   "id": "5bb879ab88d2",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-11-08T12:53:08.069069+08:00"
-  },
-  {
-   "title": "Office of the Principal Legal Advisor, Concord",
-   "url": "https://www.ice.gov/node/70500",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "d07837bf13b7",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-11-08T12:53:08.069069+08:00"
   },
   {
    "title": "Recent Videos",

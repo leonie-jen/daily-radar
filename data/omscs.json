@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:49:34.802491+08:00",
+ "updated_at": "2026-12-23T13:02:43.765306+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "note": ""
   },
   {
@@ -51,6 +51,43 @@
   }
  ],
  "items": [
+  {
+   "title": "Unique Program Offers Campus Research Opportunities for Online Students - Georgia Tech News Center",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0ZlSlQ5T2JrVjEtYmpGUGtzb1F1SlBIT0trOENndE9PeG9pN2pQNllxLUc5bk1vTzNmSW1GVWFsNl9ZQl92NnEwbGJjNGYyLTJkNjE0NDFnMEE5UlBybTJraXU1cDVlT1VJUEtFaU9WczBXRHZMTWpsRWxHYTlmQmtXNkJrS3NJMy1KUDBZQ0w0aWc5b25LOExxaVZiZEQ5SmFEaXF4N2RyRTQ?oc=5",
+   "published": "2024-04-29T07:00:00+00:00",
+   "excerpt": "Unique Program Offers Campus Research Opportunities for Online Students Georgia Tech News Center",
+   "author": null,
+   "source": "Google News",
+   "id": "2ffcf459be25",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-23T13:02:43.765306+08:00"
+  },
+  {
+   "title": "Nearly Complete Human Genomes Reveal Complex Genetic Variation",
+   "url": "https://www.genengnews.com/topics/omics/nearly-complete-human-genomes-reveal-complex-genetic-variation/",
+   "published": "2025-07-24T14:48:55Z",
+   "excerpt": "",
+   "source": "Hacker News",
+   "id": "56495e540a05",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-23T13:02:43.765306+08:00"
+  },
+  {
+   "title": "ODFM, an omics data resource from microorganisms associated with fermented foods",
+   "url": "https://www.nature.com/articles/s41597-021-00895-x",
+   "published": "2025-06-28T16:41:58Z",
+   "excerpt": "",
+   "source": "Hacker News",
+   "id": "6dbf49fa843e",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-23T13:02:43.765306+08:00"
+  },
   {
    "title": "GT Researchers Play Lead Role at NeurIPS 2026",
    "url": "https://omscs.gatech.edu/external-news/gt-researchers-play-lead-role-neurips-2026",
@@ -927,96 +964,6 @@
    "first_seen": "2026-11-09T13:00:10.147124+08:00"
   },
   {
-   "title": "Advanced Wireless Networks is the ideal OMSCS course",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xqbfue/advanced_wireless_networks_is_the_ideal_omscs/",
-   "published": "2026-11-07T17:11:01+00:00",
-   "excerpt": "First off, I know that this class is an exception given that it's new and being taught by an outside professor, but I hope someone in the administration will see this and take note. The class also hasn't finished yet but these are my thoughts so far: * The professor, Kurose, is excellent. He actually engages with the students and his videos are easy to watch while still being informative. You can tell that he actually enjoys the material as well as teaching, which makes the class a very pleasant experience. * The difficult is totally manageable but probably not a free A. If Computer Networks (another course taught using Prof Kurose's material) is a 1-2/10 in terms of difficulty, this is prob",
-   "author": "/u/ribeye_steak1",
-   "source": "Reddit r/OMSCS",
-   "id": "1e722012a3e1",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
-   "title": "What in NLP course was a waste of time",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xqejk6/what_in_nlp_course_was_a_waste_of_time/",
-   "published": "2026-11-07T19:21:38+00:00",
-   "excerpt": "I'm in NLP right now, from a CS background with a tiny bit ML experience, and honestly the class has taught me TONS. But the field moves so fast that I'm paranoid about how far behind I am. For anyone currently in an NLP class or finished one: what topics felt outdated to you, and what do you wish they'd taught or at least introduced the \"current industrial methods\" instead? Even just one or two things would help. Thanks in advance 🙏 submitted by /u/DistributionWeak9747 [link] [留言]",
-   "author": "/u/DistributionWeak9747",
-   "source": "Reddit r/OMSCS",
-   "id": "142076305753",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
-   "title": "Perspectives Course Required for New Students",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xqcmhw/perspectives_course_required_for_new_students/",
-   "published": "2026-11-07T18:00:58+00:00",
-   "excerpt": "I just completed this training after seeing an email about it being required. I'm all for openness and listening well to others but a required training for it is quite heavy handed. Not to mention the endless free response questions and poorly worded quizzes. If you haven't already taken it, consider this your reminder to do so by December 31st. Godspeed. submitted by /u/Radmansparkz [link] [留言]",
-   "author": "/u/Radmansparkz",
-   "source": "Reddit r/OMSCS",
-   "id": "320c51aecf45",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
-   "title": "Feedback: Course Catalog Website (like omscs.rocks)",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xph6tq/feedback_course_catalog_website_like_omscsrocks/",
-   "published": "2026-11-06T16:30:42+00:00",
-   "excerpt": "Hey folks, Image Preview: https://i.imgur.com/9n8SRsp.png Built out a course catalog website for OMS Programs as I missed the interface & directory resources of the old omscs.rocks Still developing but would love feedback 🙏 Link: https://sghose.me/omscs-course-catalog/ It also has some additional features embedded: course reviews (synced with OMS Hub / Central), 📝 course planner 🗓️ rough academic calendar 📅 course grade distributions 📊 submitted by /u/OMSCSBot463 [link] [留言]",
-   "author": "/u/OMSCSBot463",
-   "source": "Reddit r/OMSCS",
-   "id": "fa5fc8320d86",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
-   "title": "OMSCS academic misconduct: did you accept it or fight it? How did it turn out?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xpd1fb/omscs_academic_misconduct_did_you_accept_it_or/",
-   "published": "2026-11-06T13:39:38+00:00",
-   "excerpt": "I’ve been hearing from a lot of OMSCS students about academic integrity cases lately. It seems like many people just accept the faculty resolution, while others fight it and I only hear from a minority of students. I just wanted to see how it plays out for most students because I don't think their is great information out there. If you’ve been through one: What were you accused of? Did you accept it or fight it? How did it end? Did you have help, or handle it yourself? Even a one-line answer helps. Please don’t include names or identifying details, and if your case is still open, be careful what you post. submitted by /u/astudentslawyer [link] [留言]",
-   "author": "/u/astudentslawyer",
-   "source": "Reddit r/OMSCS",
-   "id": "36e9f57724e5",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
-   "title": "sightseeing suggestions on campus",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xpeui2/sightseeing_suggestions_on_campus/",
-   "published": "2026-11-06T14:58:02+00:00",
-   "excerpt": "Visiting Atlanta for the next week, anything I should check out on campus? submitted by /u/maxchooo [link] [留言]",
-   "author": "/u/maxchooo",
-   "source": "Reddit r/OMSCS",
-   "id": "308469e806de",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-08T12:52:14.362820+08:00"
-  },
-  {
    "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",
    "url": "https://omscs.gatech.edu/external-news/researchers-find-architectural-backdoors-ai-models-are-harder-exploit-real-world",
    "published": null,
@@ -1044,20 +991,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-30T12:44:13.847971+08:00"
-  },
-  {
-   "title": "Seeking Third Technical Cofounder",
-   "url": "https://news.ycombinator.com/item?id=48682086",
-   "published": "2026-06-26T03:39:51Z",
-   "excerpt": "We are seeking a third technical cofounder to help us build our company: - https:&#x2F;&#x2F;coffeechats.me&#x2F;<p>Equal equity splits. Prior big tech&#x2F;fast-growing startup experience strongly preferred.<p>The founding team consists of: - An MBA (Dartmouth), MSCS (UT Austin) graduate with prior 0 to 1 successes. - An MSCS (Dartmouth) graduate.",
-   "source": "Hacker News",
-   "id": "5ce7c7618b10",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-24T11:37:35.792721+08:00"
   },
   {
    "title": "How Does Georgia Institute of Technology Rank Among America's Best Colleges? - U.S. News & World Report",
@@ -1134,13 +1067,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
-   "published": "2023-05-03T07:00:00+00:00",
-   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
+   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
+   "published": "2024-08-25T07:00:00+00:00",
+   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "54defa3e479c",
+   "id": "0236a502b4bf",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -1164,13 +1097,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
-   "published": "2024-08-25T07:00:00+00:00",
-   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
+   "published": "2023-05-03T07:00:00+00:00",
+   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "0236a502b4bf",
+   "id": "54defa3e479c",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

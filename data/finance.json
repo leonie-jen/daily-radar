@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:03:47.498775+08:00",
+ "updated_at": "2026-12-24T13:11:58.811064+08:00",
  "sources": [
   {
    "name": "匯率 USD/TWD",
@@ -16,11 +16,47 @@
   {
    "name": "哈利的投資研究筆記庫",
    "ok": true,
-   "count": 5,
+   "count": 8,
    "note": ""
   }
  ],
  "items": [
+  {
+   "title": "[美股] 2026-12-24 美股盤後報告",
+   "url": "https://harrymemo.com/outputs/us/2026-12-24_US_Market_Dashboard",
+   "published": "2026-12-24",
+   "excerpt": "",
+   "market_section": "us",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "269f7d1baa84",
+   "relevance": null,
+   "first_seen": "2026-12-24T13:11:58.811064+08:00"
+  },
+  {
+   "title": "[加密貨幣] 2026-12-24 加密貨幣盤後報告",
+   "url": "https://harrymemo.com/outputs/crypto/2026-12-24_CRYPTO_Weekly_Dashboard",
+   "published": "2026-12-24",
+   "excerpt": "",
+   "market_section": "crypto",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "18eef1b4717a",
+   "relevance": null,
+   "first_seen": "2026-12-24T13:11:58.811064+08:00"
+  },
+  {
+   "title": "[台股] 2026-12-23 台股盤後報告",
+   "url": "https://harrymemo.com/outputs/tw/2026-12-23_TW_Market_Dashboard",
+   "published": "2026-12-23",
+   "excerpt": "",
+   "market_section": "tw",
+   "paywalled": true,
+   "source": "哈利的投資研究筆記庫",
+   "id": "2793fd32f478",
+   "relevance": null,
+   "first_seen": "2026-12-24T13:11:58.811064+08:00"
+  },
   {
    "title": "[美股] 2026-12-23 美股盤後報告",
    "url": "https://harrymemo.com/outputs/us/2026-12-23_US_Market_Dashboard",
@@ -31,6 +67,8 @@
    "source": "哈利的投資研究筆記庫",
    "id": "54556b34b751",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-23T13:03:47.498775+08:00"
   },
   {
@@ -43,15 +81,17 @@
    "source": "哈利的投資研究筆記庫",
    "id": "e49c498f8f16",
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-23T13:03:47.498775+08:00"
   },
   {
-   "title": "[美股] 2026-12-22 美股盤後報告",
+   "title": "[美股] 2026/12/22 美股盤後：四連陽的「巨頭撐指數、設備喘息日」——市場在賭 **Gemini 敘事＋Citadel 轉多…",
    "url": "https://harrymemo.com/outputs/us/2026-12-22_US_Market_Dashboard",
    "published": "2026-12-22",
-   "excerpt": "",
+   "excerpt": "2026/12/22 美股盤後：四連陽的「巨頭撐指數、設備喘息日」——市場在賭 **Gemini 敘事＋Citadel 轉多…｜哈利的投資研究筆記庫 ← 返回 報告列表 首頁 目錄 🤖 哈利小助理 📈 美股收盤指數 🏛️ 美股市值前十 🔭 技術雷達快覽 📰 產業敘事 🌡️ 產業熱力圖 📈 日漲幅資金主軸 📉 日跌幅資金主軸 📊 週漲跌幅前十 📊 月漲跌幅前十 🔥 產業熱度評等 🔭 短線關注 🔭 中期關注 🎲 情境與宏觀 📅 未來 2 週重點 🇹🇼 台美對照 📉 超跌雷達 📈 200 週突破 US Dashboard 報告：2026/12/22（台北）｜美股收盤：2026/12/21｜查詢：2026-12-22 06:33 台北 本日市場報告 技術線圖專區 🇺🇸 美股深度分析 Dashboard ⚠️ 今日重大事件：美東 12/23（三） 核心 PCE 公布（ FOMC 偏好通膨錨點）； 10Y 再站上 5.02% ，市場定價 1 月再升息 機率升。 🤖 哈利小助理 · 今日精評 不專業分析師視野 · 統整盤勢與展望 短線中性偏多：**XLC AVGO 映射＋資安 可小部位； 半導體設備、月漲過熱光通訊（ COHR ） 只減不加； PCE 前保留 10–15% 現金 四連陽的「巨頭撐指數、設備喘息日」——市場在賭 Gemini 敘事＋Citadel 轉多 AI 能否撐住 10Y 破 5% 下的估值，同時消化 參議院通過的晶片設備出口法案 對 KLAC ／ AMAT 的情緒衝擊 總經背景 12/10 FOMC 已升至 4.00–4.25% ；週一 10Y 收 5.02% （+4bp），2Y 4.86% → 定價路徑偏 再緊縮 而非軟著陸。 VIX 17 仍低於 20 日線 → 短線追價仍在，但長端利率黏 5% 限制 XLK 全面反攻。 本週三 PCE 為年底通膨最後錨點，市場怕 黏性通膨 扼殺四日反彈。 資金輪動 資金從 必需消費 XLP （Costco 類） 與 零售弱勢 流出，湧入 XLC （ GOOGL ／ NFLX ／ META ） 與 工業 GE ； XLK 僅 +0.19% → 漲幅靠 六巨頭點數貢獻 ，非 費半 全面 beta。 SOX 設備鏈（ KLAC AMAT LRCX ） 單日重挫 → 交易 立法／地緣風險 與 連漲後獲利了結 ，對照 AVGO 仍強 ＝ ASIC／網路 敘事未斷、 WFE 先被殺。 FTNT +2.8% 延續資安桶，與上週 CRWD ／ ZS 主軸同脈絡。 台美連動 GOOGL Gemini Helium ＋ XLC 領漲 → 台股 廣告／串流映射弱、雲端與 AI 應用情緒 略偏多，但非硬體鏈主導。 AVGO 強、設備三雄弱 → 3661 世芯-KY ／網路 ASIC 敘事受益， 半導體設備 WFE 映射 無直接權值、情緒偏壓 。 SMCI ／ DELL 週線仍強 → 2382 廣達 ／ 6669 緯穎 仍有 伺服器 Capex beta； KLAC 類跌 提醒 先進製程 CapEx 預期勿過度 extrapolate 。 壓制因素 ： 10Y 5%+ 壓外資風險資產，台股開盤若追高 XLK 映射易 開高走不完 ； Nike 上週 AH 已落地，消費鏈不再是當日主線。 今日統整 劇本是 指數四連陽靠權重、廣度內部分化 ： S&P 近 62% 點數 來自前 49 大成分， GOOGL 單檔就貢獻近兩成日內點數 ；同時 費半 設備 在出口法案表決前遭 集中賣壓 ， SOX 一度深跌後收窄。 COIN +3.4% 與",
    "market_section": "us",
-   "paywalled": true,
+   "paywalled": false,
    "source": "哈利的投資研究筆記庫",
    "id": "322973cf6d8c",
    "relevance": null,
@@ -60,12 +100,12 @@
    "first_seen": "2026-12-22T13:50:20.147533+08:00"
   },
   {
-   "title": "[台股] 2026-12-21 台股盤後報告",
+   "title": "[台股] 2026/12/21 台股盤後：年底量縮反攻日：加權大漲近千點、電子資服領軍；三大法人待晚間公布。",
    "url": "https://harrymemo.com/outputs/tw/2026-12-21_TW_Market_Dashboard",
    "published": "2026-12-21",
-   "excerpt": "",
+   "excerpt": "2026/12/21 台股盤後：年底量縮反攻日：加權大漲近千點、電子資服領軍；三大法人待晚間公布。｜哈利的投資研究筆記庫 ← 返回 報告列表 首頁 目錄 🤖 哈利小助理 🏛️ 台股市值前十 📈 大盤與重點指標 🏦 三大法人 📈 日漲幅資金主軸 📉 日跌幅資金主軸 🌡️ 產業熱力圖 📰 產業敘事 🔮 未來展望 💡 未來關注重點 📊 0050 估值雷達 🎯 0050 目標價 📋 0050 估值排行 TW Dashboard 報告：2026-12-21（台北）｜查詢：2026-12-21 18:32 台北 本日市場報告 估值雷達 Beta 🇹🇼 台股深度分析 Dashboard 年底 量縮反攻日 ：加權大漲近千點、電子資服領軍；三大法人 待晚間公布 。 🤖 哈利小助理 · 今日精評 不專業分析師視野 · 統整盤勢與展望 中性偏多 （順勢持有權值與趨勢股、不追短線近漲停標的、等三大法人公布後再調節） 年底封關前全面反攻：指數大漲近千點、電子與資服領軍，市場在賭外資回補與投信績效行情，而非單一族群狂飆。 總經背景 隔夜美股溫和續強（ S&P +1.46% 、 Nasdaq +1.92% 、 NVDA +2.5% ）， DELL 週漲近兩成支撐伺服器敘事； 10Y 公債約 4.98%（2026-12-18）仍貼近 5%，成長股反彈與利率壓力並存。台股自低點反彈逾四千點、收復月線，成交自前日破兆元縮至約七千二百五十億元，屬量縮上攻。三大法人合計買超 602.88 億（外資買超 472.15 億、投信買超 32.91 億、自營買超 97.82 億）。 資金輪動 資金全面回流科技股：半導體、IC 設計、記憶體均漲逾 +3% ， 2454 聯發科 大漲領權值；資訊服務類指數漲逾 +7% ， 2379 瑞昱 、 2395 、 6285 AI／網通鏈接棒。載板 PCB、AI 網通均漲偏弱、個股分化（ 6213 聯茂 、 3653 健策 回檔）。金融由跌深反彈， 2891 中信金 強彈但月線仍弱；航運 2603 長榮 助攻傳產 beta。 台美連動 美股科技續漲但 TSM ADR 微跌 -0.56% → 台股仍靠 2330 台積電 、 2454 聯發科 等本地籌碼補漲，顯示外溢有限、內資主導； NVDA +2.5% 與 S&P 走強 → 半導體、IC 設計、ODM 全面擴大漲幅 → 伺服器鏈 6669 緯穎 週漲兩成反映 DELL 強勢； 10Y 近 5% → 高本益比 IPC／網通月強股（2395、6285）波動仍大，宜區分趨勢與短線過熱。 今日統整 加權收在約 39,559 點、日漲近 3%，盤中一度逼近 39,621 點。類股僅玻璃陶瓷微跌，資訊服務與半導體最強；市值前百漲幅前列為 2379 瑞昱 、 6526 、 2395 AI／網通標的，聯發科逼近漲停區帶動設計股情緒。 展望研判 一週內市場關注能否站穩年線並挑戰法人視角的 42,500–43,000 點封關目標；若外資未跟進，量縮漲後易拉回。一個月維度 2395 、 6285 、 2345 智邦 等月線強勢股與金融弱勢股剪刀差仍明顯，選股優於全面加碼 beta。 🏛️ 台股市值前十 Top 10 上市全檔依總市值排序取前十；收盤 2026/12/21｜成交量＝證交所成交金額（尚未公布時暫用 Yahoo 成交量×收盤估算）；總市值＝流通股數×收盤；市值增減＝流通股數×（收－昨收） # 標的 收盤 日漲幅 成交量 市值增減 總市值 1 2330 台積電 2,195 +3.29% 628.75 億元 +1.82兆 (",
    "market_section": "tw",
-   "paywalled": true,
+   "paywalled": false,
    "source": "哈利的投資研究筆記庫",
    "id": "5d62e006673a",
    "relevance": null,
@@ -74,12 +114,12 @@
    "first_seen": "2026-12-22T13:50:20.147533+08:00"
   },
   {
-   "title": "[加密貨幣] 2026-12-21 加密貨幣盤後報告",
+   "title": "[加密貨幣] 2026/12/21 加密貨幣週報：週四～週一：監管與代幣化從「抗量子焦慮」切到 **SEC** 無行動函、**BlackRock…",
    "url": "https://harrymemo.com/outputs/crypto/2026-12-21_CRYPTO_Weekly_Dashboard",
    "published": "2026-12-21",
-   "excerpt": "",
+   "excerpt": "2026/12/21 加密貨幣週報：週四～週一：監管與代幣化從「抗量子焦慮」切到 **SEC** 無行動函、**BlackRock…｜哈利的投資研究筆記庫 ← 返回 報告列表 首頁 目錄 🤖 哈利小助理 📰 本週消息精選 📈 技術線圖走勢 📊 市場數據參考 📊 現貨 ETF 週成交額 💵 穩定幣觀測 📈 加密概念股 🔷 愛達幣 Cardano ⚔️ 公鏈 TVL 🔥 DeFi 專區 🔧 技術與協議 ₿ 加密貨幣週報 發布 2026-12-21（台北）｜涵蓋 2026/12/17–2026/12/21（週四～週一）｜查詢 2026-12-21 09:03 台北 產業消息 · 週度整理 本週週報 技術線圖走勢 🤖 哈利小助理 · 本週週報精評 偏多 消息面轉向合規與代幣化落地，價格與 ETF 成交額尚未確認底部——觀察為主，勿把週成交額當淨流入。 週四～週一：監管與代幣化從「抗量子焦慮」切到 SEC 無行動函、 BlackRock × Coinbase 鏈上 ETF 掛鉤—— Nasdaq 週線強彈、 BTC 仍困 4.6 萬 、Fear & Greed 升至 14 仍屬極度恐懼；定調「合規基建利多週、現貨與 ETF 成交尚未同步跟價」 週內消息 自 12/17 週四報告 以來：① RWA ／代幣化 ： Coinbase 在 Base 推出與 BlackRock 11 檔 iShares ETF ／信託掛鉤代幣，稱 8 月以來 DEX 相關累計交易量破 110 億美元； SEC 對 Bullish × Equiniti 「Digital Share Bridge」發無行動救濟，預計 2027 初讓經紀帳戶與鏈上持股即時互轉。② 監管口徑 ： SEC 公司財務部稱多數鏈上借貸池存取不構成證券發行（ Decrypt 12/17 ）；日本三大銀行傳將獲 FSA 穩定幣 交易／託管註冊，目標 2027 商業化日圓 穩定幣 。③ 安全 ： Justin Drake 將 Tornado Cash 撤資建議縮至「數日內」； Chainalysis 稱 2026 年盜竊案約 100 億美元、攻擊次數為 2025 約三倍； Base 與 Coinbase 、 Ledger 、 Uniswap 等組「量子安全」小組，目標 2027 Q1 抗量子帳戶。④ 總經與波動 ： 12/18 史上最大級「三巫日」選擇權到期疊加 BOJ 升息至 31 年高、 Nasdaq 單日飆升逾 4% ， BTC 卻再度失守 4.5 萬 ； 12/17 蘋果×美光 85 億美元記憶體協議帶動半導體狂飆時， BTC 24h 曾反彈逾 6% 但延續性不足。⑤ ETH 治理 ：開發者擱置 20 項 Hegotá 提案以優先後量子遷移； Lido GOOSE-4 與 SNOP v4.5 Snapshot 投票於 12/21 截止。 鏈上與機構 BTC 收 $45,975 （7d -3.37% ）、 ETH $1,523 （7d +3.68% ），全球市值約 1.71 兆 、 BTC 市占 54.15% 。Fear & Greed 14（Extreme Fear） 、週均 9.7 （週四報告 8 、週均 6.3 ）。 穩定幣 總量 281.41B （WoW -0.52% 、YoY -7.86% ）。本窗口 4 個美股交易日 BTC 現貨 ETF 週成交額約 82.4 億美元 （較上週 -53.5 億 ）、 ETH ETF 約 16.4 億 （ -2.6 億 ）。Hyperliquid Perps 7 日量",
    "market_section": "crypto",
-   "paywalled": true,
+   "paywalled": false,
    "source": "哈利的投資研究筆記庫",
    "id": "039b8d8e703f",
    "relevance": null,
@@ -1052,24 +1092,10 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-10T14:18:27.873121+08:00"
-  },
-  {
-   "title": "[加密貨幣] 2026-11-09 加密貨幣盤後報告",
-   "url": "https://harrymemo.com/outputs/crypto/2026-11-09_CRYPTO_Weekly_Dashboard",
-   "published": "2026-11-09",
-   "excerpt": "",
-   "market_section": "crypto",
-   "paywalled": true,
-   "source": "哈利的投資研究筆記庫",
-   "id": "622f534a4ddf",
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:18.821990+08:00"
   }
  ],
  "fx": {
-  "usd_twd": 33.128,
+  "usd_twd": 33.047,
   "source": "rter.info",
   "history": [
    {
@@ -1503,10 +1529,14 @@
    {
     "d": "2026-12-23",
     "v": 33.128
+   },
+   {
+    "d": "2026-12-24",
+    "v": 33.047
    }
   ],
-  "change_7d": 0.036,
-  "change_30d": 0.212,
+  "change_7d": -0.013,
+  "change_30d": 0.151,
   "alert_below": 30.5,
   "good_time_to_buy": false,
   "note": "中間價，實際銀行買賣會有價差"
@@ -1515,61 +1545,61 @@
   {
    "symbol": "^TWII",
    "name": "台股加權",
-   "price": 38667.49,
-   "change": -853.2,
-   "change_pct": 2.16,
-   "currency": "TWD",
-   "as_of": "2026-12-22",
-   "market": "TW"
-  },
-  {
-   "symbol": "^GSPC",
-   "name": "S&P 500",
-   "price": 7318.07,
-   "change": -31.09,
-   "change_pct": -0.42,
-   "currency": "USD",
-   "as_of": "2026-12-22",
-   "market": "US"
-  },
-  {
-   "symbol": "^IXIC",
-   "name": "那斯達克",
-   "price": 24745.98,
-   "change": -271.304,
-   "change_pct": -1.08,
-   "currency": "USD",
-   "as_of": "2026-12-22",
-   "market": "US"
-  },
-  {
-   "symbol": "^SOX",
-   "name": "費半",
-   "price": 9662.635,
-   "change": -462.981,
-   "change_pct": -4.57,
-   "currency": "USD",
-   "as_of": "2026-12-22",
-   "market": "US"
-  },
-  {
-   "symbol": "2330.TW",
-   "name": "台積電",
-   "price": null,
-   "change": null,
-   "change_pct": null,
+   "price": 37271.13,
+   "change": -1396.36,
+   "change_pct": 3.61,
    "currency": "TWD",
    "as_of": "2026-12-23",
    "market": "TW"
   },
   {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "price": 7378.44,
+   "change": 60.37,
+   "change_pct": 0.82,
+   "currency": "USD",
+   "as_of": "2026-12-23",
+   "market": "US"
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "那斯達克",
+   "price": 25028.962,
+   "change": 282.982,
+   "change_pct": 1.14,
+   "currency": "USD",
+   "as_of": "2026-12-23",
+   "market": "US"
+  },
+  {
+   "symbol": "^SOX",
+   "name": "費半",
+   "price": 9831.265,
+   "change": 168.63,
+   "change_pct": 1.75,
+   "currency": "USD",
+   "as_of": "2026-12-23",
+   "market": "US"
+  },
+  {
+   "symbol": "2330.TW",
+   "name": "台積電",
+   "price": 2120.0,
+   "change": 55.0,
+   "change_pct": 2.66,
+   "currency": "TWD",
+   "as_of": "2026-12-24",
+   "market": "TW"
+  },
+  {
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 134.93,
-   "change": -6.51,
-   "change_pct": -4.6,
+   "price": 140.81,
+   "change": 5.88,
+   "change_pct": 4.36,
    "currency": "USD",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "market": "US"
   }
  ],

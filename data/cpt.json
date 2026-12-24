@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:03:38.015526+08:00",
+ "updated_at": "2026-12-24T13:11:32.649570+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,6 +58,30 @@
  ],
  "items": [
   {
+   "title": "DHS Proposes Shockingly High Fees for Optional Practical Training (OPT) for Students - Pryor Cashman LLP",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTkzVEZKVW00ZExIMG01LTMtendpa1QyNHQwQTVEUFlSX0gwY3pYVWx6NWtTbWNEOGN1RU1SOThBOER1ajc2dF9WTC1WamlDQldHTUE0dlZyQ1hqNXNUSW9la2Z1MXRUSkJkQVFFdzNwTFJEMXRJeEU5Wk15N3NjSWppMzNveDN6Q1VNTjl4VjU5N05PSF9IX2xvdEsxU3hPSnhiQzd3MTlxcUR1RGkxMmN3bmhMdTczYTEyVldhTDdfQQ?oc=5",
+   "published": "2026-10-13T07:00:00+00:00",
+   "excerpt": "DHS Proposes Shockingly High Fees for Optional Practical Training (OPT) for Students Pryor Cashman LLP",
+   "author": null,
+   "source": "Google News",
+   "id": "79887543fd6c",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-24T13:11:32.649570+08:00"
+  },
+  {
+   "title": "Health insurance for international students in the US - Expatica",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHhCdC1RY0x3WTlYaTZyUVptYVlnVl9NSUVnYmt6MzE5R0Z0dlVJaXliYjJqM3NqdlE0b1lJLVhHVWt0Vko4eS1pMHRZVzNKekxvbW9xUUlyTjBkTVkzS0tubnBFZi1TWnkxTXNjSHFYTWJNQWxXSkI0ejV2Q2YwOGI3TVpiRl9aRTVYWUI3djVKb1R3S1RuX0xRUlFFMFdXLV8xWFh0bWg5RUJhUmc?oc=5",
+   "published": "2026-12-23T04:23:57+00:00",
+   "excerpt": "Health insurance for international students in the US Expatica",
+   "author": null,
+   "source": "Google News",
+   "id": "986613d1231a",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-24T13:11:32.649570+08:00"
+  },
+  {
    "title": "International students weigh futures in US amid Trump’s visa, immigration crackdown - The GW Hatchet",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX005MjlkajVPcWFOUmdsb08zT1p3T1A4OHRCX2dQQjFKVFB6c3BWVlFXYk9YT3FsN21sZDY4T29xa2pnQ18zcGZ5NWgzalh0MmJuYTR3ZHhtalYxaFJLZTVCcTAzeG5Eb2hDbGlObjFQT0JnZUNUZlVXZVRTZjB1WERDU0ZwNnJpNHoycEZPZGM3b0RoY2JkdEZjcUMtbDN0NFRGVkRPY2xDZ3dTRHRIMkk3VlRldw?oc=5",
    "published": "2026-10-26T07:00:00+00:00",
@@ -67,6 +91,8 @@
    "id": "009e0d888116",
    "policy_signal": true,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-23T13:03:38.015526+08:00"
   },
   {
@@ -79,6 +105,8 @@
    "id": "2897fd1782a8",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-23T13:03:38.015526+08:00"
   },
   {
@@ -702,6 +730,20 @@
    "first_seen": "2026-12-16T02:43:10.866752+08:00"
   },
   {
+   "title": "CPT restrictions won’t bear positive results - Daily Trojan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUk1ua0tKdURTX2tTNVdOZHBWcm9fNkh4UlBIemZOcGhScVlkdk5JXzJ1RDh1aWVpWGY5VkxMTFp5YkJlMFlKTkNMUWJPRnliRmdVaHptYnhfZzJwaVNldjhKc3BLN2N3bko0R0RjSzdCRDZZYmRiOV8xeUhjTU9SZGpkUzUwUQ?oc=5",
+   "published": "2026-09-04T07:00:00+00:00",
+   "excerpt": "CPT restrictions won’t bear positive results Daily Trojan",
+   "author": null,
+   "source": "Google News",
+   "id": "637700b09ea4",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-14T20:52:01.635895+08:00"
+  },
+  {
    "title": "UCI reviews international student work program following second ICE memo - New University",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVlVNTBCVE9OSGxrVTZEQlVld2w3a3JrVUJxVHlTOGx0Tm5tS3VubjgyaHBzTExFMk5vWDltMW0xU3NyTkphcVhiSXRUUHVTR3FGTWNHMjZQOWwxeF8wYVdPMHRxWjVGWm8wRHBpWi1rMUFhdDVOUndlQWQ0aF9QNWRWZ05US3NNZHJWaHhQMmxqWjRoTk1YYklqeUVkZnZWWmVUSXBkZzhRT044T2xr?oc=5",
    "published": "2026-08-27T07:00:00+00:00",
@@ -713,18 +755,6 @@
    "relevance": null,
    "summary": null,
    "tags": null,
-   "first_seen": "2026-12-14T20:52:01.635895+08:00"
-  },
-  {
-   "title": "CPT restrictions won’t bear positive results - Daily Trojan",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUk1ua0tKdURTX2tTNVdOZHBWcm9fNkh4UlBIemZOcGhScVlkdk5JXzJ1RDh1aWVpWGY5VkxMTFp5YkJlMFlKTkNMUWJPRnliRmdVaHptYnhfZzJwaVNldjhKc3BLN2N3bko0R0RjSzdCRDZZYmRiOV8xeUhjTU9SZGpkUzUwUQ?oc=5",
-   "published": "2026-09-04T07:00:00+00:00",
-   "excerpt": "CPT restrictions won’t bear positive results Daily Trojan",
-   "author": null,
-   "source": "Google News",
-   "id": "637700b09ea4",
-   "policy_signal": false,
-   "relevance": null,
    "first_seen": "2026-12-14T20:52:01.635895+08:00"
   },
   {
@@ -870,7 +900,7 @@
   {
    "title": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn - The Daily Pennsylvanian",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1V3dERETDFOSkxnUGZLb2F0LVZuQ2p3WjBJUnpBN0RvXzZfYnR3WmZVTGlmUzdfRGV3ZnpFVlBybVpZNlo4aVhJbXRrbTVDSWxMb1gxZkhwb2dfWHVvMEs5eGkzSDJnYk5aU2ZyenRTVDJWcXNTQjAxN1g0cjdsaVY1TTdJMklrZ05UUzZEVG92Ymk1OTRHR3B0cDN2V3JKeVBIYmYzbw?oc=5",
-   "published": "2026-12-20T11:24:32+00:00",
+   "published": "2026-09-01T03:16:25+00:00",
    "excerpt": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn The Daily Pennsylvanian",
    "author": null,
    "source": "Google News",
@@ -4886,146 +4916,6 @@
    "first_seen": "2026-11-10T14:18:11.459947+08:00"
   },
   {
-   "title": "Tourist US visa for Ukrainian citizen",
-   "url": "https://www.reddit.com/r/immigration/comments/1xqxte3/tourist_us_visa_for_ukrainian_citizen/",
-   "published": "2026-11-08T12:56:44+00:00",
-   "excerpt": "Hey all, I spent the last 8 years studying and working in the US on the F-1 visa. I recently departed due to a mistake by an international advisor as he wrongfully suggested to me that I will be able to get a work permit but it was not true so I withdrew my OPT case and left. Due to the war, my parents live in Budapest so i returned here and planning to get TPS here. I am also applying to medical schools this year and I know I will return to the US in the summer to begin school since my F-1 visa is still valid. I would love to visit my friends before that and was thinking of applying for the tourist/visitor visa. Do you think I have a high chance getting denied? I did have a tourist visa alo",
-   "author": "/u/Stunning_Trip_7128",
-   "source": "Reddit r/immigration CPT",
-   "id": "93a543c0d80f",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "CollingsworthCountySheriffOfficeTXWSOMOA10292026",
-   "url": "https://www.ice.gov/node/70570",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "391603aa5daa",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "StMaryParishCountySheriffOfficeLATFMMOA10272026",
-   "url": "https://www.ice.gov/node/70569",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "2371883b1c8e",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "RinggoldPoliceDepartmentGATFMMOA10272026",
-   "url": "https://www.ice.gov/node/70568",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "2f23205d69eb",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "EunicePoliceDepartmentLATFMMOA10262026",
-   "url": "https://www.ice.gov/node/70567",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "e65d72c1b339",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "LaCostePoliceDepartmentTXTFMMOA10262026",
-   "url": "https://www.ice.gov/node/70566",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "9af9bf3f4c1c",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "TurkeyCreekPoliceDepartmentLATFMMOA1.272026",
-   "url": "https://www.ice.gov/node/70565",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "201c5319c3a3",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "DadeCountySheriffOfficeMOTFMMOA10262026",
-   "url": "https://www.ice.gov/node/70564",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "aaa87ff36a6b",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "GoshenPoliceDepartmentARTFMMOA10262026",
-   "url": "https://www.ice.gov/node/70563",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "f8842cac0bd9",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
-   "title": "MarbleHillPoliceDepartmentMOTFMMOA10262026",
-   "url": "https://www.ice.gov/node/70562",
-   "published": null,
-   "excerpt": "",
-   "author": null,
-   "source": "ICE 新聞稿",
-   "id": "0b247fe11d9f",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:01:03.902064+08:00"
-  },
-  {
    "title": "Recent Videos",
    "url": "https://www.ice.gov/newsroom-youtube-videos/recent-videos",
    "published": null,
@@ -5234,20 +5124,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-10-25T11:35:53.948243+08:00"
-  },
-  {
-   "title": "DHS Finalizes End of Automatic EAD Extensions: Who Is Affected and What’s Next? - Reddy Neumann Brown PC",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamRBcjNFZEhFVjhLaEdtUkFJZkNaMm1qREc3WGxtV1o2UlpMSGl5RV9MWjlkZ3IyajY4bmVrQ1RpNWtrU0tQMFBkbjloVHU0ZTZwN2VnenpWUzJ0ZXY2bldBT21VSkVIR01mbGlSVk5WMkhFd0lTbDk4cS1rSW5qb2t0d0NVZHdrd011d2RBaXU1RlFiUXYzTkRfRUMwVldIZ3hXdGNnWQ?oc=5",
-   "published": "2026-10-20T07:00:00+00:00",
-   "excerpt": "DHS Finalizes End of Automatic EAD Extensions: Who Is Affected and What’s Next? Reddy Neumann Brown PC",
-   "author": null,
-   "source": "Google News",
-   "id": "da710dc2616e",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-10-21T11:40:04.604124+08:00"
   },
   {
    "title": "CPT crackdown threatens America’s student appeal - The PIE News",

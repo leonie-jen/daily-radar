@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:02:43.765306+08:00",
+ "updated_at": "2026-12-24T13:10:38.455679+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -52,6 +52,18 @@
  ],
  "items": [
   {
+   "title": "Seeking Third Technical Cofounder",
+   "url": "https://news.ycombinator.com/item?id=48682086",
+   "published": "2026-06-26T03:39:51Z",
+   "excerpt": "We are seeking a third technical cofounder to help us build our company: - https:&#x2F;&#x2F;coffeechats.me&#x2F;<p>Equal equity splits. Prior big tech&#x2F;fast-growing startup experience strongly preferred.<p>The founding team consists of: - An MBA (Dartmouth), MSCS (UT Austin) graduate with prior 0 to 1 successes. - An MSCS (Dartmouth) graduate.",
+   "source": "Hacker News",
+   "id": "5ce7c7618b10",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-24T13:10:38.455679+08:00"
+  },
+  {
    "title": "Unique Program Offers Campus Research Opportunities for Online Students - Georgia Tech News Center",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0ZlSlQ5T2JrVjEtYmpGUGtzb1F1SlBIT0trOENndE9PeG9pN2pQNllxLUc5bk1vTzNmSW1GVWFsNl9ZQl92NnEwbGJjNGYyLTJkNjE0NDFnMEE5UlBybTJraXU1cDVlT1VJUEtFaU9WczBXRHZMTWpsRWxHYTlmQmtXNkJrS3NJMy1KUDBZQ0w0aWc5b25LOExxaVZiZEQ5SmFEaXF4N2RyRTQ?oc=5",
    "published": "2024-04-29T07:00:00+00:00",
@@ -62,6 +74,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-23T13:02:43.765306+08:00"
   },
   {
@@ -859,111 +873,6 @@
    "first_seen": "2026-11-10T14:17:35.247552+08:00"
   },
   {
-   "title": "Georgia Tech OMSCS — My Experience So Far: Is It Really Worth It?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xraolr/georgia_tech_omscs_my_experience_so_far_is_it/",
-   "published": "2026-11-08T22:13:16+00:00",
-   "excerpt": "I'm in my first semester of Georgia Tech's OMSCS taking CS 6035, and honestly I have mixed feelings so far. I work fulltime as a software engineer, and balancing work with assignments has been tougher than I expected. Most evenings and weekends go into debugging, figuring out project requirements, and meeting deadlines. I don't mind putting in the hours. I knew OMSCS wouldn't be easy. But sometimes I wonder how much I'm actually learning versus just trying to get assignments done on time. CS 6035 has been particularly frustrating in that regard. I've spent hours troubleshooting things that didn't necessarily help me understand the underlying concepts any better. I still think OMSCS is a grea",
-   "author": "/u/Ok_Relative_529",
-   "source": "Reddit r/OMSCS",
-   "id": "c20ad6b52923",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
-   "title": "Retaking same class 3 time in OMSCS",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrg235/retaking_same_class_3_time_in_omscs/",
-   "published": "2026-11-09T02:29:55+00:00",
-   "excerpt": "If I get a D, D and get a A next time, can I use that A to replace one of the D? using the grade replacement? Also if my GPA drops under 3.0 because of this I can still take next classe? submitted by /u/Professional_Ball_58 [link] [留言]",
-   "author": "/u/Professional_Ball_58",
-   "source": "Reddit r/OMSCS",
-   "id": "3589dea6ec25",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
-   "title": "Is the GT VPN working ???????",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xr9gf5/is_the_gt_vpn_working/",
-   "published": "2026-11-08T21:19:52+00:00",
-   "excerpt": "Been trying to use the VPN for about a week to apply to a VIP team but it seems to be down for me on both my machines. I'm using the browser VPN and have tried downloading the client from the site but it won't let me. What should I do? submitted by /u/CrazyDog1738 [link] [留言]",
-   "author": "/u/CrazyDog1738",
-   "source": "Reddit r/OMSCS",
-   "id": "a49990d528b5",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
-   "title": "Anyone else having issues with Single Sign On?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xqrg38/anyone_else_having_issues_with_single_sign_on/",
-   "published": "2026-11-08T06:07:51+00:00",
-   "excerpt": "Title; just tried signing into Canvas but I was told \"Invalid credentials.\" Got spooked so I went to Passport, but I was able to log in; very slow though, and it's saying \"Password changing is not currently available. Please try again later.\" Are they doing maintenance or something? Anyone else having issues? EDIT: Just tried Canvas again, it worked with the exact same credentials. Weird submitted by /u/Repulsive-Case-8922 [link] [留言]",
-   "author": "/u/Repulsive-Case-8922",
-   "source": "Reddit r/OMSCS",
-   "id": "3f6f52ac2383",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
-   "title": "OMSCS Graduation Catalog Year? Which one applies for AI Spec?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xqloov/omscs_graduation_catalog_year_which_one_applies/",
-   "published": "2026-11-08T00:50:16+00:00",
-   "excerpt": "I switched to the AI spec this summer, after I saw you don’t need AI/ML. I’ve taken KBAI SDP and was planning on taking AI in my final sem but i’m too burnt out atp and was going to take the robotics course instead. I switched based on those requirements but when I saw the degree works tool, it’s showing I don’t meet the requirement and am missing AI or ML. I started in Fall 2024. I read somewhere that if you change your spec the catalog year / or basically any catalog year, can apply to your requirements for graduation. In fact when i filled out the program of study form for the advisors it followed their new requirements, so I just got kinda worried and confused after seeing degree works a",
-   "author": "/u/vis1onary",
-   "source": "Reddit r/OMSCS",
-   "id": "8bee1ed75d71",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
-   "title": "Any new info we need to look out for Fall Sem",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xqpv8b/any_new_info_we_need_to_look_out_for_fall_sem/",
-   "published": "2026-11-08T04:34:41+00:00",
-   "excerpt": "Hey guys, I got an admit for the fall semester in 2027. I wanted to understand if we need to be looking for any new info? Or activation of email id's? Or any new accesses we might have been given as of now? Thanks! submitted by /u/Old_Intention7499 [link] [留言]",
-   "author": "/u/Old_Intention7499",
-   "source": "Reddit r/OMSCS",
-   "id": "2c570eddfbc9",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
-   "title": "OMSCS Prerequisites - Anyone Know If They Need to Be Completed by the Application Deadline?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrf16k/omscs_prerequisites_anyone_know_if_they_need_to/",
-   "published": "2026-11-09T01:38:28+00:00",
-   "excerpt": "For those who have applied to OMSCS, anyone know if the prerequisites courses need to be completed by the application deadline for the semester you're applying to, or can they still be in progress as long as they're completed before the semester begins? Like can you just give them an expected grade? Would appreciate hearing from anyone who has experience with this! submitted by /u/Head-Investigator540 [link] [留言]",
-   "author": "/u/Head-Investigator540",
-   "source": "Reddit r/OMSCS",
-   "id": "bfcb05f5ed86",
-   "admission_signal": true,
-   "keyword_hits": [
-    "application"
-   ],
-   "relevance": null,
-   "first_seen": "2026-11-09T13:00:10.147124+08:00"
-  },
-  {
    "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",
    "url": "https://omscs.gatech.edu/external-news/researchers-find-architectural-backdoors-ai-models-are-harder-exploit-real-world",
    "published": null,
@@ -1097,13 +1006,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
-   "published": "2023-05-03T07:00:00+00:00",
-   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
+   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
+   "published": "2017-01-11T08:00:00+00:00",
+   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
    "author": null,
    "source": "Google News",
-   "id": "54defa3e479c",
+   "id": "6cccadeeb3ff",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -1112,13 +1021,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
-   "published": "2017-01-11T08:00:00+00:00",
-   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
+   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
+   "published": "2023-05-03T07:00:00+00:00",
+   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "6cccadeeb3ff",
+   "id": "54defa3e479c",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

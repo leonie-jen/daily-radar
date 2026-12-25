@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T13:12:00.447926+08:00",
- "duration_sec": 129.2,
+ "updated_at": "2026-12-25T12:57:18.174771+08:00",
+ "duration_sec": 107.4,
  "sections": [
   {
    "key": "omscs",
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 395,
+   "items": 398,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 884,
+   "items": 902,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 77,
+   "items": 79,
    "sources": [
     {
      "name": "匯率 USD/TWD",

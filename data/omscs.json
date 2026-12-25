@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T13:10:38.455679+08:00",
+ "updated_at": "2026-12-25T12:56:10.979797+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -61,6 +61,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-24T13:10:38.455679+08:00"
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:56:10.979797+08:00",
+ "updated_at": "2026-12-26T12:54:07.011094+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "note": ""
   },
   {
@@ -51,6 +51,19 @@
   }
  ],
  "items": [
+  {
+   "title": "Research challenges assumptions about online education success - Phys.org",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qOTlFQTV2S0hYQzJ3X0ZpMkx2UjdNTXpEZngzbFZlbGNac25MWW9lcTlDN3RDaHZoUmlfUklSSWVON3VIVVdYcGhDQTNHdUliSXRrQW9JN3ZtamJYMDZISjlFc3FxZFJua0ZMMU53?oc=5",
+   "published": "2026-08-03T07:00:00+00:00",
+   "excerpt": "Research challenges assumptions about online education success Phys.org",
+   "author": null,
+   "source": "Google News",
+   "id": "3fd446b8a3e2",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-26T12:54:07.011094+08:00"
+  },
   {
    "title": "Seeking Third Technical Cofounder",
    "url": "https://news.ycombinator.com/item?id=48682086",
@@ -785,96 +798,6 @@
    "first_seen": "2026-11-11T13:03:38.687613+08:00"
   },
   {
-   "title": "Coping with losing my 4.0 after NLP",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrwb6v/coping_with_losing_my_40_after_nlp/",
-   "published": "2026-11-09T16:31:50+00:00",
-   "excerpt": "This is my 9th class and so far I’ve been able to achieve a 4.0. After NLP, it’s looking very unlikely. I’ll likely hover right at the border (89.xx) and fall just short. It sucks because I’ve put in so much effort into this class that feels like it’ll never end. I’ve aced the HW assignments so far but it’s those single-attempt honorlock quizzes and the midterm that dragged me down. So I’ll likely lose my perfect streak I was hoping to maintain and be proud of after completing this degree. I know this sounds dumb, I know B’s get degrees, and I know worse things have happened to people haha. But I just can’t help but feel sad and like I failed. My undergrad wasn’t in CS, so this degree was my",
-   "author": "/u/SquidwardzTikiLand",
-   "source": "Reddit r/OMSCS",
-   "id": "462b5caa78df",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:17:35.247552+08:00"
-  },
-  {
-   "title": "Can I drop out of the program and re-enroll later?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xs3kvh/can_i_drop_out_of_the_program_and_reenroll_later/",
-   "published": "2026-11-09T20:59:34+00:00",
-   "excerpt": "Basically, I‘m taking HCI as my first class, and because of some poor work habits I’m trying to correct, I started workinf on the Individual Project too late and was unable to finish it and submitted something barely done. I’m now fighting to just get a B, and I’m not super confident I will. I’m thinking about how I need two B’s in foundational courses in the first 12 months to stay in the program. The thing is, if I don’t get a B in this class, I won’t be able to make up for it by taking two classes in one semester due to my job’s workload. So I’m wondering, worst-case, if I get a C, can I still re-enroll or somehow try again for OMSCS in the future without needing to fulfill the foundation",
-   "author": "/u/Hawexp",
-   "source": "Reddit r/OMSCS",
-   "id": "4fbb45cb4982",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:17:35.247552+08:00"
-  },
-  {
-   "title": "Deep Learning CS-7643 Quizzes",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrqxvl/deep_learning_cs7643_quizzes/",
-   "published": "2026-11-09T12:55:16+00:00",
-   "excerpt": "The questions in the quizzes are strange, and I think they are intended to trick the student. I won’t go into details, but some of the questions ask for answers that, in machine learning, would require experimentation before you could draw a certain conclusion. For example, you can’t simply ask a student to tell you why using the Adam optimizer is better than RMSProp. Much of machine learning is based on trial and experimentation. Experimental results may give you a strong opinion about certain combinations of methods, but even then, you still cannot always make a definitive conclusion. The example question I mentioned here is not an actual quiz question; I only used it to explain my thought",
-   "author": "/u/Sea-Adhesiveness1656",
-   "source": "Reddit r/OMSCS",
-   "id": "b7ced79dcb29",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:17:35.247552+08:00"
-  },
-  {
-   "title": "CS 6291: Embedded Systems - Do you need to purchase equipment?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrjw9y/cs_6291_embedded_systems_do_you_need_to_purchase/",
-   "published": "2026-11-09T05:56:09+00:00",
-   "excerpt": "Do you have to purchase some kind of kit like an Arduino (or some other piece of hardware)? If so, what is it? submitted by /u/JustAPieceOfMeat385 [link] [留言]",
-   "author": "/u/JustAPieceOfMeat385",
-   "source": "Reddit r/OMSCS",
-   "id": "98aec0dd5554",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:17:35.247552+08:00"
-  },
-  {
-   "title": "Unpopular opinion: OMSCS is mostly outdated",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrl84a/unpopular_opinion_omscs_is_mostly_outdated/",
-   "published": "2026-11-09T07:15:25+00:00",
-   "excerpt": "For some background, I have 15+ years of experience working across IT, software engineering, systems architecture, product, and applied AI, and more recently, machine learning, engineering mgmt, etc. I know this is a very polarizing topic, and I understand where people on different sides are coming from. But I’m personally in the camp that believes AI will eventually automate 90% of lower- to mid-level knowledge work. Now, whether that’s a good or bad thing for humanity is a completely separate discussion. But from an economic perspective, it’s hard to fight the value proposition of AI doing work a thousand times faster than manual coding, math, analysis, etc. even if the output falls short ",
-   "author": "/u/SnooConfections1353",
-   "source": "Reddit r/OMSCS",
-   "id": "91a6f6438de2",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:17:35.247552+08:00"
-  },
-  {
-   "title": "OMSCS vs in-person masters Similarity",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1wp4wyg/omscs_vs_inperson_masters_similarity/",
-   "published": "2026-09-24T15:35:17+00:00",
-   "excerpt": "Hi!! I wanted to ask whether the course content and academic rigor of Georgia Tech’s OMSCS are generally the same as the in-person MSCS, or whether the online courses are more condensed. Also, how is the OMSCS viewed when applying to PhD programs? Does it carry similar academic weight to the in-person MSCS, particularly for PhD admissions in Computer Science? submitted by /u/dothisnightwing [link] [留言]",
-   "author": "/u/dothisnightwing",
-   "source": "Reddit r/OMSCS 錄取討論",
-   "id": "31f67e101c48",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admission"
-   ],
-   "relevance": null,
-   "first_seen": "2026-11-10T14:17:35.247552+08:00"
-  },
-  {
    "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",
    "url": "https://omscs.gatech.edu/external-news/researchers-find-architectural-backdoors-ai-models-are-harder-exploit-real-world",
    "published": null,
@@ -978,6 +901,21 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
+   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
+   "published": "2025-02-28T08:00:00+00:00",
+   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
+   "author": null,
+   "source": "Google News",
+   "id": "11f8714f6e18",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
    "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
    "published": "2024-08-25T07:00:00+00:00",
@@ -1008,21 +946,6 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
-   "published": "2017-01-11T08:00:00+00:00",
-   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
-   "author": null,
-   "source": "Google News",
-   "id": "6cccadeeb3ff",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
    "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
    "published": "2023-05-03T07:00:00+00:00",
@@ -1038,13 +961,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
+   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
+   "published": "2017-01-11T08:00:00+00:00",
+   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
    "author": null,
    "source": "Google News",
-   "id": "11f8714f6e18",
+   "id": "6cccadeeb3ff",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

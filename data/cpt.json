@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:57:05.281972+08:00",
+ "updated_at": "2026-12-26T12:55:01.253791+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,6 +58,30 @@
  ],
  "items": [
   {
+   "title": "DHS’s Crackdown on OPT Fraud Will Not Fix the Program’s Biggest Problems - Center for Immigration Studies",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnZqVlpUakxnWVlyd09YOTZFTEl5N3FMQktDaERzQ2lraW1qelA1TVd1R3Q4am9YazMxS1BDc3ZFeG1SOU8tcGl4VGN5cXRLR2RYM09NLWZMaU9HT0llS0F5Q0VxSWlMMjYyS3o2NlhPbThZcXlIc3ZNXzJKcFJYd2Y4UHFua2dfUnQ5N3lNRQ?oc=5",
+   "published": "2026-05-15T07:00:00+00:00",
+   "excerpt": "DHS’s Crackdown on OPT Fraud Will Not Fix the Program’s Biggest Problems Center for Immigration Studies",
+   "author": null,
+   "source": "Google News",
+   "id": "b8782fc5adfe",
+   "policy_signal": true,
+   "relevance": null,
+   "first_seen": "2026-12-26T12:55:01.253791+08:00"
+  },
+  {
+   "title": "US work permit backlog for graduates on student visas rose sixfold in a year, USCIS data show - CASRAI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13WmYxTXNoTTJUeV9PSkFfeHNfbWdzYmFZYkptSG1hQWRFMGlFLVBfbUxKbVVpdTVxc3poek5qOUNNSmtqckJkUnFaVXN0RVN6WlpUZ2gyX1N2bWpVclhQZlEwZmRYRkND?oc=5",
+   "published": "2026-12-24T06:36:22+00:00",
+   "excerpt": "US work permit backlog for graduates on student visas rose sixfold in a year, USCIS data show CASRAI",
+   "author": null,
+   "source": "Google News",
+   "id": "47bd4972ff52",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-26T12:55:01.253791+08:00"
+  },
+  {
    "title": "2027 Flagler County Jail, Bunnell, FL, Oct. 27 – 29, 2026",
    "url": "https://www.ice.gov/node/70881",
    "published": null,
@@ -67,6 +91,8 @@
    "id": "72b2b1cf6032",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-25T12:57:05.281972+08:00"
   },
   {
@@ -79,6 +105,8 @@
    "id": "55ca0da19c4b",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-25T12:57:05.281972+08:00"
   },
   {
@@ -91,6 +119,8 @@
    "id": "0716f07955ec",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-25T12:57:05.281972+08:00"
   },
   {
@@ -188,6 +218,20 @@
    "policy_signal": true,
    "relevance": null,
    "first_seen": "2026-12-22T13:50:10.827616+08:00"
+  },
+  {
+   "title": "DHS's $100k Fee on STEM OPT Would Break High-Skilled Immigration — Institute for Progress - Institute for Progress",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB3TlgyY0FqZ0Y2WGJlZmVIRE1YNkprVmtSd2pXa0s1eG5WenZyR3paaFREcXJPZEstSHVBYVJWUlpMOHM?oc=5",
+   "published": "2026-10-12T07:00:00+00:00",
+   "excerpt": "DHS's $100k Fee on STEM OPT Would Break High-Skilled Immigration — Institute for Progress Institute for Progress",
+   "author": null,
+   "source": "Google News",
+   "id": "849eef5d633a",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-21T12:25:07.316535+08:00"
   },
   {
    "title": "2027 Collier County Naples Jail Center, Naples, FL, Oct. 27, 2026",
@@ -313,18 +357,6 @@
    "relevance": null,
    "summary": null,
    "tags": null,
-   "first_seen": "2026-12-21T12:25:07.316535+08:00"
-  },
-  {
-   "title": "DHS’s $100k Fee on STEM OPT Would Break High-Skilled Immigration - Institute for Progress",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB3TlgyY0FqZ0Y2WGJlZmVIRE1YNkprVmtSd2pXa0s1eG5WenZyR3paaFREcXJPZEstSHVBYVJWUlpMOHM?oc=5",
-   "published": "2026-10-12T07:00:00+00:00",
-   "excerpt": "DHS’s $100k Fee on STEM OPT Would Break High-Skilled Immigration Institute for Progress",
-   "author": null,
-   "source": "Google News",
-   "id": "849eef5d633a",
-   "policy_signal": false,
-   "relevance": null,
    "first_seen": "2026-12-21T12:25:07.316535+08:00"
   },
   {
@@ -618,13 +650,13 @@
    "first_seen": "2026-12-17T12:56:57.934409+08:00"
   },
   {
-   "title": "International students’ US internships at risk? Trump tightens rules, warns universities about violations | Hindustan Times - Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRFhCaUptLVJweDBwWGg2d1NtT0JlQXlqWUE1ZkNJOS1tcXk3bzJLNHdCSFNlTl9UUDJCNEd5dEhGVXh6a2phUzdrUUltcGJEQlQ0UVJobGMyVUFYWW93SHZVR1NrUG5qVmNjMnFaTnZjT1EwT1hYRUdFbTlBZUthaVhtbm45SFlmWXdWa0VNQWM5WU5fSXpqaGNhWlR6UGQ4NkdOM1QwRmh3X1ZVSkxQd2F2d0dNOGlIZmsyOVdqRTdJLW9jZ0o3UTlaaTIzV1Q5OFZKRTVNT0lZU3k1RTlwX0NCRk1WcmJBMDNIMUQwY9IB9AFBVV95cUxQdmJaSVVrS01aanliYVo0WGQ1WHQxRUJJZGdWbTVXaWo2RUlWQ1FJMTlLb2JMSlJsaFNvNXd1MlhsYVgzeXdBVEJFRlpKMlhMUDJxMlVLQkdlV0lrTjdnbjJUOFY2d0tGa0p1Ym9TTWpYNnBvNzM4NDg3NHBZelczNTZja2phcXZPQ21yQ25RUFFVS1pVVTVYb1oyV1BQUW05U09oRk9yc2Jqdm5NR2RZdUFsS3VlV1h6MjUtXzNPRk9MTWRQNDVkR2dyamNRck5ycnZfTG9rckF1ODE4X2JDYmlzWmtWbW5RS2RVRHo4VHBIT3Vu?oc=5",
-   "published": "2026-08-30T07:00:00+00:00",
-   "excerpt": "International students’ US internships at risk? Trump tightens rules, warns universities about violations | Hindustan Times Hindustan Times",
+   "title": "Trump’s CPT crackdown: What it means for international and indian students - Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2YtMnE4T2ZHQzA3RHkyQlBLV1pORW5tMXFkZmZyaERCRXdEYk1kNExhTzFxR0pqcF9ZZkRadkk3Z1lrd3NaYUcwRGxNOGlNREJtWktBemljNGlTZWhFeTQyTzQ2TFRxVTFtM1lHZjFWLUFab2duRnRTenRqZkVObEJjV2N1YnJkeUFuenZzYmx5ZV9vZDVtM0N3MU5aTHpIZUZuMFJSOGZ1c0xVeWFVU0h3Z1FpS3UwQ2xGcdIBwgFBVV95cUxQX1p0LXdDSi1hOEFSUFBKTFoySnZ0QTI5Z3VsZHgyQzV0VWJ6ZVdRWjcxNm4yZ0ZSUW9rajhkSkRnbk1IQ1ZGQjc2N0dsMnFDdnF6Wk5HVkp0Tlc5WWg4X2ZwWEZwVThpd3dfYnpOSmw3enlGOXZpcGJUN0UxaXB1ejV2dk5tNVNGbXpFOGRHSXNhbktCWExkZFQ2Y1lKWmY4OXFhNGRJdHFqN1VuSG00dDUwSjF2YVBta1d4RFJzWHBWdw?oc=5",
+   "published": "2026-08-30T07:11:36+00:00",
+   "excerpt": "Trump’s CPT crackdown: What it means for international and indian students Bhaskar English",
    "author": null,
    "source": "Google News",
-   "id": "137b7843e98d",
+   "id": "3d00a16bab90",
    "policy_signal": true,
    "relevance": null,
    "summary": null,
@@ -632,13 +664,13 @@
    "first_seen": "2026-12-16T19:15:02.876554+08:00"
   },
   {
-   "title": "Indian students on CPT now at risk of losing status over school’s mistake – Attorney explains SEVP crackdown - The Financial Express",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeWtIdXRUUXpFa2xqWUNqVWdtZzB0ODJTcnB3YnpSLWdiM1ptTzdTZ1hGTkswNG5DT25LMlN1ZVpXclRxNkNZUGVlYXI3dm5CbDZqbldsNDNVb3NEcVBKSXJqSW5qeWY4SllXc0V2NHB2eTduU3BpRXc3WXpKS0EtVGZGWVBhVmxLcHNkTlBCQ3Z3T3RPSmRDQVMyUnduWXZmTy1nYm9aaUFpZHFTV0Y4ZDNUc3h4bDFqb3JJczQzc3kyd0dJMlpOcE5tdlRrX2tOWTA1UF9fRnp2OXVyYTQ0S1c3VTVHTW5XSHJrSC1QcmbSAfcBQVVfeXFMT3FuQUYyWnhRVXdyeFVKUWliOHlDQXo4Z05fb1pLM3ZtUTExYnU3b291eW9vdUx0dUltQWtJcGcweEhIYzlFUzZlbXdZTTd5V2l5R2RyZjUwZm9wN3N2Q0ROVXEydkg4enNEVk1fNXVjY3lqMm1yX1U3WDFWdjVJNXpSWHFmandKUV8wc1lWZks5R28yR3RxOXoyNThZX2FJb2FMdVNDUm5hT1pMbkZ0WkJWejJzU1hzcjI4bnZ3emxvWG9LeTc4NWRXNmlWcnowZ3J1Snotc2ZKdmx3RzJRT1RaWmFpY1ZkWUVSc0ZycWN0VXExMmQ0OA?oc=5",
-   "published": "2026-08-20T07:00:00+00:00",
-   "excerpt": "Indian students on CPT now at risk of losing status over school’s mistake – Attorney explains SEVP crackdown The Financial Express",
+   "title": "International students’ US internships at risk? Trump tightens rules, warns universities about violations | Hindustan Times - Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRFhCaUptLVJweDBwWGg2d1NtT0JlQXlqWUE1ZkNJOS1tcXk3bzJLNHdCSFNlTl9UUDJCNEd5dEhGVXh6a2phUzdrUUltcGJEQlQ0UVJobGMyVUFYWW93SHZVR1NrUG5qVmNjMnFaTnZjT1EwT1hYRUdFbTlBZUthaVhtbm45SFlmWXdWa0VNQWM5WU5fSXpqaGNhWlR6UGQ4NkdOM1QwRmh3X1ZVSkxQd2F2d0dNOGlIZmsyOVdqRTdJLW9jZ0o3UTlaaTIzV1Q5OFZKRTVNT0lZU3k1RTlwX0NCRk1WcmJBMDNIMUQwY9IB9AFBVV95cUxQdmJaSVVrS01aanliYVo0WGQ1WHQxRUJJZGdWbTVXaWo2RUlWQ1FJMTlLb2JMSlJsaFNvNXd1MlhsYVgzeXdBVEJFRlpKMlhMUDJxMlVLQkdlV0lrTjdnbjJUOFY2d0tGa0p1Ym9TTWpYNnBvNzM4NDg3NHBZelczNTZja2phcXZPQ21yQ25RUFFVS1pVVTVYb1oyV1BQUW05U09oRk9yc2Jqdm5NR2RZdUFsS3VlV1h6MjUtXzNPRk9MTWRQNDVkR2dyamNRck5ycnZfTG9rckF1ODE4X2JDYmlzWmtWbW5RS2RVRHo4VHBIT3Vu?oc=5",
+   "published": "2026-08-30T07:00:00+00:00",
+   "excerpt": "International students’ US internships at risk? Trump tightens rules, warns universities about violations | Hindustan Times Hindustan Times",
    "author": null,
    "source": "Google News",
-   "id": "857a0c58ec57",
+   "id": "137b7843e98d",
    "policy_signal": true,
    "relevance": null,
    "summary": null,
@@ -660,13 +692,13 @@
    "first_seen": "2026-12-16T19:15:02.876554+08:00"
   },
   {
-   "title": "Trump’s CPT crackdown: What it means for international and indian students - Bhaskar English",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2YtMnE4T2ZHQzA3RHkyQlBLV1pORW5tMXFkZmZyaERCRXdEYk1kNExhTzFxR0pqcF9ZZkRadkk3Z1lrd3NaYUcwRGxNOGlNREJtWktBemljNGlTZWhFeTQyTzQ2TFRxVTFtM1lHZjFWLUFab2duRnRTenRqZkVObEJjV2N1YnJkeUFuenZzYmx5ZV9vZDVtM0N3MU5aTHpIZUZuMFJSOGZ1c0xVeWFVU0h3Z1FpS3UwQ2xGcdIBwgFBVV95cUxQX1p0LXdDSi1hOEFSUFBKTFoySnZ0QTI5Z3VsZHgyQzV0VWJ6ZVdRWjcxNm4yZ0ZSUW9rajhkSkRnbk1IQ1ZGQjc2N0dsMnFDdnF6Wk5HVkp0Tlc5WWg4X2ZwWEZwVThpd3dfYnpOSmw3enlGOXZpcGJUN0UxaXB1ejV2dk5tNVNGbXpFOGRHSXNhbktCWExkZFQ2Y1lKWmY4OXFhNGRJdHFqN1VuSG00dDUwSjF2YVBta1d4RFJzWHBWdw?oc=5",
-   "published": "2026-08-30T07:11:36+00:00",
-   "excerpt": "Trump’s CPT crackdown: What it means for international and indian students Bhaskar English",
+   "title": "Indian students on CPT now at risk of losing status over school’s mistake – Attorney explains SEVP crackdown - The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeWtIdXRUUXpFa2xqWUNqVWdtZzB0ODJTcnB3YnpSLWdiM1ptTzdTZ1hGTkswNG5DT25LMlN1ZVpXclRxNkNZUGVlYXI3dm5CbDZqbldsNDNVb3NEcVBKSXJqSW5qeWY4SllXc0V2NHB2eTduU3BpRXc3WXpKS0EtVGZGWVBhVmxLcHNkTlBCQ3Z3T3RPSmRDQVMyUnduWXZmTy1nYm9aaUFpZHFTV0Y4ZDNUc3h4bDFqb3JJczQzc3kyd0dJMlpOcE5tdlRrX2tOWTA1UF9fRnp2OXVyYTQ0S1c3VTVHTW5XSHJrSC1QcmbSAfcBQVVfeXFMT3FuQUYyWnhRVXdyeFVKUWliOHlDQXo4Z05fb1pLM3ZtUTExYnU3b291eW9vdUx0dUltQWtJcGcweEhIYzlFUzZlbXdZTTd5V2l5R2RyZjUwZm9wN3N2Q0ROVXEydkg4enNEVk1fNXVjY3lqMm1yX1U3WDFWdjVJNXpSWHFmandKUV8wc1lWZks5R28yR3RxOXoyNThZX2FJb2FMdVNDUm5hT1pMbkZ0WkJWejJzU1hzcjI4bnZ3emxvWG9LeTc4NWRXNmlWcnowZ3J1Snotc2ZKdmx3RzJRT1RaWmFpY1ZkWUVSc0ZycWN0VXExMmQ0OA?oc=5",
+   "published": "2026-08-20T07:00:00+00:00",
+   "excerpt": "Indian students on CPT now at risk of losing status over school’s mistake – Attorney explains SEVP crackdown The Financial Express",
    "author": null,
    "source": "Google News",
-   "id": "3d00a16bab90",
+   "id": "857a0c58ec57",
    "policy_signal": true,
    "relevance": null,
    "summary": null,
@@ -4894,70 +4926,6 @@
    "first_seen": "2026-11-11T13:04:21.119443+08:00"
   },
   {
-   "title": "OPT and STEM OPT for International Graduate Researchers: 2026 Rule Changes Explained - CASRAI",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xZ2JQUG11MGJxbVJUNVZVVUJmZW1BRmMyVnZUcURaTi1Cd3VQMERoR3Rnc3NXYlJ1ODNaQUQ4R3ZFRFJuOFd1b3hYT0JMUE8xWWlFRnFHYkxXbjBsb0kyQlhENnFkaUp0emJfVVQ4UmhKaHlxYklVTWY1UGp6UQ?oc=5",
-   "published": "2026-07-23T07:00:00+00:00",
-   "excerpt": "OPT and STEM OPT for International Graduate Researchers: 2026 Rule Changes Explained CASRAI",
-   "author": null,
-   "source": "Google News",
-   "id": "dd1373e643b6",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:18:11.459947+08:00"
-  },
-  {
-   "title": "‘I feel like I’m stranded’ — KC university’s paperwork error leaves international students scrambling - Johnson County Post",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaYVZkUFc2ZnZQVkE4UFJBSFVWYTMyd3dYUVNGZEVqUEtwMkNUSVUtMmsxQ0JCUXNoVnlsOENMUFkydUZFWGFzalNZS0FmWGhiZ2FSMnEzclF4b0JtZlFTazBUQmxWSTJXQzhYNXZiRURBZDFv?oc=5",
-   "published": "2026-11-09T17:45:38+00:00",
-   "excerpt": "‘I feel like I’m stranded’ — KC university’s paperwork error leaves international students scrambling Johnson County Post",
-   "author": null,
-   "source": "Google News",
-   "id": "d1c196108d97",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-10T14:18:11.459947+08:00"
-  },
-  {
-   "title": "Marriage-Based Green Card: Do We Need a Joint Sponsor? Also Will Pending Traffic Ticket Affect 485",
-   "url": "https://www.reddit.com/r/immigration/comments/1xs99mb/marriagebased_green_card_do_we_need_a_joint/",
-   "published": "2026-11-10T00:53:24+00:00",
-   "excerpt": "My husband (USC) and I got married on 10/10/2026 after being together for almost 9 years. We submitted our 1-130 today, and I'm working on my 1-485. My husband hasn't worked since an injury in 2021 and received disability payments until 2022. I've been working since 2018, from F-1 OPT to H-1B, and was making over 4 times the poverty guideline. I currently have 36 out of 40 Social Security work credits. His parents are reluctant to be joint sponsors, but my husband has over $200k from a personal injury lawsuit settlement. Would that be enough to avoid needing a joint sponsor? Can we also use my income? And would getting to 40 work credits exempt me from 1-864? Another question: I got a speedi",
-   "author": "/u/DifficultBell7908",
-   "source": "Reddit r/immigration CPT",
-   "id": "7f2ff5fed1b5",
-   "policy_signal": true,
-   "relevance": null,
-   "first_seen": "2026-11-10T14:18:11.459947+08:00"
-  },
-  {
-   "title": "US Reentry after Canadian Visitor Visa refusal",
-   "url": "https://www.reddit.com/r/immigration/comments/1xs27e8/us_reentry_after_canadian_visitor_visa_refusal/",
-   "published": "2026-11-09T20:06:50+00:00",
-   "excerpt": "Hi All, I’m an Indian citizen currently working in the US on STEM OPT. My F-1 visa expires at the end of December 2026, and my EAD is valid until July 2027. My Canadian visitor visa was refused earlier this year under IRPR 179(b), citing my immigration status and purpose of visit, with no allegations of fraud or misrepresentation. I’m planning to visit India during the last two weeks of November and return with all valid STEM OPT documents. Has anyone reentered the US on F-1/STEM OPT after a Canadian or another country’s visa refusal? Would this be an issue during reentry? Thanks! submitted by /u/viggysk97 [link] [留言]",
-   "author": "/u/viggysk97",
-   "source": "Reddit r/immigration CPT",
-   "id": "8424ec76d2f7",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-11-10T14:18:11.459947+08:00"
-  },
-  {
-   "title": "H-1B selected, laid off before approval. Can I save my lottery selection without losing STEM OPT?",
-   "url": "https://www.reddit.com/r/immigration/comments/1xrzp9o/h1b_selected_laid_off_before_approval_can_i_save/",
-   "published": "2026-11-09T18:35:03+00:00",
-   "excerpt": "My H-1B petition was filed in June 2026 with Change of Status (COS), and it's still pending. I was laid off in August before approval, but my previous employer hasn't withdrawn the petition. I'm currently on STEM OPT (valid until 2028) and have a new offer from an employer willing to sponsor. I have only one lottery attempt left and really don't want to lose this year's selection. What are my options? Withdraw the petition and try the lottery again next year? Ask my previous employer to switch from COS to consular processing to protect my STEM OPT? If approved, could my new employer file a cap-exempt H-1B without me needing to travel for visa stamping first? Let the petition get approved wit",
-   "author": "/u/Living_Valuable_3237",
-   "source": "Reddit r/immigration CPT",
-   "id": "ee2148e13f02",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-11-10T14:18:11.459947+08:00"
-  },
-  {
    "title": "Recent Videos",
    "url": "https://www.ice.gov/newsroom-youtube-videos/recent-videos",
    "published": null,
@@ -5096,20 +5064,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-06T13:31:02.130240+08:00"
-  },
-  {
-   "title": "Why is Trump cracking down on foreign student internships? - The Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjd2NVcxcFpBUHhaUjEzNWVrd1RqLVdDQko1cWNTRkFJQ2Q2azgwVGlXNG91Mm5yMkYtUkNKc016QmZ6R1VYQl9sTjFaWWtQUlRQM21jWnFPZ2ZPTVpKaUthNU12LS1ZLW5FNHhCM0Y3eERJcnNfU3p1Z0RiMEIzYjA5RDdLem9LdnZaUUI4UEFPV2pWcVhCdjNLQUF6bXp4TkVXeUZrUTNIcGFrd0VMRTdJdWJYeEZaNTNCY3NicnZUTlJydDNGbW9VQTVJUzgxbEJnZtIB2wFBVV95cUxQRlF2eUlWZ293UC1VU3ZKdktoZTJEZDVaa0pCYUU5SmhMN2Rzc01nYVprRVgwS2FOQXlVeWQ4T3hBWnVBT1NKalpwN0V5WnduQjhqcUdQMzZBX2NlWS1yVTJTMmhYZEpSQ2JHZjdXcFlKSC1SX2ZNMjBqbTl2QlJqaHVFZ0sxaWpoUG1iZGFEVEd5NUtzci0wTGxoU3h5SlpJZVhWU3RGTHNxYXoxT3NZVXFfNnUyci1zUjB1X2NlNlRyVHlCVTdPNkNtWFczR25SRmFrS0pZcFJVaGs?oc=5",
-   "published": "2026-08-29T07:00:00+00:00",
-   "excerpt": "Why is Trump cracking down on foreign student internships? The Indian Express",
-   "author": null,
-   "source": "Google News",
-   "id": "2aae8994aaf8",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-03T13:41:37.892728+08:00"
   },
   {
    "title": "US universities pausing CPT program after new ICE memo: Indian students in a fix - The Times of India",

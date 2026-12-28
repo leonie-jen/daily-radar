@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:42:02.749878+08:00",
+ "updated_at": "2026-12-28T13:06:07.599011+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "note": ""
   },
   {
@@ -712,65 +712,6 @@
    "first_seen": "2026-11-12T14:05:38.790931+08:00"
   },
   {
-   "title": "New Benchmark Tests AI Memory for Household Robots",
-   "url": "https://omscs.gatech.edu/external-news/new-benchmark-tests-ai-memory-household-robots",
-   "published": null,
-   "excerpt": "",
-   "source": "OMSCS 官方公告",
-   "id": "cb2554d8ca79",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
-   "title": "CSE 6220: When the lecture itself becomes the distraction",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xt66y5/cse_6220_when_the_lecture_itself_becomes_the/",
-   "published": "2026-11-11T02:35:23+00:00",
-   "excerpt": "I'm finding the CSE 6220 lecture videos increasingly frustrating, and not because of the difficulty of the material. The lectures are packed with jokes, sound effects, cartoons, and running gags. The topology section, for example, interrupts a discussion of network structures to show a picture of a bull because \"Taurus\" sounds like \"torus.\" The problem isn't that the jokes are bad. It's that they're constant, and they're delivered with the same pacing, emphasis, and dramatic pauses as the actual instruction. Important concepts and throwaway gags receive essentially equal billing. As a student, you're left constantly sorting through the presentation to determine what's worth paying attention ",
-   "author": "/u/insideoutdune",
-   "source": "Reddit r/OMSCS",
-   "id": "cc7dba66bcab",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
-   "title": "Should I step away from the SWE Industry to Electronics?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xrrtlq/should_i_step_away_from_the_swe_industry_to/",
-   "published": "2026-11-09T13:36:05+00:00",
-   "excerpt": "I've worked as a SWE for the past 4 years and I'm 25 now. I am about to graduate soon from OMSCS with an ML Specialization and recently got laid off. I had to switch to 2 jobs in a span of 15 months and don't like how unstable this industry is. I was able to do some security research with a Prof through 8903 and did Security courses as well to gain some more breadth and decent security experience from my job. I have a decent profile, get reachouts from recruiters at good startups and big tech companies. I'm basically a good combination of SWE, Security and Electronics. I have an undergrad in Electronics engineering and I'm thinking of switching to a hardware role. I'm not sure how but I'm th",
-   "author": "/u/SnooSongs2979",
-   "source": "Reddit r/OMSCS",
-   "id": "2d36efb51d4c",
-   "admission_signal": true,
-   "keyword_hits": [
-    "profile"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
-   "title": "Additional Graduation Tickets",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xpjjsh/additional_graduation_tickets/",
-   "published": "2026-11-06T18:01:15+00:00",
-   "excerpt": "Are we given an opportunity to get additional graduation tickets, or is it capped at the 4 guests? Can you receive tickets from other students if its capped at 4? submitted by /u/NerdBanger [link] [留言]",
-   "author": "/u/NerdBanger",
-   "source": "Reddit r/OMSCS",
-   "id": "c75c9f3abeac",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
    "title": "A Mathematician's Square Wheel Bike",
    "url": "https://www.macalester.edu/mscs/multimedia/squarewheeledbike/squarewheelbike/",
    "published": "2026-11-10T16:22:13Z",
@@ -888,21 +829,6 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
-   "author": null,
-   "source": "Google News",
-   "id": "11f8714f6e18",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
    "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
    "published": "2023-05-03T07:00:00+00:00",
@@ -910,21 +836,6 @@
    "author": null,
    "source": "Google News",
    "id": "54defa3e479c",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
-   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
-   "published": "2024-08-25T07:00:00+00:00",
-   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
-   "author": null,
-   "source": "Google News",
-   "id": "0236a502b4bf",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -948,6 +859,21 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
+   "title": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHJzaTBlUVUzSkJOX1h0amdBdHhaOFdvOVVPVU9OZHlIcXlNOHFoNDY0Y09TOEdZZ1JBMm5xZFFNeXNVN0hEbFJkQzJBYm9qaWFvWXF6Y0wwVi0yZzhSRDJRQkxZVGg4UTVLNlZ2QktUZUI1ODZWbWVjOGZWLW5LYUM1Wml6YmE2NTl0c19TSU9QS0tqb2Frem81eXNoaWtFR3U0QXQwQXVzLWMxX2NmSjZCdVBmRDlmMHprZw?oc=5",
+   "published": "2024-08-25T07:00:00+00:00",
+   "excerpt": "OMSCS (CS 7632) Game AI: My Engineering Milestone in the World of Gaming DataDrivenInvestor",
+   "author": null,
+   "source": "Google News",
+   "id": "0236a502b4bf",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
    "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
    "published": "2017-01-11T08:00:00+00:00",
@@ -955,6 +881,21 @@
    "author": null,
    "source": "Google News",
    "id": "6cccadeeb3ff",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-09-05T21:07:52.468042+08:00"
+  },
+  {
+   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
+   "published": "2025-02-28T08:00:00+00:00",
+   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
+   "author": null,
+   "source": "Google News",
+   "id": "11f8714f6e18",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

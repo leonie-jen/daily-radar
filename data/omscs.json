@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:06:07.599011+08:00",
+ "updated_at": "2026-12-29T14:12:38.941915+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -605,83 +605,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
-   "title": "CS 7641 (ML) Syllabus has been updated for Spring 2027",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xvjk1g/cs_7641_ml_syllabus_has_been_updated_for_spring/",
-   "published": "2026-11-13T20:59:07+00:00",
-   "excerpt": "Overall, the biggest changes in the patch notes include removing RL and OL from the course, and focusing more on an individual/team project throughout the semester. Much more in depth on covering SL and UL, and it seems like projects are MUCH more structured (with provided templates!) Grades are now based on quizzes (15%), midterm (10%), individual (35%), and team (40%) projects. I'm taking this next semester, probably. Thoughts? submitted by /u/zehooves [link] [留言]",
-   "author": "/u/zehooves",
-   "source": "Reddit r/OMSCS",
-   "id": "80de52477621",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-14T13:18:50.583516+08:00"
-  },
-  {
-   "title": "Waitlisted CS6300, Needed for Graduation",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xvkffv/waitlisted_cs6300_needed_for_graduation/",
-   "published": "2026-11-13T21:33:30+00:00",
-   "excerpt": "Due to a massive brain fart on my end, along with some personal circumstances (that don't excuse said brain fart) I totally forgot registering for classes when my time ticket opened a week ago. Now I'm waitlisted on CS6300 (#234 on the list), and it's the last class I need to graduate this Spring (AI specialization, already applied for graduation and submitted the POS form). Was anyone else in a similar situation and ended up getting in, whether through the regular waitlist or getting priority due to graduation? Already emailed my advisor but wanted to see if there were others in my shoes while I wait to hear back. submitted by /u/titan_of_saturn [link] [留言]",
-   "author": "/u/titan_of_saturn",
-   "source": "Reddit r/OMSCS",
-   "id": "77b8abf1cc8f",
-   "admission_signal": true,
-   "keyword_hits": [
-    "waitlist"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-14T13:18:50.583516+08:00"
-  },
-  {
-   "title": "Quick question about NLP waitlist",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xvpf56/quick_question_about_nlp_waitlist/",
-   "published": "2026-11-14T01:13:10+00:00",
-   "excerpt": "I joined the NLP course waitlist today but did not see my position number on the list from the registration detail. Is that normal, or the number would be shown after a few days? submitted by /u/Main-Garlic6978 [link] [留言]",
-   "author": "/u/Main-Garlic6978",
-   "source": "Reddit r/OMSCS",
-   "id": "c1b262b7d642",
-   "admission_signal": true,
-   "keyword_hits": [
-    "waitlist"
-   ],
-   "relevance": null,
-   "first_seen": "2026-11-14T13:18:50.583516+08:00"
-  },
-  {
-   "title": "Historical waitlist data for Computer Law",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xuulwm/historical_waitlist_data_for_computer_law/",
-   "published": "2026-11-13T01:19:45+00:00",
-   "excerpt": "Hello! I’m waitlisted for Computer Law next semester and am wondering if there’s any historical data on waitlist movement? Currently sitting at position 8. I know it’s a high-demand class. submitted by /u/cs_guy_throwaway [link] [留言]",
-   "author": "/u/cs_guy_throwaway",
-   "source": "Reddit r/OMSCS",
-   "id": "9ecf081e3965",
-   "admission_signal": true,
-   "keyword_hits": [
-    "waitlist"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-13T13:29:17.024886+08:00"
-  },
-  {
-   "title": "Should I go for OSI resolution or just take the L?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xulizw/should_i_go_for_osi_resolution_or_just_take_the_l/",
-   "published": "2026-11-12T19:04:27+00:00",
-   "excerpt": "To start, I did not cheat and I know this for certain. Secondly, I know I'm dumb for somehow thinking that this was allowed and also doing it but the alternatives weren't working. I was taking a test and I used a different device to look at the authorized resources because the device I was using to take the test is my only computer with a camera and also is about 2947387439 years old so running anything more than chrome and honorlock is enough to drain the battery even when it's plugged in. It's also generally a piece of shit but I digress. I got flagged, I'm considering either taking the L and probably passing anyway if I do really well on everything else or trying to get OSI to understand ",
-   "author": "/u/PlusRepair1195",
-   "source": "Reddit r/OMSCS",
-   "id": "042600088da9",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "first_seen": "2026-11-13T13:29:17.024886+08:00"
   },
   {
    "title": "OMSCS Represented at ACM CCS Conference",

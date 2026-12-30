@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:12:38.941915+08:00",
+ "updated_at": "2026-12-30T13:19:07.519035+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -22,7 +22,7 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "note": ""
   },
   {
@@ -51,6 +51,18 @@
   }
  ],
  "items": [
+  {
+   "title": "The Hammer That Buzzes",
+   "url": "https://www.omics.dev/en/posts/buzzing_hammer/",
+   "published": "2026-12-29T13:12:33Z",
+   "excerpt": "",
+   "source": "Hacker News",
+   "id": "738f565c271e",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-30T13:19:07.519035+08:00"
+  },
   {
    "title": "Research challenges assumptions about online education success - Phys.org",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qOTlFQTV2S0hYQzJ3X0ZpMkx2UjdNTXpEZngzbFZlbGNac25MWW9lcTlDN3RDaHZoUmlfUklSSWVON3VIVVdYcGhDQTNHdUliSXRrQW9JN3ZtamJYMDZISjlFc3FxZFJua0ZMMU53?oc=5",
@@ -105,6 +117,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-23T13:02:43.765306+08:00"
   },
   {
@@ -514,99 +528,6 @@
    "first_seen": "2026-11-15T13:14:31.450539+08:00"
   },
   {
-   "title": "I might have to pass up on a life-changing opportunity",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xw313l/i_might_have_to_pass_up_on_a_lifechanging/",
-   "published": "2026-11-14T13:57:48+00:00",
-   "excerpt": "My paper was unexpectedly accepted at a major conference recently. Completely didn't plan for this to happen, never bothered to look for funding to attend. My undergrad was in a completely different field and I have zero academic experience in CS (I start OMSCS in Spring). Going to the conference is mandatory to be published but as a broke ass student going directly from undergrad to OMSCS, I don't have the means to self-fund. Does anyone know if OMSCS is able to fund students prior to them starting their first semester? The conference application early-bird ends before 2027 starts. submitted by /u/Plus_Deal33 [link] [留言]",
-   "author": "/u/Plus_Deal33",
-   "source": "Reddit r/OMSCS",
-   "id": "63e45ce20d98",
-   "admission_signal": true,
-   "keyword_hits": [
-    "accepted",
-    "application"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
-   "title": "Can anyone tell me where can I buy this awesome keychain?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xwkyse/can_anyone_tell_me_where_can_i_buy_this_awesome/",
-   "published": "2026-11-15T03:14:53+00:00",
-   "excerpt": "I love how vintage it looks! submitted by /u/FeelingNeither8270 [link] [留言]",
-   "author": "/u/FeelingNeither8270",
-   "source": "Reddit r/OMSCS",
-   "id": "fa52a60d81bf",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
-   "title": "Dr. Joyner Announces POST-OMSCS Graduate Credential Options!",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xvu5zw/dr_joyner_announces_postomscs_graduate_credential/",
-   "published": "2026-11-14T05:21:02+00:00",
-   "excerpt": "Below is an email from the god himself. Hey everyone! In the next few weeks, we hope to announce something that is specifically targeted at alumni. To participate, you'll need to return as a non-degree seeking student, though, and the deadline to apply for that to register during Phase II registration for Spring 2027 is December 1 . So, I wanted to go ahead and give y'all a preview of it in case you want to return and participate. We plan to soon create a new type of credential, specifically available to Georgia Tech MSCS graduates. The credential itself will be co-offered between the College of Computing and the College of Lifetime Learning as a non-credit credential awarded for completing ",
-   "author": "/u/GeorgePBurdell1927",
-   "source": "Reddit r/OMSCS",
-   "id": "c6047a2b923c",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
-   "title": "Any reviews about the conference?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xwci9q/any_reviews_about_the_conference/",
-   "published": "2026-11-14T20:31:18+00:00",
-   "excerpt": "Wondering what the goal of the omscs conference is? Is it more of a networking event? I was checking previous years's programs, and it didn't seem to be focused on technical presentations, mostly about mooc's, ed tech, etc? When does it make sense to attend in person or online? Please share any experience/reviews! submitted by /u/ShoePillow [link] [留言]",
-   "author": "/u/ShoePillow",
-   "source": "Reddit r/OMSCS",
-   "id": "d7bffa6493a7",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
-   "title": "Does Introduction to Quantum Computing cover mathematical derivations of quantum algorithms?",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xwk1io/does_introduction_to_quantum_computing_cover/",
-   "published": "2026-11-15T02:26:52+00:00",
-   "excerpt": "I'm planning to take CS 7400: Introduction to Quantum Computing in Spring 2027. I noticed that the syllabus covers Grover's algorithm, Shor's algorithm, the Quantum Fourier Transform (QFT), Simon's algorithm, and other quantum algorithms. I looked at some of the course videos through my EdStem account, and the course seems quite basic. For those who have completed the course, I wanted to ask whether the lectures explain the mathematical derivations and proofs behind these algorithms step by step? I'd appreciate any insights from students who have taken the course. Thanks! P.S: I previously enrolled in a 36-hour quantum computing certification program organized by a prestigious university and",
-   "author": "/u/dothisnightwing",
-   "source": "Reddit r/OMSCS",
-   "id": "dc7743d7766b",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
-   "title": "Help finding my time ticket, Oscar down",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xwazww/help_finding_my_time_ticket_oscar_down/",
-   "published": "2026-11-14T19:27:14+00:00",
-   "excerpt": "Didn't realize how late it has gotten, been really busy this semester. Any way I can find what my ticket is with Oscar on maintenance this weekend? submitted by /u/JohnBGaming [link] [留言]",
-   "author": "/u/JohnBGaming",
-   "source": "Reddit r/OMSCS",
-   "id": "9563ed6866b4",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:14:31.450539+08:00"
-  },
-  {
    "title": "OMSCS Represented at ACM CCS Conference",
    "url": "https://omscs.gatech.edu/external-news/omscs-represented-acm-ccs-conference",
    "published": null,
@@ -633,20 +554,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
-   "title": "A Mathematician's Square Wheel Bike",
-   "url": "https://www.macalester.edu/mscs/multimedia/squarewheeledbike/squarewheelbike/",
-   "published": "2026-11-10T16:22:13Z",
-   "excerpt": "",
-   "source": "Hacker News",
-   "id": "887de58461f4",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-11T13:03:38.687613+08:00"
   },
   {
    "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",
@@ -752,13 +659,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
-   "published": "2023-05-03T07:00:00+00:00",
-   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
+   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
+   "published": "2025-02-28T08:00:00+00:00",
+   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
    "author": null,
    "source": "Google News",
-   "id": "54defa3e479c",
+   "id": "11f8714f6e18",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -767,13 +674,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
-   "published": "2022-05-07T07:00:00+00:00",
-   "excerpt": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging Nature",
+   "title": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal - DataDrivenInvestor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGxaNnF2LVVuSTY0Nk1KWmJ6NFZmMDRZTkJlRjVjRDFVTGFXS1Z5c202NUE3eWFEaGtWdVVEQjd6dWF6SzdCRXptNDhxRXdDOUcydEhjbURrSFlEb1VZdnpudG1qN2pDWlduNU85cnVWUmEwYmZUeDh6dUxXYTJVSGptZXJfc3VmNndZbGYzWTI0dHdjVi1ldmhHMDZLdEg3ZmJDaE1oM1Z5aVlXVEdqbmxEeUVSQmpfbUE3MTJB?oc=5",
+   "published": "2023-05-03T07:00:00+00:00",
+   "excerpt": "OMSCS (CS7646): Machine Learning for Trading (ML4T) — Review by Shaurya Uppal DataDrivenInvestor",
    "author": null,
    "source": "Google News",
-   "id": "29987ae51976",
+   "id": "54defa3e479c",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -797,13 +704,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
-   "published": "2017-01-11T08:00:00+00:00",
-   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
+   "title": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging - Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12OTBfR2l4QjFkQWNpR1dHMDAwQjBURkc3MkxXY3JJVmt3Z21qWDB4a19kUWwxQS1OT2ZjVmhBS3N0SnRVM0Y0R3RaQnZuZk01SkdmNlZ2SlNGTXYzMFVj?oc=5",
+   "published": "2022-05-07T07:00:00+00:00",
+   "excerpt": "Loss of KDM4B impairs osteogenic differentiation of OMSCs and promotes oral bone aging Nature",
    "author": null,
    "source": "Google News",
-   "id": "6cccadeeb3ff",
+   "id": "29987ae51976",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
@@ -812,13 +719,13 @@
    "first_seen": "2026-09-05T21:07:52.468042+08:00"
   },
   {
-   "title": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology - Georgia Institute of Technology",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zUTRQUEFhTTlvblZndVc1OTBoMExjMm93Vms0aDYzUEp2eVpnNlZzRlZPajA2OTIxT3J4aFluVGU4dDNWczZQRFJqeXdQSDM0SVVDVE1KZlFWbGhpdVFGaXJPVC1ZbzJiRHg3UHFWRXRaTEhENXJ1RQ?oc=5",
-   "published": "2025-02-28T08:00:00+00:00",
-   "excerpt": "From Refineries to OMSCS: One Yellow Jacket’s Path From a Texas Oil Town to Educational Technology Georgia Institute of Technology",
+   "title": "Georgia Tech launches second low-cost online master's degree program - Inside Higher Ed",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg5WE0weGxEN2doN1o5SEhkeENTSzVzVDVhNlVKRmZVbktBWTZXd2hXaUFUeGhhSTdpQmJYMzlHXzFzMWROVHVJOGh4OEdDY3hwNWFTYVpvZHllbmlmWmJFck1lMGE3VVdaQlFnZnNEQjdZdHYyR0xGTEdxUVZFbGtOTkl6dm5nQ0dDLUN0UnJ1LUNJcWZSLS00c1M4cXJCNFRUaGphaU13Wmd4VnI1bWl2aHg?oc=5",
+   "published": "2017-01-11T08:00:00+00:00",
+   "excerpt": "Georgia Tech launches second low-cost online master's degree program Inside Higher Ed",
    "author": null,
    "source": "Google News",
-   "id": "11f8714f6e18",
+   "id": "6cccadeeb3ff",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

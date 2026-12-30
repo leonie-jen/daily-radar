@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:13:33.184814+08:00",
+ "updated_at": "2026-12-30T13:20:01.793097+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,6 +58,54 @@
  ],
  "items": [
   {
+   "title": "USCIS Final Rule Ends 540-Day Automatic EAD Extension for Key Categories - Mintz",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmdHc1hlRFk4SDh3aktDci1CZmxQSnRxaDMyRjNFaWhkRUw5blpQU0hVSF9xNHV5cFljTjU4WE1uNVZaQjhCb0VEWnE2NW1obUNERGp5NlZFOEpkbzIybUNSR0I1N2ZnNUc0Ry1tdFRkNmJZVnRGZkI4clhrTFVfdGJCVzZDUjBuMXAtNlRUM241bE1waTVpMnN0b2dOOW9NMmdabU1JWXJyWV9qa2U0QVphbFZCN3hHQ2c?oc=5",
+   "published": "2026-10-15T07:00:00+00:00",
+   "excerpt": "USCIS Final Rule Ends 540-Day Automatic EAD Extension for Key Categories Mintz",
+   "author": null,
+   "source": "Google News",
+   "id": "8198d896c8d0",
+   "policy_signal": true,
+   "relevance": null,
+   "first_seen": "2026-12-30T13:20:01.793097+08:00"
+  },
+  {
+   "title": "2027 Central Valley Annex, McFarland, CA - Nov. 17-19, 2026",
+   "url": "https://www.ice.gov/node/70886",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "9aedbdf95d40",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-30T13:20:01.793097+08:00"
+  },
+  {
+   "title": "ICE lodges detainer for rideshare driver arrested for sexually assaulting an autistic woman",
+   "url": "https://www.ice.gov/news/releases/ice-lodges-detainer-rideshare-driver-arrested-sexually-assaulting-autistic-woman",
+   "published": null,
+   "excerpt": "ICE New Orleans has lodged a detainer for Yohalbert Pastor Palacios Jimenez, a Venezuelan national, following his arrest on sexual assault charges while working as a rideshare driver in Nashville, Tennessee.",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "8543b9f63a5c",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-30T13:20:01.793097+08:00"
+  },
+  {
+   "title": "Fugitive wanted for fraud, theft, ties to organized crime removed to Ecuador",
+   "url": "https://www.ice.gov/news/releases/fugitive-wanted-fraud-theft-ties-organized-crime-removed-ecuador",
+   "published": null,
+   "excerpt": "On Dec. 2, ICE removed Xavier Edmundo Jordan Mendoza, a 51-year-old fugitive from Ecuador charged with major involvement in organized crime.",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "4515bbed7fa1",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2026-12-30T13:20:01.793097+08:00"
+  },
+  {
    "title": "Sen. Andy Kim bill would let foreign students seek green cards on F-1 visas - Bushwick Daily",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0p2U1N5R19JYzV2RGlHOWViSk1hVFdocWs4U1AwWlRxMjBNU2N5Z2hpY2o2YVVINV9ia1ZCVTdHV3JqbVhVSTJCXzg0YXBkeC1mX0tsVXYyN1FGTEJPMVlFZ1drNnRTOXFIY29RdHVheHQ0OGRYMXFJc0tRRzJUOWNoVGJBQzZNd2lHcTViV3lZVnRjZlVvUURYcGZ5SWpYTHNZem15X0M3Zw?oc=5",
    "published": "2026-12-28T07:34:07+00:00",
@@ -96,20 +144,6 @@
    "first_seen": "2026-12-27T12:43:09.284323+08:00"
   },
   {
-   "title": "DHS’s Crackdown on OPT Fraud Will Not Fix the Program’s Biggest Problems - Center for Immigration Studies",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnZqVlpUakxnWVlyd09YOTZFTEl5N3FMQktDaERzQ2lraW1qelA1TVd1R3Q4am9YazMxS1BDc3ZFeG1SOU8tcGl4VGN5cXRLR2RYM09NLWZMaU9HT0llS0F5Q0VxSWlMMjYyS3o2NlhPbThZcXlIc3ZNXzJKcFJYd2Y4UHFua2dfUnQ5N3lNRQ?oc=5",
-   "published": "2026-05-15T07:00:00+00:00",
-   "excerpt": "DHS’s Crackdown on OPT Fraud Will Not Fix the Program’s Biggest Problems Center for Immigration Studies",
-   "author": null,
-   "source": "Google News",
-   "id": "b8782fc5adfe",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-26T12:55:01.253791+08:00"
-  },
-  {
    "title": "US work permit backlog for graduates on student visas rose sixfold in a year, USCIS data show - CASRAI",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13WmYxTXNoTTJUeV9PSkFfeHNfbWdzYmFZYkptSG1hQWRFMGlFLVBfbUxKbVVpdTVxc3poek5qOUNNSmtqckJkUnFaVXN0RVN6WlpUZ2gyX1N2bWpVclhQZlEwZmRYRkND?oc=5",
    "published": "2026-12-24T06:28:35+00:00",
@@ -118,6 +152,20 @@
    "source": "Google News",
    "id": "47bd4972ff52",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-26T12:55:01.253791+08:00"
+  },
+  {
+   "title": "DHS’s Crackdown on OPT Fraud Will Not Fix the Program’s Biggest Problems - Center for Immigration Studies",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnZqVlpUakxnWVlyd09YOTZFTEl5N3FMQktDaERzQ2lraW1qelA1TVd1R3Q4am9YazMxS1BDc3ZFeG1SOU8tcGl4VGN5cXRLR2RYM09NLWZMaU9HT0llS0F5Q0VxSWlMMjYyS3o2NlhPbThZcXlIc3ZNXzJKcFJYd2Y4UHFua2dfUnQ5N3lNRQ?oc=5",
+   "published": "2026-05-15T07:00:00+00:00",
+   "excerpt": "DHS’s Crackdown on OPT Fraud Will Not Fix the Program’s Biggest Problems Center for Immigration Studies",
+   "author": null,
+   "source": "Google News",
+   "id": "b8782fc5adfe",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -1246,6 +1294,20 @@
    "first_seen": "2026-12-10T21:25:00.633728+08:00"
   },
   {
+   "title": "Formerly tightened student visa regulations loosened following summer crackdown - The Williams Record",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmdMRVFDV3NDSnNleTJraEN1Q05PYVVXOGF6X0tSU3JMUGtSMWUwWlczelAwSWhDTkVlSkJmbUdvU1FtOXdPeEd5YzVPTktNSmg5OXdBOHJGYlhPUkRSTlI0SHcwMHhNUmpvSjBDRnQ5TldDLU1rMzI4eG9UQVlyNDMtRnNlOHR5ekZVRTZIMUsxSTl5blo4cWF6OFV3ZFB6MTF0VC1iSmlYVUYwUG42OHZmc0hRYUM2N0Vj?oc=5",
+   "published": "2026-12-09T08:00:00+00:00",
+   "excerpt": "Formerly tightened student visa regulations loosened following summer crackdown The Williams Record",
+   "author": null,
+   "source": "Google News",
+   "id": "cac6cb6e6373",
+   "policy_signal": true,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-10T21:25:00.633728+08:00"
+  },
+  {
    "title": "Harvard Resumes Temporary Work Authorization for International Students - The Harvard Crimson",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEJSdl9YRkV1Zy00S0IzWTRlSlB3OFpIM1h6OWZpSUx0by1vUWFXd1dtNzBlc3N4RXNaOFV1WkNoWFphYWdjbjVZM1JGcDhkM25ULWVQcnBjY3V4NEF5ZWt6TlJ0OTUwMlU5TklEdE1xWFZpRlNrMG55NlRubUlPTEo3OWtvdXYzclU5aHUxcw?oc=5",
    "published": "2026-12-08T08:00:00+00:00",
@@ -1281,20 +1343,6 @@
    "author": null,
    "source": "Google News",
    "id": "2606e5f408fe",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-10T21:25:00.633728+08:00"
-  },
-  {
-   "title": "Formerly tightened student visa regulations loosened following summer crackdown - The Williams Record",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmdMRVFDV3NDSnNleTJraEN1Q05PYVVXOGF6X0tSU3JMUGtSMWUwWlczelAwSWhDTkVlSkJmbUdvU1FtOXdPeEd5YzVPTktNSmg5OXdBOHJGYlhPUkRSTlI0SHcwMHhNUmpvSjBDRnQ5TldDLU1rMzI4eG9UQVlyNDMtRnNlOHR5ekZVRTZIMUsxSTl5blo4cWF6OFV3ZFB6MTF0VC1iSmlYVUYwUG42OHZmc0hRYUM2N0Vj?oc=5",
-   "published": "2026-12-09T09:34:22+00:00",
-   "excerpt": "Formerly tightened student visa regulations loosened following summer crackdown The Williams Record",
-   "author": null,
-   "source": "Google News",
-   "id": "cac6cb6e6373",
    "policy_signal": true,
    "relevance": null,
    "summary": null,
@@ -1468,20 +1516,6 @@
    "first_seen": "2026-12-09T18:04:01.394338+08:00"
   },
   {
-   "title": "International students express relief and criticisms as Georgetown resumes CPT - The Georgetown Voice",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVxekF2UmtnMlpqM1lOSzAtNjZEd0FHMjJVZG1LclB2NG45OTFPVWwwc2pVbDJmNU83c3BZcXRrX1RxZkdtblVPcV82X2J6MUZSNUc0c25iSllycjhWSGQwUTF2Qnp6Q0taalBiMGFvOUk2RmJKekFQSXItODdkQ250RVRKUFR1SUNKOFJ5blQtNFl3ZTZjYWZYRVFJMUJXeTQ2WmNtQzNLVEpKNDNfMkx6akhYY0ZoVnc?oc=5",
-   "published": "2026-12-07T08:00:00+00:00",
-   "excerpt": "International students express relief and criticisms as Georgetown resumes CPT The Georgetown Voice",
-   "author": null,
-   "source": "Google News",
-   "id": "5ca2e988e059",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-08T18:06:04.371187+08:00"
-  },
-  {
    "title": "Northwestern will return to pre-August standard for CPT review - The Daily Northwestern",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUEllRDRNRHdPdXRxUW1wY3lIZ0NBS0hFZTZPTUxoc3pBUVR3cmhBSUZ0bmt0eVR4SUNMMmV6RU8yajNkSldFZFVtbU9mWEtvd3U3R1dfU2lpbkJBWGR1djJDX3FrSEs1RlplY1czYjJKYy02M1h3UlFLQlpwSkVrT3BoV1lHVGFzaVc5UlJERnktZ2hmb0NGVXpZZjdsZjJOSjRwbUQ3dXZ2TjJxd0RLZDZHeU5rZXcwdWlhbGZIN2FfVHJQVElaSkRQLV9wQm81alJ5MmdoNHI4VWZvZzIzRw?oc=5",
    "published": "2026-11-18T08:00:00+00:00",
@@ -1489,6 +1523,20 @@
    "author": null,
    "source": "Google News",
    "id": "eed3d06058ba",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-08T18:06:04.371187+08:00"
+  },
+  {
+   "title": "International students express relief and criticisms as Georgetown resumes CPT - The Georgetown Voice",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVxekF2UmtnMlpqM1lOSzAtNjZEd0FHMjJVZG1LclB2NG45OTFPVWwwc2pVbDJmNU83c3BZcXRrX1RxZkdtblVPcV82X2J6MUZSNUc0c25iSllycjhWSGQwUTF2Qnp6Q0taalBiMGFvOUk2RmJKekFQSXItODdkQ250RVRKUFR1SUNKOFJ5blQtNFl3ZTZjYWZYRVFJMUJXeTQ2WmNtQzNLVEpKNDNfMkx6akhYY0ZoVnc?oc=5",
+   "published": "2026-12-07T08:00:00+00:00",
+   "excerpt": "International students express relief and criticisms as Georgetown resumes CPT The Georgetown Voice",
+   "author": null,
+   "source": "Google News",
+   "id": "5ca2e988e059",
    "policy_signal": false,
    "relevance": null,
    "summary": null,
@@ -3714,44 +3762,6 @@
    "policy_signal": false,
    "relevance": null,
    "first_seen": "2026-11-16T13:12:48.631411+08:00"
-  },
-  {
-   "title": "Cornell Announces Tighter Temporary Work Eligibility Criteria for Some International Students Following Messages From ICE - The Cornell Daily Sun",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeEY3OXhJM1NFckU2V21GQXhtUnZEd3o2YUFMOUNqaTI5R19fMXZYR05RQVFYNjZCWUVrUW5tWHhGa0Z3N3dDU2JVSEg3enFRMG1qemtmenZVSnBUcGRJc0VqbXV5WWNvYm1vVVVnSzhnYzBfcmZ3a1VEcVlmRU1ManhySDZCSEdxWTNKLUpVSkVBLXF2Z3J6NzZWWXlON1lDUWpEcW1hemVabGtiNHZLTi03aVRLdGh4aWExTkFENkVmZ3VsMDd0Rl9YNGs2eXk0aTZpNVlhWXpJYkpOdWZhMm9Wd0tKNXJvVW9QTmJsdkNMMEdiOTFj?oc=5",
-   "published": "2026-09-24T07:00:00+00:00",
-   "excerpt": "Cornell Announces Tighter Temporary Work Eligibility Criteria for Some International Students Following Messages From ICE The Cornell Daily Sun",
-   "author": null,
-   "source": "Google News",
-   "id": "c9bb4b0ca6dc",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-15T13:15:37.479528+08:00"
-  },
-  {
-   "title": "US tightens work rules for foreign students: What changes for CPT, OPT and H-1B? - The Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcmZuN19DZHYybjZ5SjlWZ2lacmQ2cG4xMlJmS0VYVG9tV3p1aUR4U2xqVVBkdWJhSkxVQ2lmVDlidHZpLXZ0NDdsRGxpV1N3RXNkaTdXLVcyeXEtU3NqNmhqRTdmRlpHRVRvaWVjVHNpb0ZST3FNdzZKckItcDkzR3RjWUwwZFh1VDVJdTlnV3U1dmt1dzJfaDVrS203Rkg2S0UycDNnQV9wdmpUR0k3MmMtTDAyWVEyUTZnMF9aUkN1amVuZmp4ZUp0aVFydnRVRFNET2Y4aGE0WDllN2I1OG1NWkxzVVpvZ0lNR0Z3MA?oc=5",
-   "published": "2026-08-30T07:00:00+00:00",
-   "excerpt": "US tightens work rules for foreign students: What changes for CPT, OPT and H-1B? The Indian Express",
-   "author": null,
-   "source": "Google News",
-   "id": "0458ab52bda8",
-   "policy_signal": true,
-   "relevance": null,
-   "first_seen": "2026-11-15T13:15:37.479528+08:00"
-  },
-  {
-   "title": "This Week in Immigration: November 13, 2026 - Boundless Immigration",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5",
-   "published": "2026-11-13T23:18:48+00:00",
-   "excerpt": "This Week in Immigration: November 13, 2026 Boundless Immigration",
-   "author": null,
-   "source": "Google News",
-   "id": "8c534dc35c11",
-   "policy_signal": false,
-   "relevance": null,
-   "first_seen": "2026-11-15T13:15:37.479528+08:00"
   },
   {
    "title": "Brown University suspends CPT for international undergraduates - The American Bazaar",

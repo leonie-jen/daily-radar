@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T13:19:07.519035+08:00",
+ "updated_at": "2026-12-31T13:21:02.813601+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -28,13 +28,13 @@
   {
    "name": "Google News",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "note": ""
   },
   {
    "name": "OMSCS 官方公告",
    "ok": true,
-   "count": 10,
+   "count": 3,
    "note": ""
   },
   {
@@ -52,6 +52,18 @@
  ],
  "items": [
   {
+   "title": "A Mathematician's Square Wheel Bike",
+   "url": "https://www.macalester.edu/mscs/multimedia/squarewheeledbike/squarewheelbike/",
+   "published": "2026-11-10T16:22:13Z",
+   "excerpt": "",
+   "source": "Hacker News",
+   "id": "887de58461f4",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2026-12-31T13:21:02.813601+08:00"
+  },
+  {
    "title": "The Hammer That Buzzes",
    "url": "https://www.omics.dev/en/posts/buzzing_hammer/",
    "published": "2026-12-29T13:12:33Z",
@@ -61,6 +73,8 @@
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-30T13:19:07.519035+08:00"
   },
   {
@@ -495,24 +509,6 @@
    "first_seen": "2026-11-17T14:56:31.758982+08:00"
   },
   {
-   "title": "Internal transfer from OMSCS (Computing Systems) to OMS Cybersecurity",
-   "url": "https://www.reddit.com/r/OMSCS/comments/1xwt49t/internal_transfer_from_omscs_computing_systems_to/",
-   "published": "2026-11-15T11:22:06+00:00",
-   "excerpt": "I’m a current OMSCS student in the Computing Systems specialization and have completed two courses. I chose this specialization mainly because of the cost. My coursework is already security-focused, and I’ve worked in cybersecurity for about four years. Looking at what’s left in my degree plan, I’d get more value from the final project than from Graduate Algorithms, and OMS Cybersecurity seems to fit that better. It’s a more direct match for the career I’m building. I know OMS Cyber is a separate degree, but I’m hoping there’s a simpler route than a full new application. I’d rather not go back to my recommenders so soon after being admitted, since they already wrote letters for me last year.",
-   "author": "/u/italianshepherd",
-   "source": "Reddit r/OMSCS",
-   "id": "30b3f13603b5",
-   "admission_signal": true,
-   "keyword_hits": [
-    "admitted",
-    "application"
-   ],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-16T13:12:05.933133+08:00"
-  },
-  {
    "title": "Georgia Tech Announces New Online Master’s Degree in Artificial Intelligence - Georgia Tech News Center",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXRtclE5eHgxeG55N2gxTDlGbzI0d1EzTXVEOWRNSUxZRzdwb28wd1BaemhwY0JkRTBWcnV6Y3ZkTmRZZXhZeFd5ZmktUXZHdjNXT2NpeXpWSWlkUkhTYXJlOE5vYkdIbktpd29ocWZraFFGVm1ES3NwZWdNV0pEbjBEejNndjBKM29vajhWcWNsSnhsR0lRZTdmTF8yNnZxOWtmLTlGblA1cFhITEVuTXdn?oc=5",
    "published": "2026-10-06T07:00:00+00:00",
@@ -540,34 +536,6 @@
    "summary": null,
    "tags": null,
    "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
-   "title": "Foundational Coding Skills Still Essential in the Age of AI",
-   "url": "https://omscs.gatech.edu/external-news/foundational-coding-skills-still-essential-age-ai",
-   "published": null,
-   "excerpt": "",
-   "source": "OMSCS 官方公告",
-   "id": "2ab717d42f6b",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-12T14:05:38.790931+08:00"
-  },
-  {
-   "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",
-   "url": "https://omscs.gatech.edu/external-news/researchers-find-architectural-backdoors-ai-models-are-harder-exploit-real-world",
-   "published": null,
-   "excerpt": "",
-   "source": "OMSCS 官方公告",
-   "id": "90597a5f4163",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-11-05T13:31:35.214136+08:00"
   },
   {
    "title": "A Step-by-Step Guide to Applying to Georgia Tech’s OMSCS Program as an Indian Applicant",
@@ -1017,20 +985,6 @@
    "excerpt": "Hi, We’ve built Pantheon-CLI, an fully open-source project that aims to be the “Python Claude Code + Notebook” — but designed for data analysis instead of just coding.<p>Unlike most AI coding assistants, Pantheon-CLI runs entirely on your machine (or server). No data upload required. It blends natural language and code in a single workflow, keeping variables in memory and letting you switch seamlessly between typing code and asking in plain English.<p>What it does: 1. Chat with your data: Direct",
    "source": "Hacker News",
    "id": "9828326283ba",
-   "admission_signal": false,
-   "keyword_hits": [],
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-09-05T21:07:52.468042+08:00"
-  },
-  {
-   "title": "Interpretable deep generative ensemble learning for single-cell omics with Hydra",
-   "url": "https://www.biorxiv.org/content/10.1101/2025.08.15.670517v1",
-   "published": "2025-08-26T03:07:42Z",
-   "excerpt": "",
-   "source": "Hacker News",
-   "id": "1d94d1d2f8f3",
    "admission_signal": false,
    "keyword_hits": [],
    "relevance": null,

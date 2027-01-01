@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:22:08.709245+08:00",
+ "updated_at": "2027-01-01T13:44:35.557714+08:00",
  "sources": [
   {
    "name": "Google News",
@@ -58,16 +58,64 @@
  ],
  "items": [
   {
-   "title": "Korea plans student visa overhaul to fill skilled labor shortages - Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2tfY1kwU2x5RlhJQnVwZzRwb1F6TWdNbDV1ZEw5c0QzYUlYUG94SlBQZDFvRjFDbXlFdjdJbWgxR1ZpNFJhbWo5V3ViaVZIbVhqZk1pMHYybm10QnZ1WDJfYUc0Z19hRnc5enEwUlRlajJEMnNOU1dEV2R6MkhUWWExUm5KdUdORmZoTEM0LTNZTmxsMFpTWGpZYU54bWYwMEJSX0pMaHlCSWgtSkZYMmFnU3Jtdw?oc=5",
-   "published": "2026-12-30T09:02:36+00:00",
-   "excerpt": "Korea plans student visa overhaul to fill skilled labor shortages Korea JoongAng Daily",
+   "title": "Harvard International Office Halts CPT Authorizations for Several Schools After New Federal Guidance - The Harvard Crimson",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yTDBybGZ0Y0dQVTZYbEQxSGstTVhDRkRqNjBFeWlmSENCTFBaOU9TQW5EVWREZm5jWExmdlZ6TkZWanFHbkY5Y2hVVzRJZjJzLXJvNDRaazFiU1lWS3JQS3BTNEJ0NmRhNU1PZVJTSWlRSnFUMzZUeWhB?oc=5",
+   "published": "2026-09-02T07:00:00+00:00",
+   "excerpt": "Harvard International Office Halts CPT Authorizations for Several Schools After New Federal Guidance The Harvard Crimson",
    "author": null,
    "source": "Google News",
-   "id": "93a6d276db8f",
+   "id": "f7734b2917bb",
    "policy_signal": false,
    "relevance": null,
-   "first_seen": "2026-12-31T13:22:08.709245+08:00"
+   "first_seen": "2027-01-01T13:44:35.557714+08:00"
+  },
+  {
+   "title": "Recent Developments in Business Immigration Law, Including Implementation of Revised STEM OPT Program - Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZy1rbVRIWmhPMDZvcTFscjJHbjJ3clJtLXZ0NWdtdXc5TDNobWtJWjRiWDdJM1JQM0VScWZhM1NYVmROXzlFNG5IWFdkWEZHai04WVBUMjRFeDhPNUFBeE1GVlRPV05GbWM4VmFISGUwSjRUVTlSNmx5dUpTblIzNHg2UWtKNkJWWkpXQmV1eFBfSXNGTVI1S2FKd29ySzFhbldyZTBnV0VlWUdOcHk3dm53UXVhZzg0aXlPLXBYRkJTaUtfUVhTbmUwM29uLVk2cnFVdFRYaGxWSkFJT0hHdzRKWHhONi00emRnaDJzNzVjSXM5V3pj?oc=5",
+   "published": "2026-12-18T10:41:40+00:00",
+   "excerpt": "Recent Developments in Business Immigration Law, Including Implementation of Revised STEM OPT Program Legal 500",
+   "author": null,
+   "source": "Google News",
+   "id": "98f00dcc8308",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2027-01-01T13:44:35.557714+08:00"
+  },
+  {
+   "title": "What changed for international students in Korea and what to expect in 2027 - Korea JoongAng Daily",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZlFBN3RFV1ZUdk8xMWIzSlhKQVduTGNhbVhjRURLMHFkbnFRMmZoWW82R3E3S3VQZ25mbzZkYXpnN0cxWGRFa2R1QThNQnR5c0JlTkpuaHA1b3RCYWRxNzQ4SGktLVVqSWpJTDc0TlZ4d0UyeW5yR2l0Q2lZS0lseGFTMVYyQ21wWGo3QXl0djRld3UwMEJFamxNWG81Q3FqMENCaXJKcjMta0NmYmxvRUNZeWlDZVpiZ1pjRElBYlRmeVE?oc=5",
+   "published": "2026-12-31T22:01:50+00:00",
+   "excerpt": "What changed for international students in Korea and what to expect in 2027 Korea JoongAng Daily",
+   "author": null,
+   "source": "Google News",
+   "id": "7a809b2f9e9c",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2027-01-01T13:44:35.557714+08:00"
+  },
+  {
+   "title": "2027 Bee County Sheriff, Beeville, TX – Oct. 21-Nov. 19, 2026",
+   "url": "https://www.ice.gov/node/70889",
+   "published": null,
+   "excerpt": "",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "396b55cf70bb",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2027-01-01T13:44:35.557714+08:00"
+  },
+  {
+   "title": "ICE San Francisco arrests Indian national convicted of child cruelty and sexual battery",
+   "url": "https://www.ice.gov/news/releases/ice-san-francisco-arrests-indian-national-convicted-child-cruelty-and-sexual-battery",
+   "published": null,
+   "excerpt": "ICE San Francisco arrested illegal alien Fnu Ankit, 28, of India, without incident, Dec. 19, in Auburn, California.",
+   "author": null,
+   "source": "ICE 新聞稿",
+   "id": "28b1a63a6fec",
+   "policy_signal": false,
+   "relevance": null,
+   "first_seen": "2027-01-01T13:44:35.557714+08:00"
   },
   {
    "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec. 31 to Relocate or Leave - Law Commentary",
@@ -79,21 +127,21 @@
    "id": "ee8a4a550114",
    "policy_signal": false,
    "relevance": null,
+   "summary": null,
+   "tags": null,
    "first_seen": "2026-12-31T13:22:08.709245+08:00"
   },
   {
-   "title": "USCIS Final Rule Ends 540-Day Automatic EAD Extension for Key Categories - Mintz",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmdHc1hlRFk4SDh3aktDci1CZmxQSnRxaDMyRjNFaWhkRUw5blpQU0hVSF9xNHV5cFljTjU4WE1uNVZaQjhCb0VEWnE2NW1obUNERGp5NlZFOEpkbzIybUNSR0I1N2ZnNUc0Ry1tdFRkNmJZVnRGZkI4clhrTFVfdGJCVzZDUjBuMXAtNlRUM241bE1waTVpMnN0b2dOOW9NMmdabU1JWXJyWV9qa2U0QVphbFZCN3hHQ2c?oc=5",
-   "published": "2026-10-15T07:00:00+00:00",
-   "excerpt": "USCIS Final Rule Ends 540-Day Automatic EAD Extension for Key Categories Mintz",
+   "title": "Korea plans student visa overhaul to fill skilled labor shortages - Korea JoongAng Daily",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2tfY1kwU2x5RlhJQnVwZzRwb1F6TWdNbDV1ZEw5c0QzYUlYUG94SlBQZDFvRjFDbXlFdjdJbWgxR1ZpNFJhbWo5V3ViaVZIbVhqZk1pMHYybm10QnZ1WDJfYUc0Z19hRnc5enEwUlRlajJEMnNOU1dEV2R6MkhUWWExUm5KdUdORmZoTEM0LTNZTmxsMFpTWGpZYU54bWYwMEJSX0pMaHlCSWgtSkZYMmFnU3Jtdw?oc=5",
+   "published": "2026-12-30T09:02:36+00:00",
+   "excerpt": "Korea plans student visa overhaul to fill skilled labor shortages Korea JoongAng Daily",
    "author": null,
    "source": "Google News",
-   "id": "8198d896c8d0",
-   "policy_signal": true,
+   "id": "93a6d276db8f",
+   "policy_signal": false,
    "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-30T13:20:01.793097+08:00"
+   "first_seen": "2026-12-31T13:22:08.709245+08:00"
   },
   {
    "title": "2027 Central Valley Annex, McFarland, CA - Nov. 17-19, 2026",
@@ -132,6 +180,20 @@
    "source": "ICE 新聞稿",
    "id": "4515bbed7fa1",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-30T13:20:01.793097+08:00"
+  },
+  {
+   "title": "USCIS Final Rule Ends 540-Day Automatic EAD Extension for Key Categories - Mintz",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmdHc1hlRFk4SDh3aktDci1CZmxQSnRxaDMyRjNFaWhkRUw5blpQU0hVSF9xNHV5cFljTjU4WE1uNVZaQjhCb0VEWnE2NW1obUNERGp5NlZFOEpkbzIybUNSR0I1N2ZnNUc0Ry1tdFRkNmJZVnRGZkI4clhrTFVfdGJCVzZDUjBuMXAtNlRUM241bE1waTVpMnN0b2dOOW9NMmdabU1JWXJyWV9qa2U0QVphbFZCN3hHQ2c?oc=5",
+   "published": "2026-10-15T07:00:00+00:00",
+   "excerpt": "USCIS Final Rule Ends 540-Day Automatic EAD Extension for Key Categories Mintz",
+   "author": null,
+   "source": "Google News",
+   "id": "8198d896c8d0",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,
@@ -844,10 +906,10 @@
    "first_seen": "2026-12-16T19:15:02.876554+08:00"
   },
   {
-   "title": "Chugh, LLP - Attorneys & CPAs - Chugh, LLP - Attorneys & CPAs",
+   "title": "Federal Court Blocks New CPT Restrictions - What F-1 Students and Employers Should Know - Chugh, LLP - Attorneys & CPAs",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXpweVE0eF9YNnR3OTJnaVp3TGlNNEtxMWpmNmF5VkQzeXdRZEJlS2ZpTmVkR05nR3NyUEk2SU9xUTZ1eGNLemFhTS1DVXE1eXRDSDhFRWtSaDlydFFfZVNDNTVlSkVsWkN2XzhBbDRuLXpWNVk1Smc5cFBOakxtTXRCcHk5UFZMVVowTVA0RmhLOTluRVZ4MlhNZjlsck1CUEdkY2w0LWlYdGt0TFRkS2hB?oc=5",
    "published": "2026-11-17T08:00:00+00:00",
-   "excerpt": "Chugh, LLP - Attorneys & CPAs Chugh, LLP - Attorneys & CPAs",
+   "excerpt": "Federal Court Blocks New CPT Restrictions - What F-1 Students and Employers Should Know Chugh, LLP - Attorneys & CPAs",
    "author": null,
    "source": "Google News",
    "id": "ee9d7f745a08",
@@ -1096,6 +1158,20 @@
    "first_seen": "2026-12-13T20:02:02.917331+08:00"
   },
   {
+   "title": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn - The Daily Pennsylvanian",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1V3dERETDFOSkxnUGZLb2F0LVZuQ2p3WjBJUnpBN0RvXzZfYnR3WmZVTGlmUzdfRGV3ZnpFVlBybVpZNlo4aVhJbXRrbTVDSWxMb1gxZkhwb2dfWHVvMEs5eGkzSDJnYk5aU2ZyenRTVDJWcXNTQjAxN1g0cjdsaVY1TTdJMklrZ05UUzZEVG92Ymk1OTRHR3B0cDN2V3JKeVBIYmYzbw?oc=5",
+   "published": "2026-09-01T03:16:25+00:00",
+   "excerpt": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn The Daily Pennsylvanian",
+   "author": null,
+   "source": "Google News",
+   "id": "09fb146b2bb8",
+   "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-12T21:57:33.977502+08:00"
+  },
+  {
    "title": "Groups Tied to Harvard Sue DHS Over New Limits on International Student Internships - The Harvard Crimson",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUxZZGFNaWZ0ZXB2c3U2MUhZbWFqOGNtVlZUZnFzX04yZWRyVGZqWmFxWlo2cDRMRUZuUXJtanM5WUQ3bmdDQklRQ3pDZktJek9WdHZuMWFKRF9WcWJadjlRVWhVcmg2WUJENDlMOF83V0k3OVNFM1pDWlhEWVFqQTh0QVJjRnR5ZDg0OENQMTBmQQ?oc=5",
    "published": "2026-10-05T07:00:00+00:00",
@@ -1117,20 +1193,6 @@
    "author": null,
    "source": "Google News",
    "id": "cc62d5d13951",
-   "policy_signal": false,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-12T21:57:33.977502+08:00"
-  },
-  {
-   "title": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn - The Daily Pennsylvanian",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1V3dERETDFOSkxnUGZLb2F0LVZuQ2p3WjBJUnpBN0RvXzZfYnR3WmZVTGlmUzdfRGV3ZnpFVlBybVpZNlo4aVhJbXRrbTVDSWxMb1gxZkhwb2dfWHVvMEs5eGkzSDJnYk5aU2ZyenRTVDJWcXNTQjAxN1g0cjdsaVY1TTdJMklrZ05UUzZEVG92Ymk1OTRHR3B0cDN2V3JKeVBIYmYzbw?oc=5",
-   "published": "2026-09-01T03:16:25+00:00",
-   "excerpt": "Proposed work authorization fee could disrupt international student career pipeline, Penn experts warn The Daily Pennsylvanian",
-   "author": null,
-   "source": "Google News",
-   "id": "09fb146b2bb8",
    "policy_signal": false,
    "relevance": null,
    "summary": null,
@@ -1346,20 +1408,6 @@
    "first_seen": "2026-12-10T21:25:00.633728+08:00"
   },
   {
-   "title": "Formerly tightened student visa regulations loosened following summer crackdown - The Williams Record",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmdMRVFDV3NDSnNleTJraEN1Q05PYVVXOGF6X0tSU3JMUGtSMWUwWlczelAwSWhDTkVlSkJmbUdvU1FtOXdPeEd5YzVPTktNSmg5OXdBOHJGYlhPUkRSTlI0SHcwMHhNUmpvSjBDRnQ5TldDLU1rMzI4eG9UQVlyNDMtRnNlOHR5ekZVRTZIMUsxSTl5blo4cWF6OFV3ZFB6MTF0VC1iSmlYVUYwUG42OHZmc0hRYUM2N0Vj?oc=5",
-   "published": "2026-12-09T08:00:00+00:00",
-   "excerpt": "Formerly tightened student visa regulations loosened following summer crackdown The Williams Record",
-   "author": null,
-   "source": "Google News",
-   "id": "cac6cb6e6373",
-   "policy_signal": true,
-   "relevance": null,
-   "summary": null,
-   "tags": null,
-   "first_seen": "2026-12-10T21:25:00.633728+08:00"
-  },
-  {
    "title": "Harvard will resume approving elective Curricular Practical Training, a temporary work authorization for international students’ off-campus employment, according to a Nov. 20 email from the Harvard International Office obtained by The Crimson. The email — s - Instagram",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LcEw1cVJFZlIxdDIwaFhpcm9wQnhZRnBKR2pXZ3h5dXBqT1Byakt5SGlnNFVTNEE0eTFVVEFMRkJUR2UybnJNN3lJblpncWlJYkE?oc=5",
    "published": "2026-12-09T08:00:00+00:00",
@@ -1368,6 +1416,20 @@
    "source": "Google News",
    "id": "8c6d8e020bd3",
    "policy_signal": false,
+   "relevance": null,
+   "summary": null,
+   "tags": null,
+   "first_seen": "2026-12-10T21:25:00.633728+08:00"
+  },
+  {
+   "title": "Formerly tightened student visa regulations loosened following summer crackdown - The Williams Record",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmdMRVFDV3NDSnNleTJraEN1Q05PYVVXOGF6X0tSU3JMUGtSMWUwWlczelAwSWhDTkVlSkJmbUdvU1FtOXdPeEd5YzVPTktNSmg5OXdBOHJGYlhPUkRSTlI0SHcwMHhNUmpvSjBDRnQ5TldDLU1rMzI4eG9UQVlyNDMtRnNlOHR5ekZVRTZIMUsxSTl5blo4cWF6OFV3ZFB6MTF0VC1iSmlYVUYwUG42OHZmc0hRYUM2N0Vj?oc=5",
+   "published": "2026-12-09T08:00:00+00:00",
+   "excerpt": "Formerly tightened student visa regulations loosened following summer crackdown The Williams Record",
+   "author": null,
+   "source": "Google News",
+   "id": "cac6cb6e6373",
+   "policy_signal": true,
    "relevance": null,
    "summary": null,
    "tags": null,

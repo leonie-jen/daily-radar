@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:21:02.813601+08:00",
+ "updated_at": "2027-01-01T13:43:41.655392+08:00",
  "sources": [
   {
    "name": "Reddit r/OMSCS",
@@ -34,7 +34,7 @@
   {
    "name": "OMSCS 官方公告",
    "ok": true,
-   "count": 3,
+   "count": 10,
    "note": ""
   },
   {
@@ -51,6 +51,55 @@
   }
  ],
  "items": [
+  {
+   "title": "AI: Am I... - Georgia Tech News Center",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96TVBTWUlES1cwdXZOb3JHT0Z0M2JPUzl4NmZKbkNYS1MzU0JFdnVLWmNEb2JkaEViOHhiSEpmNHpaWVZHOWVlckNvYmRQaExjdGt4aHc0eW1WY21E?oc=5",
+   "published": "2023-10-16T07:00:00+00:00",
+   "excerpt": "AI: Am I... Georgia Tech News Center",
+   "author": null,
+   "source": "Google News",
+   "id": "221a75da9f50",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2027-01-01T13:43:41.655392+08:00"
+  },
+  {
+   "title": "Foundational Coding Skills Still Essential in the Age of AI",
+   "url": "https://omscs.gatech.edu/external-news/foundational-coding-skills-still-essential-age-ai",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "2ab717d42f6b",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2027-01-01T13:43:41.655392+08:00"
+  },
+  {
+   "title": "Researchers Find Architectural Backdoors in AI Models Are Harder to Exploit in the Real World",
+   "url": "https://omscs.gatech.edu/external-news/researchers-find-architectural-backdoors-ai-models-are-harder-exploit-real-world",
+   "published": null,
+   "excerpt": "",
+   "source": "OMSCS 官方公告",
+   "id": "90597a5f4163",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2027-01-01T13:43:41.655392+08:00"
+  },
+  {
+   "title": "Interpretable deep generative ensemble learning for single-cell omics with Hydra",
+   "url": "https://www.biorxiv.org/content/10.1101/2025.08.15.670517v1",
+   "published": "2025-08-26T03:07:42Z",
+   "excerpt": "",
+   "source": "Hacker News",
+   "id": "1d94d1d2f8f3",
+   "admission_signal": false,
+   "keyword_hits": [],
+   "relevance": null,
+   "first_seen": "2027-01-01T13:43:41.655392+08:00"
+  },
   {
    "title": "A Mathematician's Square Wheel Bike",
    "url": "https://www.macalester.edu/mscs/multimedia/squarewheeledbike/squarewheelbike/",

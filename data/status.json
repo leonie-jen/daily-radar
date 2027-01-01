@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-31T13:22:21.430605+08:00",
- "duration_sec": 118.4,
+ "updated_at": "2027-01-01T13:44:48.407006+08:00",
+ "duration_sec": 113.6,
  "sections": [
   {
    "key": "omscs",
    "label": "OMSCS 情報",
    "ok": true,
-   "items": 66,
+   "items": 70,
    "sources": [
     {
      "name": "Reddit r/OMSCS",
@@ -41,7 +41,7 @@
     {
      "name": "OMSCS 官方公告",
      "ok": true,
-     "count": 3,
+     "count": 10,
      "note": ""
     },
     {
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 283,
+   "items": 288,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 860,
+   "items": 879,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 75,
+   "items": 77,
    "sources": [
     {
      "name": "匯率 USD/TWD",

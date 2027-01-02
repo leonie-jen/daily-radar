@@ -1,12 +1,12 @@
 {
- "updated_at": "2027-01-01T13:44:48.407006+08:00",
- "duration_sec": 113.6,
+ "updated_at": "2027-01-02T13:09:52.809944+08:00",
+ "duration_sec": 136.5,
  "sections": [
   {
    "key": "omscs",
    "label": "OMSCS 情報",
    "ok": true,
-   "items": 70,
+   "items": 63,
    "sources": [
     {
      "name": "Reddit r/OMSCS",
@@ -35,13 +35,13 @@
     {
      "name": "Google News",
      "ok": true,
-     "count": 5,
+     "count": 6,
      "note": ""
     },
     {
      "name": "OMSCS 官方公告",
      "ok": true,
-     "count": 10,
+     "count": 3,
      "note": ""
     },
     {
@@ -62,7 +62,7 @@
    "key": "cpt",
    "label": "CPT / 簽證",
    "ok": true,
-   "items": 288,
+   "items": 258,
    "sources": [
     {
      "name": "Google News",
@@ -124,7 +124,7 @@
    "key": "jobs",
    "label": "職缺與文章",
    "ok": true,
-   "items": 879,
+   "items": 866,
    "sources": [
     {
      "name": "104｜自動化測試",
@@ -152,8 +152,8 @@
     },
     {
      "name": "LinkedIn 職缺",
-     "ok": true,
-     "count": 10,
+     "ok": false,
+     "count": 0,
      "note": "LinkedIn 常擋機器人，抓不到屬正常"
     },
     {
@@ -198,7 +198,7 @@
    "key": "finance",
    "label": "匯率與股市",
    "ok": true,
-   "items": 77,
+   "items": 76,
    "sources": [
     {
      "name": "匯率 USD/TWD",
